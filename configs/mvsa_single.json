@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "dataset": "mvsa_single_sentiment",
+  "expected_rows": 4869,
+  "archive_sha256": "743963706a9d5722180ccfd156a165245a526d5f18a58a419ae867d5c5b69fc4",
+  "text_encoding": "gb18030",
+  "labels": [
+    "negative",
+    "neutral",
+    "positive"
+  ],
+  "split_seed": 20261025,
+  "split_fractions": [
+    0.6,
+    0.2,
+    0.2
+  ],
+  "phash_max_distance": 4,
+  "feature_extractor": {
+    "model_id": "openai/clip-vit-large-patch14",
+    "revision": "32bd64288804d66eefd0ccbe215aa642df71cc41",
+    "dimension": 768,
+    "dtype": "float32",
+    "l2_normalized": true,
+    "cuda_autocast_dtype": "float16"
+  },
+  "methods": [
+    "q0",
+    "direct_joint_natural_erm"
+  ],
+  "hidden_dim": 256,
+  "dropout": 0.0,
+  "optimizer": {
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "epsilon": 1e-08,
+    "gradient_clip": 5.0
+  },
+  "selection": {
+    "seed": 13,
+    "q0_candidates": [
+      10,
+      20,
+      40,
+      80,
+      120,
+      160,
+      200,
+      240,
+      280,
+      320,
+      360,
+      400
+    ],
+    "head_candidates": [
+      10,
+      20,
+      40,
+      80,
+      120,
+      160,
+      200,
+      240,
+      320,
+      400,
+      480,
+      640,
+      800
+    ],
+    "nll_tie": 0.005,
+    "q0_epoch_rule": "one_shared_epoch_minimum_validation_joint_nll_earliest_within_strict_tie"
+  },
+  "selected_epochs": {
+    "q0": 80,
+    "direct_joint_natural_erm": 80
+  },
+  "refit_seeds": [
+    13,
+    37,
+    71
+  ],
+  "bootstrap": {
+    "replicates": 2000,
+    "seed": 20261025,
+    "confidence": 0.95,
+    "unit": "duplicate_group"
+  }
+}

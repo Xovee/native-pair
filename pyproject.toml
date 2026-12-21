@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "crisis-pair"
+version = "1.0.0"
+description = "Native-pair multimodal risk evaluation, minimum-KL projection controls, and crisis event-shift experiments (AAAI 2027)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [
+    {name = "Xovee Xu", email = "xovee@uestc.edu.cn"},
+]
+dependencies = [
+    "numpy>=1.26,<3",
+    "pandas>=2.2,<3",
+    "Pillow>=10.3,<13",
+    "matplotlib>=3.9,<4",
+    "torch>=2.4",
+    "transformers>=4.45.2",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

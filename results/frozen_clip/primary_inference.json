@@ -1,0 +1,181 @@
+{
+  "data": {
+    "all_other_comparisons_are_secondary_or_descriptive": true,
+    "event_is_only_inferential_unit": true,
+    "holm_two_task_family": {
+      "adjusted_p_values": {
+        "humanitarian5": 0.015625,
+        "informative": 0.015625
+      },
+      "alpha": 0.05,
+      "ordered_calculations": [
+        {
+          "adjusted_p_value": 0.015625,
+          "rank": 1,
+          "raw_p_value": 0.0078125,
+          "rejected": true,
+          "task": "informative",
+          "threshold": 0.025
+        },
+        {
+          "adjusted_p_value": 0.015625,
+          "rank": 2,
+          "raw_p_value": 0.0078125,
+          "rejected": true,
+          "task": "humanitarian5",
+          "threshold": 0.05
+        }
+      ],
+      "rejected": {
+        "humanitarian5": true,
+        "informative": true
+      },
+      "tie_order": [
+        "informative",
+        "humanitarian5"
+      ]
+    },
+    "seed_effects_averaged_within_event_first": true,
+    "tasks": {
+      "humanitarian5": {
+        "agreement_benefit": {
+          "effects_in_locked_event_order": [
+            0.3031207685187123,
+            0.19849574299361158,
+            0.14660571248597945,
+            0.1580493120856875,
+            0.3167866363892664,
+            0.2628952172342962,
+            0.04116020738658031
+          ],
+          "equal_event_mean": 0.20387337101344769,
+          "exact_test": {
+            "enumerated_sign_vectors": 128,
+            "greater_or_equal_count": 1,
+            "observed_mean": 0.20387337101344769,
+            "one_sided_p_value": 0.0078125
+          },
+          "losses": 0,
+          "median": 0.19849574299361158,
+          "range": [
+            0.04116020738658031,
+            0.3167866363892664
+          ],
+          "ties": 0,
+          "win_tie_loss_tolerance_nats": 0.005,
+          "wins": 7
+        },
+        "disagreement_harm": {
+          "effects_in_locked_event_order": [
+            0.08445120874113583,
+            0.13698853321915413,
+            0.18501806160440926,
+            0.22197585548817353,
+            0.16214547884071928,
+            0.2374891436600286,
+            0.2879174913568325
+          ],
+          "equal_event_mean": 0.18799796755863615,
+          "exact_test": {
+            "enumerated_sign_vectors": 128,
+            "greater_or_equal_count": 1,
+            "observed_mean": 0.18799796755863615,
+            "one_sided_p_value": 0.0078125
+          },
+          "losses": 0,
+          "median": 0.18501806160440926,
+          "range": [
+            0.08445120874113583,
+            0.2879174913568325
+          ],
+          "ties": 0,
+          "win_tie_loss_tolerance_nats": 0.005,
+          "wins": 7
+        },
+        "event_order": [
+          "california_wildfires",
+          "hurricane_harvey",
+          "hurricane_irma",
+          "hurricane_maria",
+          "iraq_iran_earthquake",
+          "mexico_earthquake",
+          "srilanka_floods"
+        ],
+        "holm_adjusted_p_value": 0.015625,
+        "intersection_union_raw_p_value": 0.0078125,
+        "primary_null_rejected": true,
+        "registered_claim_passes": true
+      },
+      "informative": {
+        "agreement_benefit": {
+          "effects_in_locked_event_order": [
+            0.24948513985303689,
+            0.13646041277378892,
+            0.11568069667416318,
+            0.16451450360997996,
+            0.2709164772259926,
+            0.21647660247134637,
+            0.05980040692670672
+          ],
+          "equal_event_mean": 0.17333346279071637,
+          "exact_test": {
+            "enumerated_sign_vectors": 128,
+            "greater_or_equal_count": 1,
+            "observed_mean": 0.17333346279071637,
+            "one_sided_p_value": 0.0078125
+          },
+          "losses": 0,
+          "median": 0.16451450360997996,
+          "range": [
+            0.05980040692670672,
+            0.2709164772259926
+          ],
+          "ties": 0,
+          "win_tie_loss_tolerance_nats": 0.005,
+          "wins": 7
+        },
+        "disagreement_harm": {
+          "effects_in_locked_event_order": [
+            0.594392767097195,
+            0.2645228724516608,
+            0.19585452216235677,
+            0.38287253983135044,
+            0.5579590739888386,
+            0.486031429027225,
+            0.4467049931683184
+          ],
+          "equal_event_mean": 0.4183340282467064,
+          "exact_test": {
+            "enumerated_sign_vectors": 128,
+            "greater_or_equal_count": 1,
+            "observed_mean": 0.4183340282467064,
+            "one_sided_p_value": 0.0078125
+          },
+          "losses": 0,
+          "median": 0.4467049931683184,
+          "range": [
+            0.19585452216235677,
+            0.594392767097195
+          ],
+          "ties": 0,
+          "win_tie_loss_tolerance_nats": 0.005,
+          "wins": 7
+        },
+        "event_order": [
+          "california_wildfires",
+          "hurricane_harvey",
+          "hurricane_irma",
+          "hurricane_maria",
+          "iraq_iran_earthquake",
+          "mexico_earthquake",
+          "srilanka_floods"
+        ],
+        "holm_adjusted_p_value": 0.015625,
+        "intersection_union_raw_p_value": 0.0078125,
+        "primary_null_rejected": true,
+        "registered_claim_passes": true
+      }
+    }
+  },
+  "data_schema": "BENCHMARK_OUTER_PRIMARY_INFERENCE_V1"
+}

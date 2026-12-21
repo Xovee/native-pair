@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "task": "humanitarian5",
+  "num_classes": 5,
+  "backbone": "openai/clip-vit-large-patch14",
+  "pretrained_revision": "32bd64288804d66eefd0ccbe215aa642df71cc41",
+  "weights_sha256": "a2bf730a0c7debf160f7a6b50b3aaf3703e7e88ac73de7a314903141db026dcb",
+  "methods": [
+    "q0",
+    "direct"
+  ],
+  "events": [
+    "california_wildfires",
+    "hurricane_harvey",
+    "hurricane_irma",
+    "hurricane_maria",
+    "iraq_iran_earthquake",
+    "mexico_earthquake",
+    "srilanka_floods"
+  ],
+  "hidden_dim": 256,
+  "outer_seeds": [
+    13,
+    37,
+    71
+  ],
+  "selection_seed": 13,
+  "source_validation_rule": "For outer event at index i, validate on (i + 1) mod 7 and train on the remaining five source events",
+  "encoder_learning_rates": [
+    1e-05,
+    3e-05
+  ],
+  "head_learning_rate_multiplier": 10,
+  "epoch_candidates": [
+    1,
+    2,
+    3
+  ],
+  "nll_tie": 0.005,
+  "batch_size": 128,
+  "optimizer": {
+    "name": "AdamW",
+    "weight_decay": 0.01,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "epsilon": 1e-08,
+    "gradient_clip": 1.0
+  },
+  "bootstrap_replicates": 20000,
+  "bootstrap_seed": 20261026,
+  "selected_hyperparameters": {
+    "california_wildfires": {
+      "direct": {
+        "epoch": 3,
+        "lr": 3e-05,
+        "source_validation_joint_nll": 1.5581808385632336
+      },
+      "q0": {
+        "epoch": 2,
+        "lr": 3e-05,
+        "source_validation_joint_nll": 1.5059937245662223
+      }
+    },
+    "hurricane_harvey": {
+      "direct": {
+        "epoch": 3,
+        "lr": 3e-05,
+        "source_validation_joint_nll": 1.7210433474474607
+      },
+      "q0": {
+        "epoch": 2,
+        "lr": 3e-05,
+        "source_validation_joint_nll": 1.6587557752070403
+      }
+    },
+    "hurricane_irma": {
+      "direct": {
+        "epoch": 3,
+        "lr": 3e-05,
+        "source_validation_joint_nll": 1.7581468539622116
+      },
+      "q0": {
+        "epoch": 2,
+        "lr": 3e-05,
+        "source_validation_joint_nll": 1.6023008529648686
+      }
+    },
+    "hurricane_maria": {
+      "direct": {
+        "epoch": 3,
+        "lr": 3e-05,
+        "source_validation_joint_nll": 1.6661373625744746
+      },
+      "q0": {
+        "epoch": 3,
+        "lr": 3e-05,
+        "source_validation_joint_nll": 1.8509901341500254
+      }
+    },
+    "iraq_iran_earthquake": {
+      "direct": {
+        "epoch": 3,
+        "lr": 3e-05,
+        "source_validation_joint_nll": 1.8410736113691344
+      },
+      "q0": {
+        "epoch": 2,
+        "lr": 3e-05,
+        "source_validation_joint_nll": 1.7268514577694032
+      }
+    },
+    "mexico_earthquake": {
+      "direct": {
+        "epoch": 2,
+        "lr": 3e-05,
+        "source_validation_joint_nll": 1.0555354840763167
+      },
+      "q0": {
+        "epoch": 3,
+        "lr": 3e-05,
+        "source_validation_joint_nll": 0.9622944215159639
+      }
+    },
+    "srilanka_floods": {
+      "direct": {
+        "epoch": 2,
+        "lr": 3e-05,
+        "source_validation_joint_nll": 1.8771791958215303
+      },
+      "q0": {
+        "epoch": 2,
+        "lr": 3e-05,
+        "source_validation_joint_nll": 1.75625274472374
+      }
+    }
+  }
+}

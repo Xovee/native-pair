@@ -1,0 +1,321 @@
+{
+  "schema_version": 1,
+  "dataset": {
+    "name": "CrisisMMD-v2.0",
+    "annotation_subdir": "crisismmd_datasplit_all",
+    "official_splits": [
+      "train",
+      "dev",
+      "test"
+    ],
+    "required_columns": [
+      "event_name",
+      "tweet_id",
+      "image_id",
+      "tweet_text",
+      "image",
+      "label",
+      "label_text",
+      "label_image",
+      "label_text_image"
+    ],
+    "event_order": [
+      "california_wildfires",
+      "hurricane_harvey",
+      "hurricane_irma",
+      "hurricane_maria",
+      "iraq_iran_earthquake",
+      "mexico_earthquake",
+      "srilanka_floods"
+    ],
+    "expected_original_rows": 18082,
+    "expected_retained_rows": 17912,
+    "expected_retained_event_counts": {
+      "california_wildfires": 1576,
+      "hurricane_harvey": 4380,
+      "hurricane_irma": 4462,
+      "hurricane_maria": 4525,
+      "iraq_iran_earthquake": 585,
+      "mexico_earthquake": 1366,
+      "srilanka_floods": 1018
+    },
+    "quarantine_keys": [
+      "text_hash",
+      "image_sha256"
+    ]
+  },
+  "events": [
+    "california_wildfires",
+    "hurricane_harvey",
+    "hurricane_irma",
+    "hurricane_maria",
+    "iraq_iran_earthquake",
+    "mexico_earthquake",
+    "srilanka_floods"
+  ],
+  "tasks": {
+    "informative": {
+      "source_file_stem": "task_informative_text_img",
+      "expected_original_disagreements": 5374,
+      "expected_retained_disagreements": 5267,
+      "label_order": [
+        "not_informative",
+        "informative"
+      ],
+      "label_map": {
+        "not_informative": "not_informative",
+        "informative": "informative"
+      },
+      "manifest": "manifest_informative.tsv",
+      "num_classes": 2,
+      "labels": [
+        "not_informative",
+        "informative"
+      ]
+    },
+    "humanitarian5": {
+      "source_file_stem": "task_humanitarian_text_img",
+      "expected_original_disagreements": 9894,
+      "expected_retained_disagreements": 9780,
+      "label_order": [
+        "not_humanitarian",
+        "affected_individuals",
+        "infrastructure_and_utility_damage",
+        "rescue_volunteering_or_donation_effort",
+        "other_relevant_information"
+      ],
+      "label_map": {
+        "not_humanitarian": "not_humanitarian",
+        "affected_individuals": "affected_individuals",
+        "injured_or_dead_people": "affected_individuals",
+        "missing_or_found_people": "affected_individuals",
+        "infrastructure_and_utility_damage": "infrastructure_and_utility_damage",
+        "vehicle_damage": "infrastructure_and_utility_damage",
+        "rescue_volunteering_or_donation_effort": "rescue_volunteering_or_donation_effort",
+        "other_relevant_information": "other_relevant_information"
+      },
+      "manifest": "manifest_humanitarian5.tsv",
+      "num_classes": 5,
+      "labels": [
+        "not_humanitarian",
+        "affected_individuals",
+        "infrastructure_and_utility_damage",
+        "rescue_volunteering_or_donation_effort",
+        "other_relevant_information"
+      ]
+    }
+  },
+  "feature_extractor": {
+    "model_id": "openai/clip-vit-large-patch14",
+    "revision": "32bd64288804d66eefd0ccbe215aa642df71cc41",
+    "dimension": 768,
+    "dtype": "float32",
+    "l2_normalized": true,
+    "text_batch_size": 256,
+    "image_batch_size": 96,
+    "expected_rows": 17912
+  },
+  "models": {
+    "methods": [
+      "q0",
+      "cross_conditioned_natural_erm",
+      "direct_joint_natural_erm",
+      "anchored_rank8_natural_erm",
+      "direct_joint_event_relation_groupdro",
+      "agreed_fusion_natural_erm"
+    ],
+    "hidden_dim": 256,
+    "dropout": 0.0,
+    "rank8": 8,
+    "groupdro": {
+      "groups": "source_event_x_agreement_disagreement",
+      "adversary_step_size": 0.01,
+      "adjustment": 0.0
+    }
+  },
+  "optimizer": {
+    "name": "AdamW",
+    "full_batch": true,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "epsilon": 1e-08,
+    "gradient_clip_l2": 5.0,
+    "dtype": "float32",
+    "amp": false,
+    "tf32": false
+  },
+  "selection": {
+    "seed": 13,
+    "folds": "leave_one_source_event_out",
+    "source_event_weighting": "equal",
+    "within_event_weighting": "natural_row_frequency",
+    "q0_candidates": [
+      10,
+      20,
+      40,
+      80,
+      120,
+      160,
+      200,
+      240,
+      280,
+      320,
+      360,
+      400
+    ],
+    "q0_sentinel_epoch": 480,
+    "head_candidates": [
+      10,
+      20,
+      40,
+      80,
+      120,
+      160,
+      200,
+      240,
+      320,
+      400,
+      480,
+      640,
+      800
+    ],
+    "head_sentinel_epoch": 960,
+    "nll_tie": 0.005,
+    "rank8_gate": 0.005
+  },
+  "outer": {
+    "seeds": [
+      13,
+      37,
+      71
+    ],
+    "device": "auto"
+  },
+  "paths": {
+    "manifest_dir": "prepared",
+    "feature_dir": "features",
+    "prediction_dir": "predictions"
+  },
+  "selected_epochs": {
+    "informative": {
+      "california_wildfires": {
+        "q0": 120,
+        "cross_conditioned_natural_erm": 80,
+        "direct_joint_natural_erm": 120,
+        "anchored_rank8_natural_erm": 120,
+        "direct_joint_event_relation_groupdro": 120,
+        "agreed_fusion_natural_erm": 80
+      },
+      "hurricane_harvey": {
+        "q0": 120,
+        "cross_conditioned_natural_erm": 80,
+        "direct_joint_natural_erm": 120,
+        "anchored_rank8_natural_erm": 120,
+        "direct_joint_event_relation_groupdro": 120,
+        "agreed_fusion_natural_erm": 80
+      },
+      "hurricane_irma": {
+        "q0": 120,
+        "cross_conditioned_natural_erm": 80,
+        "direct_joint_natural_erm": 120,
+        "anchored_rank8_natural_erm": 160,
+        "direct_joint_event_relation_groupdro": 120,
+        "agreed_fusion_natural_erm": 80
+      },
+      "hurricane_maria": {
+        "q0": 120,
+        "cross_conditioned_natural_erm": 80,
+        "direct_joint_natural_erm": 120,
+        "anchored_rank8_natural_erm": 120,
+        "direct_joint_event_relation_groupdro": 120,
+        "agreed_fusion_natural_erm": 80
+      },
+      "iraq_iran_earthquake": {
+        "q0": 120,
+        "cross_conditioned_natural_erm": 120,
+        "direct_joint_natural_erm": 120,
+        "anchored_rank8_natural_erm": 160,
+        "direct_joint_event_relation_groupdro": 120,
+        "agreed_fusion_natural_erm": 80
+      },
+      "mexico_earthquake": {
+        "q0": 120,
+        "cross_conditioned_natural_erm": 120,
+        "direct_joint_natural_erm": 120,
+        "anchored_rank8_natural_erm": 160,
+        "direct_joint_event_relation_groupdro": 160,
+        "agreed_fusion_natural_erm": 80
+      },
+      "srilanka_floods": {
+        "q0": 120,
+        "cross_conditioned_natural_erm": 80,
+        "direct_joint_natural_erm": 120,
+        "anchored_rank8_natural_erm": 120,
+        "direct_joint_event_relation_groupdro": 120,
+        "agreed_fusion_natural_erm": 80
+      }
+    },
+    "humanitarian5": {
+      "california_wildfires": {
+        "q0": 200,
+        "cross_conditioned_natural_erm": 160,
+        "direct_joint_natural_erm": 200,
+        "anchored_rank8_natural_erm": 160,
+        "direct_joint_event_relation_groupdro": 240,
+        "agreed_fusion_natural_erm": 160
+      },
+      "hurricane_harvey": {
+        "q0": 200,
+        "cross_conditioned_natural_erm": 120,
+        "direct_joint_natural_erm": 200,
+        "anchored_rank8_natural_erm": 120,
+        "direct_joint_event_relation_groupdro": 240,
+        "agreed_fusion_natural_erm": 120
+      },
+      "hurricane_irma": {
+        "q0": 160,
+        "cross_conditioned_natural_erm": 120,
+        "direct_joint_natural_erm": 200,
+        "anchored_rank8_natural_erm": 200,
+        "direct_joint_event_relation_groupdro": 240,
+        "agreed_fusion_natural_erm": 160
+      },
+      "hurricane_maria": {
+        "q0": 160,
+        "cross_conditioned_natural_erm": 120,
+        "direct_joint_natural_erm": 200,
+        "anchored_rank8_natural_erm": 160,
+        "direct_joint_event_relation_groupdro": 240,
+        "agreed_fusion_natural_erm": 160
+      },
+      "iraq_iran_earthquake": {
+        "q0": 200,
+        "cross_conditioned_natural_erm": 160,
+        "direct_joint_natural_erm": 200,
+        "anchored_rank8_natural_erm": 120,
+        "direct_joint_event_relation_groupdro": 240,
+        "agreed_fusion_natural_erm": 160
+      },
+      "mexico_earthquake": {
+        "q0": 200,
+        "cross_conditioned_natural_erm": 120,
+        "direct_joint_natural_erm": 200,
+        "anchored_rank8_natural_erm": 120,
+        "direct_joint_event_relation_groupdro": 200,
+        "agreed_fusion_natural_erm": 160
+      },
+      "srilanka_floods": {
+        "q0": 200,
+        "cross_conditioned_natural_erm": 160,
+        "direct_joint_natural_erm": 200,
+        "anchored_rank8_natural_erm": 120,
+        "direct_joint_event_relation_groupdro": 240,
+        "agreed_fusion_natural_erm": 160
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+# Core scientific stack (frozen-CLIP CrisisMMD, full-CLIP fine-tuning, MVSA-Single,
+# smoke tests, and instant table/figure regeneration)
+numpy>=1.26.4,<3
+pandas>=2.2.3,<3
+Pillow>=11.1.0,<13
+matplotlib>=3.10.0,<4
+torch>=2.5.1
+transformers>=4.45.2
+
+# Note for the zero-shot Qwen3-VL-8B-Instruct evaluation (`scripts/run_qwen3vl.py`):
+# Qwen3-VL support requires `transformers>=4.57.1` (tested in an isolated
+# environment with torch==2.8.0+cu128, torchvision==0.23.0+cu128,
+# transformers==4.57.1, tokenizers==0.22.2, and huggingface-hub==0.36.2).

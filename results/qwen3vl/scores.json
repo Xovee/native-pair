@@ -1,0 +1,4405 @@
+{
+  "model": "Qwen/Qwen3-VL-8B-Instruct",
+  "revision": "1610d9f98460d59272cd9963efdf92f0cd3c8dc9",
+  "task": "Humanitarian-5",
+  "n": 17912,
+  "events": [
+    "california_wildfires",
+    "hurricane_harvey",
+    "hurricane_irma",
+    "hurricane_maria",
+    "iraq_iran_earthquake",
+    "mexico_earthquake",
+    "srilanka_floods"
+  ],
+  "mapping_count": 5,
+  "uncertainty_unit": "seven events, not mappings or individual posts",
+  "ordering_tolerance_nats": 0.003,
+  "primary_definition": {
+    "independent": "outer product of mean text probability vector and mean image probability vector",
+    "joint": "mean of five joint probability matrices in semantic coordinates"
+  },
+  "candidate_coverage": {
+    "text": {
+      "min": 0.9926248451691594,
+      "median": 1.0000000001473672
+    },
+    "image": {
+      "min": 0.9999998327199615,
+      "median": 1.000000001301069
+    },
+    "joint": {
+      "min": 0.9961930537522095,
+      "median": 0.9999997786835855
+    }
+  },
+  "primary": {
+    "equal_event_means": {
+      "full": {
+        "total_n": 17912,
+        "independent": {
+          "joint_nll": 6.968024323392265,
+          "relation_mass_nll": 1.6093551866752374,
+          "conditional_nll": 5.358669136717027,
+          "predicted_agreement_mass": 0.46438824598306855,
+          "native_pair_macro_f1": 0.23531273172386194
+        },
+        "joint": {
+          "joint_nll": 5.455244070440151,
+          "relation_mass_nll": 1.1860450347451412,
+          "conditional_nll": 4.269199035695009,
+          "predicted_agreement_mass": 0.4082281097680892,
+          "native_pair_macro_f1": 0.21574132366230106
+        },
+        "joint_minus_independent": {
+          "joint_nll": -1.5127802529521144,
+          "relation_mass_nll": -0.4233101519300959,
+          "conditional_nll": -1.0894701010220182,
+          "predicted_agreement_mass": -0.05616013621497926,
+          "native_pair_macro_f1": -0.019571408061560932
+        },
+        "joint_nll_difference_event_bootstrap_95ci": [
+          -2.039709318997673,
+          -0.9730228039473102
+        ],
+        "events_joint_lower_nll": 7,
+        "events_joint_higher_nll": 0,
+        "events_numerically_tied": 0
+      },
+      "agreement": {
+        "total_n": 8132,
+        "independent": {
+          "joint_nll": 5.13541342897704,
+          "relation_mass_nll": 1.6987045344544753,
+          "conditional_nll": 3.4367088945225652,
+          "predicted_agreement_mass": 0.6328240205061789,
+          "native_pair_macro_f1": 0.09295718076474116
+        },
+        "joint": {
+          "joint_nll": 4.39710251032684,
+          "relation_mass_nll": 1.6859727544479541,
+          "conditional_nll": 2.7111297558788854,
+          "predicted_agreement_mass": 0.5435386042587592,
+          "native_pair_macro_f1": 0.08526863283824149
+        },
+        "joint_minus_independent": {
+          "joint_nll": -0.7383109186502009,
+          "relation_mass_nll": -0.012731780006521294,
+          "conditional_nll": -0.7255791386436797,
+          "predicted_agreement_mass": -0.08928541624741956,
+          "native_pair_macro_f1": -0.007688547926499659
+        },
+        "joint_nll_difference_event_bootstrap_95ci": [
+          -1.3343062847703182,
+          -0.22199520474528786
+        ],
+        "events_joint_lower_nll": 5,
+        "events_joint_higher_nll": 2,
+        "events_numerically_tied": 0
+      },
+      "disagreement": {
+        "total_n": 9780,
+        "independent": {
+          "joint_nll": 8.691952497046286,
+          "relation_mass_nll": 1.5823244768938782,
+          "conditional_nll": 7.1096280201524085,
+          "predicted_agreement_mass": 0.2977295821915202,
+          "native_pair_macro_f1": 0.18467253164762928
+        },
+        "joint": {
+          "joint_nll": 6.551141807257643,
+          "relation_mass_nll": 0.8550647346841371,
+          "conditional_nll": 5.696077072573504,
+          "predicted_agreement_mass": 0.2681458094945957,
+          "native_pair_macro_f1": 0.17294338738428003
+        },
+        "joint_minus_independent": {
+          "joint_nll": -2.1408106897886428,
+          "relation_mass_nll": -0.727259742209741,
+          "conditional_nll": -1.413550947578903,
+          "predicted_agreement_mass": -0.029583772696924474,
+          "native_pair_macro_f1": -0.01172914426334927
+        },
+        "joint_nll_difference_event_bootstrap_95ci": [
+          -2.6449796099235345,
+          -1.5542136828833333
+        ],
+        "events_joint_lower_nll": 7,
+        "events_joint_higher_nll": 0,
+        "events_numerically_tied": 0
+      }
+    },
+    "by_event": {
+      "california_wildfires": {
+        "full": {
+          "n": 1576,
+          "independent": {
+            "joint_nll": 9.51140069094298,
+            "relation_mass_nll": 1.4168889837031795,
+            "conditional_nll": 8.0945117072398,
+            "predicted_agreement_mass": 0.3417034540756491,
+            "native_pair_macro_f1": 0.16659108444657408
+          },
+          "joint": {
+            "joint_nll": 7.871207948970052,
+            "relation_mass_nll": 1.194681179111471,
+            "conditional_nll": 6.676526769858582,
+            "predicted_agreement_mass": 0.3045441366813814,
+            "native_pair_macro_f1": 0.13369980078083865
+          },
+          "joint_minus_independent": {
+            "joint_nll": -1.6401927419729274,
+            "relation_mass_nll": -0.2222078045917084,
+            "conditional_nll": -1.4179849373812177,
+            "predicted_agreement_mass": -0.0371593173942677,
+            "native_pair_macro_f1": -0.03289128366573543
+          }
+        },
+        "agreement": {
+          "n": 519,
+          "independent": {
+            "joint_nll": 6.483684692646667,
+            "relation_mass_nll": 2.081279883882167,
+            "conditional_nll": 4.4024048087645005,
+            "predicted_agreement_mass": 0.4956646968878628,
+            "native_pair_macro_f1": 0.07323266031491002
+          },
+          "joint": {
+            "joint_nll": 6.5727570655513,
+            "relation_mass_nll": 2.3130115383597443,
+            "conditional_nll": 4.259745527191555,
+            "predicted_agreement_mass": 0.41883152327752926,
+            "native_pair_macro_f1": 0.06884784919721629
+          },
+          "joint_minus_independent": {
+            "joint_nll": 0.08907237290463232,
+            "relation_mass_nll": 0.23173165447757738,
+            "conditional_nll": -0.1426592815729455,
+            "predicted_agreement_mass": -0.07683317361033354,
+            "native_pair_macro_f1": -0.004384811117693732
+          }
+        },
+        "disagreement": {
+          "n": 1057,
+          "independent": {
+            "joint_nll": 10.998046483862359,
+            "relation_mass_nll": 1.0906648803986436,
+            "conditional_nll": 9.907381603463717,
+            "predicted_agreement_mass": 0.2661065902917902,
+            "native_pair_macro_f1": 0.12356366626677852
+          },
+          "joint": {
+            "joint_nll": 8.508763302323253,
+            "relation_mass_nll": 0.6455672184209752,
+            "conditional_nll": 7.863196083902276,
+            "predicted_agreement_mass": 0.24842762424675446,
+            "native_pair_macro_f1": 0.09677587128860735
+          },
+          "joint_minus_independent": {
+            "joint_nll": -2.489283181539106,
+            "relation_mass_nll": -0.4450976619776684,
+            "conditional_nll": -2.0441855195614416,
+            "predicted_agreement_mass": -0.017678966045035716,
+            "native_pair_macro_f1": -0.026787794978171173
+          }
+        }
+      },
+      "hurricane_harvey": {
+        "full": {
+          "n": 4380,
+          "independent": {
+            "joint_nll": 7.401723269526132,
+            "relation_mass_nll": 1.89187402659163,
+            "conditional_nll": 5.509849242934501,
+            "predicted_agreement_mass": 0.4694304008374798,
+            "native_pair_macro_f1": 0.24067013378798613
+          },
+          "joint": {
+            "joint_nll": 5.480778679295379,
+            "relation_mass_nll": 1.354015217610582,
+            "conditional_nll": 4.126763461684796,
+            "predicted_agreement_mass": 0.4112008368769194,
+            "native_pair_macro_f1": 0.23225031615503133
+          },
+          "joint_minus_independent": {
+            "joint_nll": -1.9209445902307527,
+            "relation_mass_nll": -0.5378588089810481,
+            "conditional_nll": -1.3830857812497053,
+            "predicted_agreement_mass": -0.05822956396056039,
+            "native_pair_macro_f1": -0.008419817632954796
+          }
+        },
+        "agreement": {
+          "n": 1962,
+          "independent": {
+            "joint_nll": 5.073729937099162,
+            "relation_mass_nll": 1.703260673774952,
+            "conditional_nll": 3.3704692633242104,
+            "predicted_agreement_mass": 0.6586573636720022,
+            "native_pair_macro_f1": 0.09777807696746779
+          },
+          "joint": {
+            "joint_nll": 4.089754383095602,
+            "relation_mass_nll": 1.7331227148561719,
+            "conditional_nll": 2.35663166823943,
+            "predicted_agreement_mass": 0.5796013616904451,
+            "native_pair_macro_f1": 0.09101935265758847
+          },
+          "joint_minus_independent": {
+            "joint_nll": -0.9839755540035604,
+            "relation_mass_nll": 0.029862041081219814,
+            "conditional_nll": -1.0138375950847802,
+            "predicted_agreement_mass": -0.07905600198155716,
+            "native_pair_macro_f1": -0.006758724309879324
+          }
+        },
+        "disagreement": {
+          "n": 2418,
+          "independent": {
+            "joint_nll": 9.290690564076053,
+            "relation_mass_nll": 2.044917615601689,
+            "conditional_nll": 7.2457729484743645,
+            "predicted_agreement_mass": 0.31588891982782996,
+            "native_pair_macro_f1": 0.17990926267504725
+          },
+          "joint": {
+            "joint_nll": 6.609475812936389,
+            "relation_mass_nll": 1.0464019382078331,
+            "conditional_nll": 5.563073874728555,
+            "predicted_agreement_mass": 0.2745582274128428,
+            "native_pair_macro_f1": 0.18430614364547765
+          },
+          "joint_minus_independent": {
+            "joint_nll": -2.681214751139664,
+            "relation_mass_nll": -0.9985156773938559,
+            "conditional_nll": -1.6826990737458098,
+            "predicted_agreement_mass": -0.04133069241498716,
+            "native_pair_macro_f1": 0.004396880970430395
+          }
+        }
+      },
+      "hurricane_irma": {
+        "full": {
+          "n": 4462,
+          "independent": {
+            "joint_nll": 8.881269223418245,
+            "relation_mass_nll": 2.42245250892323,
+            "conditional_nll": 6.458816714495016,
+            "predicted_agreement_mass": 0.5261038470170357,
+            "native_pair_macro_f1": 0.21071853965627965
+          },
+          "joint": {
+            "joint_nll": 6.16767598737743,
+            "relation_mass_nll": 1.4949169191021316,
+            "conditional_nll": 4.6727590682752975,
+            "predicted_agreement_mass": 0.4310644349456374,
+            "native_pair_macro_f1": 0.18460468208368638
+          },
+          "joint_minus_independent": {
+            "joint_nll": -2.7135932360408157,
+            "relation_mass_nll": -0.9275355898210984,
+            "conditional_nll": -1.7860576462197182,
+            "predicted_agreement_mass": -0.09503941207139832,
+            "native_pair_macro_f1": -0.02611385757259327
+          }
+        },
+        "agreement": {
+          "n": 1863,
+          "independent": {
+            "joint_nll": 6.607504339374298,
+            "relation_mass_nll": 1.2081432108125616,
+            "conditional_nll": 5.399361128561736,
+            "predicted_agreement_mass": 0.6531151741625716,
+            "native_pair_macro_f1": 0.08350635358021806
+          },
+          "joint": {
+            "joint_nll": 4.397780558657503,
+            "relation_mass_nll": 1.6894085117273074,
+            "conditional_nll": 2.708372046930196,
+            "predicted_agreement_mass": 0.5129914439776129,
+            "native_pair_macro_f1": 0.0819703103301862
+          },
+          "joint_minus_independent": {
+            "joint_nll": -2.2097237807167946,
+            "relation_mass_nll": 0.48126530091474584,
+            "conditional_nll": -2.6909890816315403,
+            "predicted_agreement_mass": -0.14012373018495872,
+            "native_pair_macro_f1": -0.0015360432500318572
+          }
+        },
+        "disagreement": {
+          "n": 2599,
+          "independent": {
+            "joint_nll": 10.51113608720196,
+            "relation_mass_nll": 3.29288660756893,
+            "conditional_nll": 7.218249479633029,
+            "predicted_agreement_mass": 0.43506032932864275,
+            "native_pair_macro_f1": 0.16837903395262452
+          },
+          "joint": {
+            "joint_nll": 7.43636209115012,
+            "relation_mass_nll": 1.3555025916451475,
+            "conditional_nll": 6.080859499504972,
+            "predicted_agreement_mass": 0.37233799484307095,
+            "native_pair_macro_f1": 0.14651736027757042
+          },
+          "joint_minus_independent": {
+            "joint_nll": -3.0747739960518397,
+            "relation_mass_nll": -1.9373840159237825,
+            "conditional_nll": -1.1373899801280576,
+            "predicted_agreement_mass": -0.0627223344855718,
+            "native_pair_macro_f1": -0.021861673675054094
+          }
+        }
+      },
+      "hurricane_maria": {
+        "full": {
+          "n": 4525,
+          "independent": {
+            "joint_nll": 7.07498122954745,
+            "relation_mass_nll": 1.7564854452084293,
+            "conditional_nll": 5.31849578433902,
+            "predicted_agreement_mass": 0.47945433730679515,
+            "native_pair_macro_f1": 0.23908019177727025
+          },
+          "joint": {
+            "joint_nll": 5.308946147186476,
+            "relation_mass_nll": 1.2511298019657116,
+            "conditional_nll": 4.057816345220764,
+            "predicted_agreement_mass": 0.39289144182238805,
+            "native_pair_macro_f1": 0.21392906460277725
+          },
+          "joint_minus_independent": {
+            "joint_nll": -1.7660350823609736,
+            "relation_mass_nll": -0.5053556432427178,
+            "conditional_nll": -1.260679439118256,
+            "predicted_agreement_mass": -0.0865628954844071,
+            "native_pair_macro_f1": -0.025151127174493
+          }
+        },
+        "agreement": {
+          "n": 2229,
+          "independent": {
+            "joint_nll": 5.704518298696509,
+            "relation_mass_nll": 1.7784600123306133,
+            "conditional_nll": 3.9260582863658953,
+            "predicted_agreement_mass": 0.6575686433433839,
+            "native_pair_macro_f1": 0.08981784030703707
+          },
+          "joint": {
+            "joint_nll": 4.542848304800131,
+            "relation_mass_nll": 1.6892175952242143,
+            "conditional_nll": 2.853630709575917,
+            "predicted_agreement_mass": 0.5262904582346144,
+            "native_pair_macro_f1": 0.07716016390113595
+          },
+          "joint_minus_independent": {
+            "joint_nll": -1.1616699938963775,
+            "relation_mass_nll": -0.08924241710639902,
+            "conditional_nll": -1.0724275767899782,
+            "predicted_agreement_mass": -0.13127818510876954,
+            "native_pair_macro_f1": -0.012657676405901125
+          }
+        },
+        "disagreement": {
+          "n": 2296,
+          "independent": {
+            "joint_nll": 8.405452428531223,
+            "relation_mass_nll": 1.735152121987459,
+            "conditional_nll": 6.670300306543765,
+            "predicted_agreement_mass": 0.306537617726849,
+            "native_pair_macro_f1": 0.19159846792213123
+          },
+          "joint": {
+            "joint_nll": 6.05268834695963,
+            "relation_mass_nll": 0.8258259295035152,
+            "conditional_nll": 5.226862417456115,
+            "predicted_agreement_mass": 0.2633851667427484,
+            "native_pair_macro_f1": 0.17939862073820778
+          },
+          "joint_minus_independent": {
+            "joint_nll": -2.3527640815715936,
+            "relation_mass_nll": -0.9093261924839439,
+            "conditional_nll": -1.44343788908765,
+            "predicted_agreement_mass": -0.04315245098410059,
+            "native_pair_macro_f1": -0.012199847183923446
+          }
+        }
+      },
+      "iraq_iran_earthquake": {
+        "full": {
+          "n": 585,
+          "independent": {
+            "joint_nll": 5.994705550979281,
+            "relation_mass_nll": 1.0795095751862516,
+            "conditional_nll": 4.915195975793029,
+            "predicted_agreement_mass": 0.36892599530048714,
+            "native_pair_macro_f1": 0.2670603161736594
+          },
+          "joint": {
+            "joint_nll": 4.517886135260655,
+            "relation_mass_nll": 1.0316630418507537,
+            "conditional_nll": 3.486223093409901,
+            "predicted_agreement_mass": 0.33669943576061,
+            "native_pair_macro_f1": 0.275154590837831
+          },
+          "joint_minus_independent": {
+            "joint_nll": -1.4768194157186256,
+            "relation_mass_nll": -0.04784653333549782,
+            "conditional_nll": -1.4289728823831283,
+            "predicted_agreement_mass": -0.03222655953987713,
+            "native_pair_macro_f1": 0.008094274664171619
+          }
+        },
+        "agreement": {
+          "n": 233,
+          "independent": {
+            "joint_nll": 4.296231306778459,
+            "relation_mass_nll": 1.6555197350853033,
+            "conditional_nll": 2.6407115716931555,
+            "predicted_agreement_mass": 0.5802684782955381,
+            "native_pair_macro_f1": 0.11509481555890395
+          },
+          "joint": {
+            "joint_nll": 4.049178196351012,
+            "relation_mass_nll": 1.6855150709332458,
+            "conditional_nll": 2.3636631254177667,
+            "predicted_agreement_mass": 0.49853442326299746,
+            "native_pair_macro_f1": 0.09946378300030846
+          },
+          "joint_minus_independent": {
+            "joint_nll": -0.24705311042744693,
+            "relation_mass_nll": 0.02999533584794256,
+            "conditional_nll": -0.2770484462753888,
+            "predicted_agreement_mass": -0.08173405503254061,
+            "native_pair_macro_f1": -0.015631032558595492
+          }
+        },
+        "disagreement": {
+          "n": 352,
+          "independent": {
+            "joint_nll": 7.11897969557812,
+            "relation_mass_nll": 0.6982301227530724,
+            "conditional_nll": 6.4207495728250485,
+            "predicted_agreement_mass": 0.22903168127251305,
+            "native_pair_macro_f1": 0.19685456077418195
+          },
+          "joint": {
+            "joint_nll": 4.828138833459366,
+            "relation_mass_nll": 0.5988575794183085,
+            "conditional_nll": 4.229281254041057,
+            "predicted_agreement_mass": 0.2295757082377228,
+            "native_pair_macro_f1": 0.21392994069261817
+          },
+          "joint_minus_independent": {
+            "joint_nll": -2.2908408621187544,
+            "relation_mass_nll": -0.09937254333476386,
+            "conditional_nll": -2.1914683187839916,
+            "predicted_agreement_mass": 0.0005440269652097485,
+            "native_pair_macro_f1": 0.017075379918436218
+          }
+        }
+      },
+      "mexico_earthquake": {
+        "full": {
+          "n": 1366,
+          "independent": {
+            "joint_nll": 6.724723340139819,
+            "relation_mass_nll": 1.967476234190776,
+            "conditional_nll": 4.757247105949044,
+            "predicted_agreement_mass": 0.36441999427893024,
+            "native_pair_macro_f1": 0.2687867080971268
+          },
+          "joint": {
+            "joint_nll": 6.0035097234831944,
+            "relation_mass_nll": 1.387031325283168,
+            "conditional_nll": 4.6164783982000275,
+            "predicted_agreement_mass": 0.317297823617865,
+            "native_pair_macro_f1": 0.21793279726934148
+          },
+          "joint_minus_independent": {
+            "joint_nll": -0.721213616656625,
+            "relation_mass_nll": -0.580444908907608,
+            "conditional_nll": -0.1407687077490163,
+            "predicted_agreement_mass": -0.04712217066106522,
+            "native_pair_macro_f1": -0.050853910827785315
+          }
+        },
+        "agreement": {
+          "n": 599,
+          "independent": {
+            "joint_nll": 6.309115330726032,
+            "relation_mass_nll": 2.8000594085138673,
+            "conditional_nll": 3.5090559222121653,
+            "predicted_agreement_mass": 0.5183337526120216,
+            "native_pair_macro_f1": 0.09544174286643153
+          },
+          "joint": {
+            "joint_nll": 5.597793898699112,
+            "relation_mass_nll": 2.1587124597595055,
+            "conditional_nll": 3.439081438939606,
+            "predicted_agreement_mass": 0.4485241039456443,
+            "native_pair_macro_f1": 0.07650049410551381
+          },
+          "joint_minus_independent": {
+            "joint_nll": -0.7113214320269199,
+            "relation_mass_nll": -0.6413469487543617,
+            "conditional_nll": -0.0699744832725595,
+            "predicted_agreement_mass": -0.06980964866637734,
+            "native_pair_macro_f1": -0.018941248760917725
+          }
+        },
+        "disagreement": {
+          "n": 767,
+          "independent": {
+            "joint_nll": 7.0492985652230775,
+            "relation_mass_nll": 1.3172580837089876,
+            "conditional_nll": 5.7320404815140895,
+            "predicted_agreement_mass": 0.2442187671061508,
+            "native_pair_macro_f1": 0.22742407844220247
+          },
+          "joint": {
+            "joint_nll": 6.320359500596189,
+            "relation_mass_nll": 0.784375524042847,
+            "conditional_nll": 5.535983976553342,
+            "predicted_agreement_mass": 0.21481471812068137,
+            "native_pair_macro_f1": 0.19043186674099993
+          },
+          "joint_minus_independent": {
+            "joint_nll": -0.7289390646268883,
+            "relation_mass_nll": -0.5328825596661405,
+            "conditional_nll": -0.19605650496074745,
+            "predicted_agreement_mass": -0.029404048985469444,
+            "native_pair_macro_f1": -0.03699221170120254
+          }
+        }
+      },
+      "srilanka_floods": {
+        "full": {
+          "n": 1018,
+          "independent": {
+            "joint_nll": 3.1873669591919467,
+            "relation_mass_nll": 0.7307995329231622,
+            "conditional_nll": 2.4565674262687835,
+            "predicted_agreement_mass": 0.7006796930651025,
+            "native_pair_macro_f1": 0.25428214812813743
+          },
+          "joint": {
+            "joint_nll": 2.8367038715078663,
+            "relation_mass_nll": 0.5888777582921689,
+            "conditional_nll": 2.247826113215697,
+            "predicted_agreement_mass": 0.6638986586718235,
+            "native_pair_macro_f1": 0.2526180139066011
+          },
+          "joint_minus_independent": {
+            "joint_nll": -0.3506630876840804,
+            "relation_mass_nll": -0.1419217746309933,
+            "conditional_nll": -0.2087413130530864,
+            "predicted_agreement_mass": -0.036781034393278955,
+            "native_pair_macro_f1": -0.0016641342215363286
+          }
+        },
+        "agreement": {
+          "n": 727,
+          "independent": {
+            "joint_nll": 1.4731100975181557,
+            "relation_mass_nll": 0.6642088167818636,
+            "conditional_nll": 0.8089012807362921,
+            "predicted_agreement_mass": 0.8661600345698713,
+            "native_pair_macro_f1": 0.09582877575821967
+          },
+          "joint": {
+            "joint_nll": 1.5296051651332159,
+            "relation_mass_nll": 0.5328213902754897,
+            "conditional_nll": 0.9967837748577263,
+            "predicted_agreement_mass": 0.8199969154224713,
+            "native_pair_macro_f1": 0.10191847667574132
+          },
+          "joint_minus_independent": {
+            "joint_nll": 0.05649506761506018,
+            "relation_mass_nll": -0.13138742650637392,
+            "conditional_nll": 0.1878824941214342,
+            "predicted_agreement_mass": -0.04616311914740001,
+            "native_pair_macro_f1": 0.0060897009175216454
+          }
+        },
+        "disagreement": {
+          "n": 291,
+          "independent": {
+            "joint_nll": 7.47006365485121,
+            "relation_mass_nll": 0.8971619062383656,
+            "conditional_nll": 6.5729017486128445,
+            "predicted_agreement_mass": 0.2872631697868654,
+            "native_pair_macro_f1": 0.20497865150043906
+          },
+          "joint": {
+            "joint_nll": 6.102204763378556,
+            "relation_mass_nll": 0.7289223615503333,
+            "conditional_nll": 5.373282401828223,
+            "predicted_agreement_mass": 0.273921226858349,
+            "native_pair_macro_f1": 0.1992439083064788
+          },
+          "joint_minus_independent": {
+            "joint_nll": -1.367858891472654,
+            "relation_mass_nll": -0.16823954468803226,
+            "conditional_nll": -1.1996193467846217,
+            "predicted_agreement_mass": -0.01334194292851637,
+            "native_pair_macro_f1": -0.005734743193960251
+          }
+        }
+      }
+    },
+    "full_vs_agreement_joint_nll_ordering_changes": [
+      "california_wildfires",
+      "srilanka_floods"
+    ],
+    "full_vs_conditioned_agreement_nll_ordering_changes": [
+      "srilanka_floods"
+    ]
+  },
+  "by_mapping": {
+    "0": {
+      "equal_event_means": {
+        "full": {
+          "total_n": 17912,
+          "independent": {
+            "joint_nll": 14.213627634109512,
+            "relation_mass_nll": 3.2338001380393386,
+            "conditional_nll": 10.979827496070174,
+            "predicted_agreement_mass": 0.5312301773253203,
+            "native_pair_macro_f1": 0.20495956283607036
+          },
+          "joint": {
+            "joint_nll": 8.345135378523892,
+            "relation_mass_nll": 1.983177553306312,
+            "conditional_nll": 6.361957825217581,
+            "predicted_agreement_mass": 0.45054564540085285,
+            "native_pair_macro_f1": 0.19549964991300925
+          },
+          "joint_minus_independent": {
+            "joint_nll": -5.86849225558562,
+            "relation_mass_nll": -1.2506225847330263,
+            "conditional_nll": -4.617869670852594,
+            "predicted_agreement_mass": -0.08068453192446752,
+            "native_pair_macro_f1": -0.009459912923061127
+          },
+          "joint_nll_difference_event_bootstrap_95ci": [
+            -6.949590230607902,
+            -4.465553045599685
+          ],
+          "events_joint_lower_nll": 7,
+          "events_joint_higher_nll": 0,
+          "events_numerically_tied": 0
+        },
+        "agreement": {
+          "total_n": 8132,
+          "independent": {
+            "joint_nll": 11.10530691073993,
+            "relation_mass_nll": 2.7980662297425423,
+            "conditional_nll": 8.307240680997388,
+            "predicted_agreement_mass": 0.7243954966951728,
+            "native_pair_macro_f1": 0.08789256809561538
+          },
+          "joint": {
+            "joint_nll": 6.849930999195836,
+            "relation_mass_nll": 2.5068525749444603,
+            "conditional_nll": 4.3430784242513765,
+            "predicted_agreement_mass": 0.6131389329997524,
+            "native_pair_macro_f1": 0.0754570935097495
+          },
+          "joint_minus_independent": {
+            "joint_nll": -4.2553759115440934,
+            "relation_mass_nll": -0.29121365479808203,
+            "conditional_nll": -3.9641622567460115,
+            "predicted_agreement_mass": -0.11125656369542045,
+            "native_pair_macro_f1": -0.012435474585865884
+          },
+          "joint_nll_difference_event_bootstrap_95ci": [
+            -5.823749080678198,
+            -2.7426173016460824
+          ],
+          "events_joint_lower_nll": 7,
+          "events_joint_higher_nll": 0,
+          "events_numerically_tied": 0
+        },
+        "disagreement": {
+          "total_n": 9780,
+          "independent": {
+            "joint_nll": 17.139622629879472,
+            "relation_mass_nll": 3.6412286325972403,
+            "conditional_nll": 13.49839399728223,
+            "predicted_agreement_mass": 0.3448370950448894,
+            "native_pair_macro_f1": 0.157678564381132
+          },
+          "joint": {
+            "joint_nll": 9.852952945614957,
+            "relation_mass_nll": 1.6648985603715656,
+            "conditional_nll": 8.18805438524339,
+            "predicted_agreement_mass": 0.28405446671007006,
+            "native_pair_macro_f1": 0.15863138716395414
+          },
+          "joint_minus_independent": {
+            "joint_nll": -7.286669684264514,
+            "relation_mass_nll": -1.9763300722256747,
+            "conditional_nll": -5.310339612038839,
+            "predicted_agreement_mass": -0.06078262833481935,
+            "native_pair_macro_f1": 0.0009528227828221265
+          },
+          "joint_nll_difference_event_bootstrap_95ci": [
+            -7.996286972470281,
+            -6.482799079327902
+          ],
+          "events_joint_lower_nll": 7,
+          "events_joint_higher_nll": 0,
+          "events_numerically_tied": 0
+        }
+      },
+      "by_event": {
+        "california_wildfires": {
+          "full": {
+            "n": 1576,
+            "independent": {
+              "joint_nll": 18.865849466644633,
+              "relation_mass_nll": 3.1826036360983596,
+              "conditional_nll": 15.683245830546275,
+              "predicted_agreement_mass": 0.45729271685350115,
+              "native_pair_macro_f1": 0.15687611493598033
+            },
+            "joint": {
+              "joint_nll": 11.912846702979158,
+              "relation_mass_nll": 2.1571319642476845,
+              "conditional_nll": 9.755714738731475,
+              "predicted_agreement_mass": 0.33516971795090617,
+              "native_pair_macro_f1": 0.13222621071380317
+            },
+            "joint_minus_independent": {
+              "joint_nll": -6.953002763665475,
+              "relation_mass_nll": -1.0254716718506751,
+              "conditional_nll": -5.927531091814799,
+              "predicted_agreement_mass": -0.12212299890259498,
+              "native_pair_macro_f1": -0.024649904222177166
+            }
+          },
+          "agreement": {
+            "n": 519,
+            "independent": {
+              "joint_nll": 12.868154479258058,
+              "relation_mass_nll": 3.1334034150673458,
+              "conditional_nll": 9.734751064190712,
+              "predicted_agreement_mass": 0.6298569869141646,
+              "native_pair_macro_f1": 0.07455975281845129
+            },
+            "joint": {
+              "joint_nll": 9.449393031171601,
+              "relation_mass_nll": 3.5966635107597495,
+              "conditional_nll": 5.852729520411851,
+              "predicted_agreement_mass": 0.4405955312180285,
+              "native_pair_macro_f1": 0.05827255312232732
+            },
+            "joint_minus_independent": {
+              "joint_nll": -3.4187614480864568,
+              "relation_mass_nll": 0.4632600956924038,
+              "conditional_nll": -3.882021543778862,
+              "predicted_agreement_mass": -0.18926145569613606,
+              "native_pair_macro_f1": -0.016287199696123966
+            }
+          },
+          "disagreement": {
+            "n": 1057,
+            "independent": {
+              "joint_nll": 21.8107914708581,
+              "relation_mass_nll": 3.2067615497361044,
+              "conditional_nll": 18.60402992112199,
+              "predicted_agreement_mass": 0.37256153789277796,
+              "native_pair_macro_f1": 0.11966355492567565
+            },
+            "joint": {
+              "joint_nll": 13.122432753753163,
+              "relation_mass_nll": 1.4503042701703317,
+              "conditional_nll": 11.672128483582831,
+              "predicted_agreement_mass": 0.28340434700896056,
+              "native_pair_macro_f1": 0.10320884950022452
+            },
+            "joint_minus_independent": {
+              "joint_nll": -8.688358717104936,
+              "relation_mass_nll": -1.7564572795657727,
+              "conditional_nll": -6.93190143753916,
+              "predicted_agreement_mass": -0.0891571908838174,
+              "native_pair_macro_f1": -0.016454705425451133
+            }
+          }
+        },
+        "hurricane_harvey": {
+          "full": {
+            "n": 4380,
+            "independent": {
+              "joint_nll": 14.818726138809101,
+              "relation_mass_nll": 3.612242732567017,
+              "conditional_nll": 11.206483406242084,
+              "predicted_agreement_mass": 0.5245599789061712,
+              "native_pair_macro_f1": 0.21620918519465948
+            },
+            "joint": {
+              "joint_nll": 8.439876539563766,
+              "relation_mass_nll": 2.191939523014092,
+              "conditional_nll": 6.247937016549675,
+              "predicted_agreement_mass": 0.44537427875003693,
+              "native_pair_macro_f1": 0.21246404652541237
+            },
+            "joint_minus_independent": {
+              "joint_nll": -6.378849599245335,
+              "relation_mass_nll": -1.4203032095529249,
+              "conditional_nll": -4.958546389692409,
+              "predicted_agreement_mass": -0.0791857001561343,
+              "native_pair_macro_f1": -0.003745138669247111
+            }
+          },
+          "agreement": {
+            "n": 1962,
+            "independent": {
+              "joint_nll": 11.909603583523882,
+              "relation_mass_nll": 2.9670994009760445,
+              "conditional_nll": 8.94250418254784,
+              "predicted_agreement_mass": 0.7325649421545634,
+              "native_pair_macro_f1": 0.08829398905630698
+            },
+            "joint": {
+              "joint_nll": 6.820975287800316,
+              "relation_mass_nll": 2.556033434338781,
+              "conditional_nll": 4.264941853461535,
+              "predicted_agreement_mass": 0.6340494714874604,
+              "native_pair_macro_f1": 0.07995065005007108
+            },
+            "joint_minus_independent": {
+              "joint_nll": -5.0886282957235665,
+              "relation_mass_nll": -0.41106596663726336,
+              "conditional_nll": -4.677562329086305,
+              "predicted_agreement_mass": -0.09851547066710298,
+              "native_pair_macro_f1": -0.008343339006235892
+            }
+          },
+          "disagreement": {
+            "n": 2418,
+            "independent": {
+              "joint_nll": 17.17923004843259,
+              "relation_mass_nll": 4.135721316761181,
+              "conditional_nll": 13.04350873167141,
+              "predicted_agreement_mass": 0.35578175810660745,
+              "native_pair_macro_f1": 0.16202776422535436
+            },
+            "joint": {
+              "joint_nll": 9.753476314567859,
+              "relation_mass_nll": 1.896508483303985,
+              "conditional_nll": 7.856967831263872,
+              "predicted_agreement_mass": 0.2922805119382815,
+              "native_pair_macro_f1": 0.1713369562527282
+            },
+            "joint_minus_independent": {
+              "joint_nll": -7.425753733864731,
+              "relation_mass_nll": -2.239212833457196,
+              "conditional_nll": -5.186540900407539,
+              "predicted_agreement_mass": -0.06350124616832598,
+              "native_pair_macro_f1": 0.009309192027373847
+            }
+          }
+        },
+        "hurricane_irma": {
+          "full": {
+            "n": 4462,
+            "independent": {
+              "joint_nll": 17.888220559673822,
+              "relation_mass_nll": 4.641999664520136,
+              "conditional_nll": 13.246220895153686,
+              "predicted_agreement_mass": 0.6238879029559045,
+              "native_pair_macro_f1": 0.17850897904310578
+            },
+            "joint": {
+              "joint_nll": 9.890706030819272,
+              "relation_mass_nll": 2.706845073567191,
+              "conditional_nll": 7.183860957252081,
+              "predicted_agreement_mass": 0.5112526619260535,
+              "native_pair_macro_f1": 0.1544953328031199
+            },
+            "joint_minus_independent": {
+              "joint_nll": -7.99751452885455,
+              "relation_mass_nll": -1.935154590952945,
+              "conditional_nll": -6.062359937901604,
+              "predicted_agreement_mass": -0.11263524102985101,
+              "native_pair_macro_f1": -0.024013646239985892
+            }
+          },
+          "agreement": {
+            "n": 1863,
+            "independent": {
+              "joint_nll": 16.312329769994996,
+              "relation_mass_nll": 2.050594109400132,
+              "conditional_nll": 14.261735660594862,
+              "predicted_agreement_mass": 0.7800826817325535,
+              "native_pair_macro_f1": 0.07683019697042796
+            },
+            "joint": {
+              "joint_nll": 8.399798175090648,
+              "relation_mass_nll": 2.2605285243444224,
+              "conditional_nll": 6.1392696507462245,
+              "predicted_agreement_mass": 0.6359349589004314,
+              "native_pair_macro_f1": 0.07115683655955332
+            },
+            "joint_minus_independent": {
+              "joint_nll": -7.9125315949043475,
+              "relation_mass_nll": 0.20993441494429055,
+              "conditional_nll": -8.122466009848637,
+              "predicted_agreement_mass": -0.14414772283212207,
+              "native_pair_macro_f1": -0.005673360410874642
+            }
+          },
+          "disagreement": {
+            "n": 2599,
+            "independent": {
+              "joint_nll": 19.017841391213512,
+              "relation_mass_nll": 6.499555858898193,
+              "conditional_nll": 12.51828553231532,
+              "predicted_agreement_mass": 0.5119252739213154,
+              "native_pair_macro_f1": 0.1380152824789992
+            },
+            "joint": {
+              "joint_nll": 10.959409892005276,
+              "relation_mass_nll": 3.0267710955764318,
+              "conditional_nll": 7.9326387964288445,
+              "predicted_agreement_mass": 0.4218786260417649,
+              "native_pair_macro_f1": 0.11979702239055452
+            },
+            "joint_minus_independent": {
+              "joint_nll": -8.058431499208236,
+              "relation_mass_nll": -3.4727847633217617,
+              "conditional_nll": -4.585646735886475,
+              "predicted_agreement_mass": -0.09004664787955047,
+              "native_pair_macro_f1": -0.01821826008844467
+            }
+          }
+        },
+        "hurricane_maria": {
+          "full": {
+            "n": 4525,
+            "independent": {
+              "joint_nll": 13.887378590413356,
+              "relation_mass_nll": 3.3085773905435114,
+              "conditional_nll": 10.57880119986984,
+              "predicted_agreement_mass": 0.5377831331766768,
+              "native_pair_macro_f1": 0.2112261151512885
+            },
+            "joint": {
+              "joint_nll": 7.958678524173683,
+              "relation_mass_nll": 1.9680815787676693,
+              "conditional_nll": 5.990596945406014,
+              "predicted_agreement_mass": 0.44728523336129716,
+              "native_pair_macro_f1": 0.19855283153414938
+            },
+            "joint_minus_independent": {
+              "joint_nll": -5.9287000662396725,
+              "relation_mass_nll": -1.340495811775842,
+              "conditional_nll": -4.588204254463826,
+              "predicted_agreement_mass": -0.09049789981537965,
+              "native_pair_macro_f1": -0.012673283617139125
+            }
+          },
+          "agreement": {
+            "n": 2229,
+            "independent": {
+              "joint_nll": 12.616164492776475,
+              "relation_mass_nll": 2.8613161001624863,
+              "conditional_nll": 9.754848392613988,
+              "predicted_agreement_mass": 0.7480782607892232,
+              "native_pair_macro_f1": 0.08579406945442913
+            },
+            "joint": {
+              "joint_nll": 7.138234282400253,
+              "relation_mass_nll": 2.4195442019713176,
+              "conditional_nll": 4.718690080428936,
+              "predicted_agreement_mass": 0.6308527053456132,
+              "native_pair_macro_f1": 0.06929863760530064
+            },
+            "joint_minus_independent": {
+              "joint_nll": -5.477930210376222,
+              "relation_mass_nll": -0.4417718981911687,
+              "conditional_nll": -5.036158312185052,
+              "predicted_agreement_mass": -0.11722555544361002,
+              "native_pair_macro_f1": -0.016495431849128495
+            }
+          },
+          "disagreement": {
+            "n": 2296,
+            "independent": {
+              "joint_nll": 15.121497154713264,
+              "relation_mass_nll": 3.7427870666146372,
+              "conditional_nll": 11.378710088098627,
+              "predicted_agreement_mass": 0.33362466651798073,
+              "native_pair_macro_f1": 0.16516260905040578
+            },
+            "joint": {
+              "joint_nll": 8.755181231017314,
+              "relation_mass_nll": 1.529793169742873,
+              "conditional_nll": 7.225388061274441,
+              "predicted_agreement_mass": 0.26907447767617493,
+              "native_pair_macro_f1": 0.16683760743590895
+            },
+            "joint_minus_independent": {
+              "joint_nll": -6.36631592369595,
+              "relation_mass_nll": -2.2129938968717644,
+              "conditional_nll": -4.153322026824186,
+              "predicted_agreement_mass": -0.0645501888418058,
+              "native_pair_macro_f1": 0.001674998385503168
+            }
+          }
+        },
+        "iraq_iran_earthquake": {
+          "full": {
+            "n": 585,
+            "independent": {
+              "joint_nll": 14.123330391207531,
+              "relation_mass_nll": 2.5780479570455,
+              "conditional_nll": 11.545282434162033,
+              "predicted_agreement_mass": 0.44427630012326275,
+              "native_pair_macro_f1": 0.21198848554939187
+            },
+            "joint": {
+              "joint_nll": 7.714631909719735,
+              "relation_mass_nll": 1.7699173005784838,
+              "conditional_nll": 5.944714609141252,
+              "predicted_agreement_mass": 0.36522756910913323,
+              "native_pair_macro_f1": 0.22430570880662676
+            },
+            "joint_minus_independent": {
+              "joint_nll": -6.4086984814877965,
+              "relation_mass_nll": -0.8081306564670161,
+              "conditional_nll": -5.60056782502078,
+              "predicted_agreement_mass": -0.07904873101412951,
+              "native_pair_macro_f1": 0.012317223257234888
+            }
+          },
+          "agreement": {
+            "n": 233,
+            "independent": {
+              "joint_nll": 10.76570800634338,
+              "relation_mass_nll": 2.7048527629018575,
+              "conditional_nll": 8.060855243441523,
+              "predicted_agreement_mass": 0.6999198995231154,
+              "native_pair_macro_f1": 0.1078998315131705
+            },
+            "joint": {
+              "joint_nll": 6.813729375649554,
+              "relation_mass_nll": 2.6515708605371087,
+              "conditional_nll": 4.162158515112445,
+              "predicted_agreement_mass": 0.5753849121333104,
+              "native_pair_macro_f1": 0.08547949347949349
+            },
+            "joint_minus_independent": {
+              "joint_nll": -3.9519786306938256,
+              "relation_mass_nll": -0.053281902364748834,
+              "conditional_nll": -3.898696728329078,
+              "predicted_agreement_mass": -0.12453498738980495,
+              "native_pair_macro_f1": -0.022420338033677004
+            }
+          },
+          "disagreement": {
+            "n": 352,
+            "independent": {
+              "joint_nll": 16.34584748118863,
+              "relation_mass_nll": 2.4941118213508084,
+              "conditional_nll": 13.851735659837821,
+              "predicted_agreement_mass": 0.27505766756597394,
+              "native_pair_macro_f1": 0.15134462697029985
+            },
+            "joint": {
+              "joint_nll": 8.31096796210142,
+              "relation_mass_nll": 1.1863227566285985,
+              "conditional_nll": 7.12464520547282,
+              "predicted_agreement_mass": 0.22611773693687945,
+              "native_pair_macro_f1": 0.17555142356708078
+            },
+            "joint_minus_independent": {
+              "joint_nll": -8.03487951908721,
+              "relation_mass_nll": -1.30778906472221,
+              "conditional_nll": -6.727090454365001,
+              "predicted_agreement_mass": -0.04893993062909449,
+              "native_pair_macro_f1": 0.024206796596780933
+            }
+          }
+        },
+        "mexico_earthquake": {
+          "full": {
+            "n": 1366,
+            "independent": {
+              "joint_nll": 14.311670575197658,
+              "relation_mass_nll": 3.7458227472691576,
+              "conditional_nll": 10.565847827928504,
+              "predicted_agreement_mass": 0.414311306608068,
+              "native_pair_macro_f1": 0.22747027448237772
+            },
+            "joint": {
+              "joint_nll": 8.953581416584363,
+              "relation_mass_nll": 2.2686683478238816,
+              "conditional_nll": 6.684913068760481,
+              "predicted_agreement_mass": 0.3463304100758077,
+              "native_pair_macro_f1": 0.1982555180626395
+            },
+            "joint_minus_independent": {
+              "joint_nll": -5.358089158613295,
+              "relation_mass_nll": -1.477154399445276,
+              "conditional_nll": -3.8809347591680234,
+              "predicted_agreement_mass": -0.06798089653226025,
+              "native_pair_macro_f1": -0.029214756419738225
+            }
+          },
+          "agreement": {
+            "n": 599,
+            "independent": {
+              "joint_nll": 10.809074582509355,
+              "relation_mass_nll": 4.610979489200375,
+              "conditional_nll": 6.19809509330898,
+              "predicted_agreement_mass": 0.5931561896192784,
+              "native_pair_macro_f1": 0.09055794901783386
+            },
+            "joint": {
+              "joint_nll": 7.58277545732201,
+              "relation_mass_nll": 3.3825204219370404,
+              "conditional_nll": 4.20025503538497,
+              "predicted_agreement_mass": 0.4975361705846851,
+              "native_pair_macro_f1": 0.07025247520042882
+            },
+            "joint_minus_independent": {
+              "joint_nll": -3.226299125187345,
+              "relation_mass_nll": -1.2284590672633344,
+              "conditional_nll": -1.9978400579240096,
+              "predicted_agreement_mass": -0.09562001903459333,
+              "native_pair_macro_f1": -0.020305473817405037
+            }
+          },
+          "disagreement": {
+            "n": 767,
+            "independent": {
+              "joint_nll": 17.047074746801695,
+              "relation_mass_nll": 3.0701657871429524,
+              "conditional_nll": 13.976908959658743,
+              "predicted_agreement_mass": 0.27463974868927393,
+              "native_pair_macro_f1": 0.18403628458129936
+            },
+            "joint": {
+              "joint_nll": 10.024132615538925,
+              "relation_mass_nll": 1.3987890878580642,
+              "conditional_nll": 8.625343527680862,
+              "predicted_agreement_mass": 0.2282440338765672,
+              "native_pair_macro_f1": 0.1767363202921972
+            },
+            "joint_minus_independent": {
+              "joint_nll": -7.02294213126277,
+              "relation_mass_nll": -1.6713766992848882,
+              "conditional_nll": -5.351565431977882,
+              "predicted_agreement_mass": -0.04639571481270674,
+              "native_pair_macro_f1": -0.007299964289102151
+            }
+          }
+        },
+        "srilanka_floods": {
+          "full": {
+            "n": 1018,
+            "independent": {
+              "joint_nll": 5.600217716820481,
+              "relation_mass_nll": 1.567306838231688,
+              "conditional_nll": 4.032910878588793,
+              "predicted_agreement_mass": 0.7164999026536581,
+              "native_pair_macro_f1": 0.23243778549568886
+            },
+            "joint": {
+              "joint_nll": 3.5456265258272635,
+              "relation_mass_nll": 0.8196590851451815,
+              "conditional_nll": 2.725967440682082,
+              "predicted_agreement_mass": 0.7031796466327352,
+              "native_pair_macro_f1": 0.2481979009453136
+            },
+            "joint_minus_independent": {
+              "joint_nll": -2.0545911909932175,
+              "relation_mass_nll": -0.7476477530865064,
+              "conditional_nll": -1.3069434379067109,
+              "predicted_agreement_mass": -0.013320256020922905,
+              "native_pair_macro_f1": 0.015760115449624745
+            }
+          },
+          "agreement": {
+            "n": 727,
+            "independent": {
+              "joint_nll": 2.4561134607733655,
+              "relation_mass_nll": 1.2582183304895564,
+              "conditional_nll": 1.1978951302838092,
+              "predicted_agreement_mass": 0.8871095161333118,
+              "native_pair_macro_f1": 0.09131218783868793
+            },
+            "joint": {
+              "joint_nll": 1.744611384936476,
+              "relation_mass_nll": 0.6811070707228032,
+              "conditional_nll": 1.0635043142136729,
+              "predicted_agreement_mass": 0.877618781328738,
+              "native_pair_macro_f1": 0.09378900855107178
+            },
+            "joint_minus_independent": {
+              "joint_nll": -0.7115020758368895,
+              "relation_mass_nll": -0.5771112597667533,
+              "conditional_nll": -0.13439081607013637,
+              "predicted_agreement_mass": -0.009490734804573742,
+              "native_pair_macro_f1": 0.002476820712383851
+            }
+          },
+          "disagreement": {
+            "n": 291,
+            "independent": {
+              "joint_nll": 13.455076115948497,
+              "relation_mass_nll": 2.339497027676807,
+              "conditional_nll": 11.115579088271692,
+              "predicted_agreement_mass": 0.29026901262029653,
+              "native_pair_macro_f1": 0.18349982843588983
+            },
+            "joint": {
+              "joint_nll": 8.045069850320742,
+              "relation_mass_nll": 1.1658010593206762,
+              "conditional_nll": 6.879268791000066,
+              "predicted_agreement_mass": 0.26738153349186194,
+              "native_pair_macro_f1": 0.19695153070898472
+            },
+            "joint_minus_independent": {
+              "joint_nll": -5.410006265627755,
+              "relation_mass_nll": -1.1736959683561305,
+              "conditional_nll": -4.2363102972716264,
+              "predicted_agreement_mass": -0.022887479128434585,
+              "native_pair_macro_f1": 0.01345170227309489
+            }
+          }
+        }
+      },
+      "full_vs_agreement_joint_nll_ordering_changes": [],
+      "full_vs_conditioned_agreement_nll_ordering_changes": []
+    },
+    "1": {
+      "equal_event_means": {
+        "full": {
+          "total_n": 17912,
+          "independent": {
+            "joint_nll": 11.605081682709708,
+            "relation_mass_nll": 3.126459632134005,
+            "conditional_nll": 8.478622050575702,
+            "predicted_agreement_mass": 0.4359225020960428,
+            "native_pair_macro_f1": 0.2256341818837204
+          },
+          "joint": {
+            "joint_nll": 8.427310990396203,
+            "relation_mass_nll": 2.1322063455769618,
+            "conditional_nll": 6.29510464481924,
+            "predicted_agreement_mass": 0.3948071574573008,
+            "native_pair_macro_f1": 0.19368592196516518
+          },
+          "joint_minus_independent": {
+            "joint_nll": -3.1777706923135045,
+            "relation_mass_nll": -0.9942532865570429,
+            "conditional_nll": -2.1835174057564615,
+            "predicted_agreement_mass": -0.041115344638742043,
+            "native_pair_macro_f1": -0.03194825991855519
+          },
+          "joint_nll_difference_event_bootstrap_95ci": [
+            -3.8473338602826517,
+            -2.3567859004344447
+          ],
+          "events_joint_lower_nll": 7,
+          "events_joint_higher_nll": 0,
+          "events_numerically_tied": 0
+        },
+        "agreement": {
+          "total_n": 8132,
+          "independent": {
+            "joint_nll": 8.528834681355004,
+            "relation_mass_nll": 3.97866135801367,
+            "conditional_nll": 4.550173323341334,
+            "predicted_agreement_mass": 0.5925632196500994,
+            "native_pair_macro_f1": 0.09374574507902489
+          },
+          "joint": {
+            "joint_nll": 6.746926825948032,
+            "relation_mass_nll": 3.2059523213320973,
+            "conditional_nll": 3.540974504615936,
+            "predicted_agreement_mass": 0.5097182670664163,
+            "native_pair_macro_f1": 0.08463158670289887
+          },
+          "joint_minus_independent": {
+            "joint_nll": -1.781907855406971,
+            "relation_mass_nll": -0.772709036681573,
+            "conditional_nll": -1.0091988187253988,
+            "predicted_agreement_mass": -0.08284495258368309,
+            "native_pair_macro_f1": -0.009114158376126004
+          },
+          "joint_nll_difference_event_bootstrap_95ci": [
+            -2.6019570425990586,
+            -0.9057193029779432
+          ],
+          "events_joint_lower_nll": 6,
+          "events_joint_higher_nll": 1,
+          "events_numerically_tied": 0
+        },
+        "disagreement": {
+          "total_n": 9780,
+          "independent": {
+            "joint_nll": 14.58977330163739,
+            "relation_mass_nll": 2.5934247384587445,
+            "conditional_nll": 11.996348563178644,
+            "predicted_agreement_mass": 0.27867861578712333,
+            "native_pair_macro_f1": 0.1792347956770227
+          },
+          "joint": {
+            "joint_nll": 10.14870027232578,
+            "relation_mass_nll": 1.3670278625762091,
+            "conditional_nll": 8.781672409749572,
+            "predicted_agreement_mass": 0.272692810557019,
+            "native_pair_macro_f1": 0.1499657641195313
+          },
+          "joint_minus_independent": {
+            "joint_nll": -4.441073029311609,
+            "relation_mass_nll": -1.2263968758825354,
+            "conditional_nll": -3.2146761534290738,
+            "predicted_agreement_mass": -0.005985805230104252,
+            "native_pair_macro_f1": -0.029269031557491408
+          },
+          "joint_nll_difference_event_bootstrap_95ci": [
+            -4.813446345022377,
+            -4.0423410160865405
+          ],
+          "events_joint_lower_nll": 7,
+          "events_joint_higher_nll": 0,
+          "events_numerically_tied": 0
+        }
+      },
+      "by_event": {
+        "california_wildfires": {
+          "full": {
+            "n": 1576,
+            "independent": {
+              "joint_nll": 14.815365654118205,
+              "relation_mass_nll": 2.95832892376202,
+              "conditional_nll": 11.857036730356183,
+              "predicted_agreement_mass": 0.27467018498077006,
+              "native_pair_macro_f1": 0.1544924242605899
+            },
+            "joint": {
+              "joint_nll": 11.60107155351676,
+              "relation_mass_nll": 2.1085202492337376,
+              "conditional_nll": 9.492551304283024,
+              "predicted_agreement_mass": 0.31416840552060615,
+              "native_pair_macro_f1": 0.1187895802592558
+            },
+            "joint_minus_independent": {
+              "joint_nll": -3.2142941006014443,
+              "relation_mass_nll": -0.8498086745282825,
+              "conditional_nll": -2.364485426073159,
+              "predicted_agreement_mass": 0.03949822053983609,
+              "native_pair_macro_f1": -0.0357028440013341
+            }
+          },
+          "agreement": {
+            "n": 519,
+            "independent": {
+              "joint_nll": 10.171865639734532,
+              "relation_mass_nll": 5.711494062945336,
+              "conditional_nll": 4.460371576789195,
+              "predicted_agreement_mass": 0.4286128596461608,
+              "native_pair_macro_f1": 0.07780107793402773
+            },
+            "joint": {
+              "joint_nll": 9.748924931041918,
+              "relation_mass_nll": 4.0189350141520235,
+              "conditional_nll": 5.7299899168898945,
+              "predicted_agreement_mass": 0.42120274719948647,
+              "native_pair_macro_f1": 0.06703940093754342
+            },
+            "joint_minus_independent": {
+              "joint_nll": -0.42294070869261446,
+              "relation_mass_nll": -1.6925590487933126,
+              "conditional_nll": 1.269618340100699,
+              "predicted_agreement_mass": -0.007410112446674333,
+              "native_pair_macro_f1": -0.01076167699648431
+            }
+          },
+          "disagreement": {
+            "n": 1057,
+            "independent": {
+              "joint_nll": 17.09538127139836,
+              "relation_mass_nll": 1.6064909793569675,
+              "conditional_nll": 15.488890292041392,
+              "predicted_agreement_mass": 0.19908243838537007,
+              "native_pair_macro_f1": 0.10737480059593597
+            },
+            "joint": {
+              "joint_nll": 12.510498324627873,
+              "relation_mass_nll": 1.1704831035453835,
+              "conditional_nll": 11.34001522108249,
+              "predicted_agreement_mass": 0.26161322734526193,
+              "native_pair_macro_f1": 0.07973173737799805
+            },
+            "joint_minus_independent": {
+              "joint_nll": -4.584882946770486,
+              "relation_mass_nll": -0.43600787581158396,
+              "conditional_nll": -4.148875070958901,
+              "predicted_agreement_mass": 0.06253078895989186,
+              "native_pair_macro_f1": -0.027643063217937927
+            }
+          }
+        },
+        "hurricane_harvey": {
+          "full": {
+            "n": 4380,
+            "independent": {
+              "joint_nll": 11.989322596520354,
+              "relation_mass_nll": 3.3934562972820395,
+              "conditional_nll": 8.595866299238315,
+              "predicted_agreement_mass": 0.4348799811684246,
+              "native_pair_macro_f1": 0.24119755673875948
+            },
+            "joint": {
+              "joint_nll": 8.50278120767008,
+              "relation_mass_nll": 2.2187299979999775,
+              "conditional_nll": 6.2840512096701024,
+              "predicted_agreement_mass": 0.37933114209320584,
+              "native_pair_macro_f1": 0.2165404587834307
+            },
+            "joint_minus_independent": {
+              "joint_nll": -3.4865413888502736,
+              "relation_mass_nll": -1.174726299282062,
+              "conditional_nll": -2.3118150895682126,
+              "predicted_agreement_mass": -0.05554883907521874,
+              "native_pair_macro_f1": -0.024657097955328777
+            }
+          },
+          "agreement": {
+            "n": 1962,
+            "independent": {
+              "joint_nll": 8.116215622977736,
+              "relation_mass_nll": 3.912145226913016,
+              "conditional_nll": 4.204070396064721,
+              "predicted_agreement_mass": 0.6101694815192936,
+              "native_pair_macro_f1": 0.09682895727866919
+            },
+            "joint": {
+              "joint_nll": 6.051730995500046,
+              "relation_mass_nll": 3.3089583103849822,
+              "conditional_nll": 2.742772685115065,
+              "predicted_agreement_mass": 0.5448733071719578,
+              "native_pair_macro_f1": 0.08972664996422237
+            },
+            "joint_minus_independent": {
+              "joint_nll": -2.0644846274776896,
+              "relation_mass_nll": -0.6031869165280339,
+              "conditional_nll": -1.461297710949656,
+              "predicted_agreement_mass": -0.06529617434733581,
+              "native_pair_macro_f1": -0.007102307314446818
+            }
+          },
+          "disagreement": {
+            "n": 2418,
+            "independent": {
+              "joint_nll": 15.132017336839054,
+              "relation_mass_nll": 2.9725846347775007,
+              "conditional_nll": 12.159432702061553,
+              "predicted_agreement_mass": 0.2926475578068013,
+              "native_pair_macro_f1": 0.18593357822625342
+            },
+            "joint": {
+              "joint_nll": 10.491598625485466,
+              "relation_mass_nll": 1.3341030546999861,
+              "conditional_nll": 9.15749557078548,
+              "predicted_agreement_mass": 0.24500784685560817,
+              "native_pair_macro_f1": 0.16778333993384423
+            },
+            "joint_minus_independent": {
+              "joint_nll": -4.640418711353588,
+              "relation_mass_nll": -1.6384815800775145,
+              "conditional_nll": -3.0019371312760725,
+              "predicted_agreement_mass": -0.047639710951193126,
+              "native_pair_macro_f1": -0.018150238292409193
+            }
+          }
+        },
+        "hurricane_irma": {
+          "full": {
+            "n": 4462,
+            "independent": {
+              "joint_nll": 14.107108683991687,
+              "relation_mass_nll": 4.113683932359937,
+              "conditional_nll": 9.99342475163175,
+              "predicted_agreement_mass": 0.4861062116777092,
+              "native_pair_macro_f1": 0.21172890276830994
+            },
+            "joint": {
+              "joint_nll": 9.582685499740125,
+              "relation_mass_nll": 2.609418667168289,
+              "conditional_nll": 6.973266832571835,
+              "predicted_agreement_mass": 0.38806054760666264,
+              "native_pair_macro_f1": 0.1810002624060219
+            },
+            "joint_minus_independent": {
+              "joint_nll": -4.524423184251562,
+              "relation_mass_nll": -1.504265265191648,
+              "conditional_nll": -3.0201579190599146,
+              "predicted_agreement_mass": -0.09804566407104653,
+              "native_pair_macro_f1": -0.030728640362288034
+            }
+          },
+          "agreement": {
+            "n": 1863,
+            "independent": {
+              "joint_nll": 10.534166050416035,
+              "relation_mass_nll": 3.2254750133630505,
+              "conditional_nll": 7.308691037052985,
+              "predicted_agreement_mass": 0.5803771686193337,
+              "native_pair_macro_f1": 0.08547703532313652
+            },
+            "joint": {
+              "joint_nll": 7.003670776792136,
+              "relation_mass_nll": 3.7642422097258987,
+              "conditional_nll": 3.2394285670662373,
+              "predicted_agreement_mass": 0.45534179305117417,
+              "native_pair_macro_f1": 0.08296152638696387
+            },
+            "joint_minus_independent": {
+              "joint_nll": -3.530495273623899,
+              "relation_mass_nll": 0.5387671963628482,
+              "conditional_nll": -4.069262469986748,
+              "predicted_agreement_mass": -0.12503537556815958,
+              "native_pair_macro_f1": -0.002515508936172653
+            }
+          },
+          "disagreement": {
+            "n": 2599,
+            "independent": {
+              "joint_nll": 16.668244554076885,
+              "relation_mass_nll": 4.750364661906377,
+              "conditional_nll": 11.91787989217051,
+              "predicted_agreement_mass": 0.4185314549319428,
+              "native_pair_macro_f1": 0.17309395126635954
+            },
+            "joint": {
+              "joint_nll": 11.43135977017187,
+              "relation_mass_nll": 1.7816248003792048,
+              "conditional_nll": 9.649734969792663,
+              "predicted_agreement_mass": 0.33983239821723404,
+              "native_pair_macro_f1": 0.13976121793710378
+            },
+            "joint_minus_independent": {
+              "joint_nll": -5.236884783905015,
+              "relation_mass_nll": -2.9687398615271725,
+              "conditional_nll": -2.2681449223778465,
+              "predicted_agreement_mass": -0.07869905671470878,
+              "native_pair_macro_f1": -0.033332733329255765
+            }
+          }
+        },
+        "hurricane_maria": {
+          "full": {
+            "n": 4525,
+            "independent": {
+              "joint_nll": 11.394693424292312,
+              "relation_mass_nll": 3.199875075475889,
+              "conditional_nll": 8.194818348816423,
+              "predicted_agreement_mass": 0.46247113308255167,
+              "native_pair_macro_f1": 0.23580670003396978
+            },
+            "joint": {
+              "joint_nll": 8.068750359798159,
+              "relation_mass_nll": 2.255297229846826,
+              "conditional_nll": 5.813453129951332,
+              "predicted_agreement_mass": 0.35509615318143917,
+              "native_pair_macro_f1": 0.20126536916662463
+            },
+            "joint_minus_independent": {
+              "joint_nll": -3.325943064494153,
+              "relation_mass_nll": -0.944577845629063,
+              "conditional_nll": -2.3813652188650902,
+              "predicted_agreement_mass": -0.1073749799011125,
+              "native_pair_macro_f1": -0.03454133086734515
+            }
+          },
+          "agreement": {
+            "n": 2229,
+            "independent": {
+              "joint_nll": 9.127772754489733,
+              "relation_mass_nll": 3.591279063346566,
+              "conditional_nll": 5.536493691143168,
+              "predicted_agreement_mass": 0.6297330103574958,
+              "native_pair_macro_f1": 0.09483924997566585
+            },
+            "joint": {
+              "joint_nll": 6.84463309856275,
+              "relation_mass_nll": 3.405817621094118,
+              "conditional_nll": 3.4388154774686326,
+              "predicted_agreement_mass": 0.4678844117569053,
+              "native_pair_macro_f1": 0.07801538296417025
+            },
+            "joint_minus_independent": {
+              "joint_nll": -2.283139655926983,
+              "relation_mass_nll": -0.1854614422524481,
+              "conditional_nll": -2.097678213674535,
+              "predicted_agreement_mass": -0.16184859860059053,
+              "native_pair_macro_f1": -0.016823867011495602
+            }
+          },
+          "disagreement": {
+            "n": 2296,
+            "independent": {
+              "joint_nll": 13.595462663399434,
+              "relation_mass_nll": 2.819892719655445,
+              "conditional_nll": 10.775569943743989,
+              "predicted_agreement_mass": 0.30009015553644963,
+              "native_pair_macro_f1": 0.1895755514268563
+            },
+            "joint": {
+              "joint_nll": 9.25714642917696,
+              "relation_mass_nll": 1.1383503866019606,
+              "conditional_nll": 8.118796042575,
+              "predicted_agreement_mass": 0.24559918960795732,
+              "native_pair_macro_f1": 0.165362531796828
+            },
+            "joint_minus_independent": {
+              "joint_nll": -4.338316234222475,
+              "relation_mass_nll": -1.6815423330534842,
+              "conditional_nll": -2.6567739011689895,
+              "predicted_agreement_mass": -0.05449096592849231,
+              "native_pair_macro_f1": -0.02421301963002831
+            }
+          }
+        },
+        "iraq_iran_earthquake": {
+          "full": {
+            "n": 585,
+            "independent": {
+              "joint_nll": 11.439772519696053,
+              "relation_mass_nll": 2.8816238318108764,
+              "conditional_nll": 8.55814868788518,
+              "predicted_agreement_mass": 0.360822293453118,
+              "native_pair_macro_f1": 0.2328581314317782
+            },
+            "joint": {
+              "joint_nll": 7.572422720692408,
+              "relation_mass_nll": 2.192147307698983,
+              "conditional_nll": 5.380275412993425,
+              "predicted_agreement_mass": 0.3700670803553896,
+              "native_pair_macro_f1": 0.21865714211444703
+            },
+            "joint_minus_independent": {
+              "joint_nll": -3.8673497990036445,
+              "relation_mass_nll": -0.6894765241118934,
+              "conditional_nll": -3.1778732748917538,
+              "predicted_agreement_mass": 0.009244786902271596,
+              "native_pair_macro_f1": -0.014200989317331159
+            }
+          },
+          "agreement": {
+            "n": 233,
+            "independent": {
+              "joint_nll": 9.135445361394032,
+              "relation_mass_nll": 4.202734421131594,
+              "conditional_nll": 4.932710940262439,
+              "predicted_agreement_mass": 0.5490307546205693,
+              "native_pair_macro_f1": 0.10767438388929967
+            },
+            "joint": {
+              "joint_nll": 6.677985177257764,
+              "relation_mass_nll": 3.0276267570658537,
+              "conditional_nll": 3.6503584201919086,
+              "predicted_agreement_mass": 0.4785158804638533,
+              "native_pair_macro_f1": 0.09683154088787893
+            },
+            "joint_minus_independent": {
+              "joint_nll": -2.457460184136268,
+              "relation_mass_nll": -1.1751076640657403,
+              "conditional_nll": -1.2823525200705301,
+              "predicted_agreement_mass": -0.07051487415671598,
+              "native_pair_macro_f1": -0.010842843001420743
+            }
+          },
+          "disagreement": {
+            "n": 352,
+            "independent": {
+              "joint_nll": 12.965079985276656,
+              "relation_mass_nll": 2.0071386974025605,
+              "conditional_nll": 10.957941287874092,
+              "predicted_agreement_mass": 0.23624112455534482,
+              "native_pair_macro_f1": 0.18292781514810597
+            },
+            "joint": {
+              "joint_nll": 8.16447939006818,
+              "relation_mass_nll": 1.6391168767260254,
+              "conditional_nll": 6.525362513342156,
+              "predicted_agreement_mass": 0.29828136891995755,
+              "native_pair_macro_f1": 0.15966084675155925
+            },
+            "joint_minus_independent": {
+              "joint_nll": -4.800600595208476,
+              "relation_mass_nll": -0.3680218206765351,
+              "conditional_nll": -4.432578774531937,
+              "predicted_agreement_mass": 0.06204024436461272,
+              "native_pair_macro_f1": -0.02326696839654671
+            }
+          }
+        },
+        "mexico_earthquake": {
+          "full": {
+            "n": 1366,
+            "independent": {
+              "joint_nll": 12.012065144008652,
+              "relation_mass_nll": 3.818504871844616,
+              "conditional_nll": 8.193560272164033,
+              "predicted_agreement_mass": 0.3517069469715876,
+              "native_pair_macro_f1": 0.2737973357956978
+            },
+            "joint": {
+              "joint_nll": 9.21816527639442,
+              "relation_mass_nll": 2.3115607588496436,
+              "conditional_nll": 6.906604517544777,
+              "predicted_agreement_mass": 0.31303704510631847,
+              "native_pair_macro_f1": 0.19821174662595106
+            },
+            "joint_minus_independent": {
+              "joint_nll": -2.7938998676142326,
+              "relation_mass_nll": -1.5069441129949723,
+              "conditional_nll": -1.2869557546192558,
+              "predicted_agreement_mass": -0.03866990186526914,
+              "native_pair_macro_f1": -0.07558558916974675
+            }
+          },
+          "agreement": {
+            "n": 599,
+            "independent": {
+              "joint_nll": 10.270372850715994,
+              "relation_mass_nll": 5.757093521874728,
+              "conditional_nll": 4.513279328841268,
+              "predicted_agreement_mass": 0.5059494073771258,
+              "native_pair_macro_f1": 0.09380715278610381
+            },
+            "joint": {
+              "joint_nll": 8.415921058354444,
+              "relation_mass_nll": 3.7083396681684406,
+              "conditional_nll": 4.707581390186003,
+              "predicted_agreement_mass": 0.4116666222800794,
+              "native_pair_macro_f1": 0.08061880769419538
+            },
+            "joint_minus_independent": {
+              "joint_nll": -1.8544517923615498,
+              "relation_mass_nll": -2.048753853706287,
+              "conditional_nll": 0.19430206134473504,
+              "predicted_agreement_mass": -0.0942827850970464,
+              "native_pair_macro_f1": -0.01318834509190843
+            }
+          },
+          "disagreement": {
+            "n": 767,
+            "independent": {
+              "joint_nll": 13.372265513868234,
+              "relation_mass_nll": 2.304535378535572,
+              "conditional_nll": 11.067730135332662,
+              "predicted_agreement_mass": 0.23124901505122605,
+              "native_pair_macro_f1": 0.23364063254577835
+            },
+            "joint": {
+              "joint_nll": 9.844689770013646,
+              "relation_mass_nll": 1.2207256002030213,
+              "conditional_nll": 8.623964169810625,
+              "predicted_agreement_mass": 0.23601081730047388,
+              "native_pair_macro_f1": 0.1683611453285495
+            },
+            "joint_minus_independent": {
+              "joint_nll": -3.5275757438545874,
+              "relation_mass_nll": -1.0838097783325509,
+              "conditional_nll": -2.4437659655220365,
+              "predicted_agreement_mass": 0.004761802249247826,
+              "native_pair_macro_f1": -0.06527948721722884
+            }
+          }
+        },
+        "srilanka_floods": {
+          "full": {
+            "n": 1018,
+            "independent": {
+              "joint_nll": 5.477243756340681,
+              "relation_mass_nll": 1.519744492402654,
+              "conditional_nll": 3.9574992639380273,
+              "predicted_agreement_mass": 0.6808007633381384,
+              "native_pair_macro_f1": 0.22955822215693772
+            },
+            "joint": {
+              "joint_nll": 4.4453003149614565,
+              "relation_mass_nll": 1.2297702082412745,
+              "conditional_nll": 3.2155301067201822,
+              "predicted_agreement_mass": 0.6438897283374834,
+              "native_pair_macro_f1": 0.22133689440042537
+            },
+            "joint_minus_independent": {
+              "joint_nll": -1.0319434413792248,
+              "relation_mass_nll": -0.2899742841613795,
+              "conditional_nll": -0.7419691572178451,
+              "predicted_agreement_mass": -0.03691103500065507,
+              "native_pair_macro_f1": -0.008221327756512353
+            }
+          },
+          "agreement": {
+            "n": 727,
+            "independent": {
+              "joint_nll": 2.346004489756962,
+              "relation_mass_nll": 1.450408196521398,
+              "conditional_nll": 0.8955962932355637,
+              "predicted_agreement_mass": 0.8440698554107167,
+              "native_pair_macro_f1": 0.0997923583662714
+            },
+            "joint": {
+              "joint_nll": 2.4856217441271693,
+              "relation_mass_nll": 1.2077466687333613,
+              "conditional_nll": 1.2778750753938082,
+              "predicted_agreement_mass": 0.7885431075414577,
+              "native_pair_macro_f1": 0.09722779808531792
+            },
+            "joint_minus_independent": {
+              "joint_nll": 0.13961725437020744,
+              "relation_mass_nll": -0.24266152778803662,
+              "conditional_nll": 0.3822787821582445,
+              "predicted_agreement_mass": -0.05552674786925893,
+              "native_pair_macro_f1": -0.002564560280953476
+            }
+          },
+          "disagreement": {
+            "n": 291,
+            "independent": {
+              "joint_nll": 13.299961786603102,
+              "relation_mass_nll": 1.6929660975767886,
+              "conditional_nll": 11.606995689026313,
+              "predicted_agreement_mass": 0.27290856424272825,
+              "native_pair_macro_f1": 0.1820972405298694
+            },
+            "joint": {
+              "joint_nll": 9.341129596736463,
+              "relation_mass_nll": 1.284791215877882,
+              "conditional_nll": 8.05633838085858,
+              "predicted_agreement_mass": 0.2825048256526403,
+              "native_pair_macro_f1": 0.16909952971083628
+            },
+            "joint_minus_independent": {
+              "joint_nll": -3.958832189866639,
+              "relation_mass_nll": -0.4081748816989066,
+              "conditional_nll": -3.5506573081677324,
+              "predicted_agreement_mass": 0.009596261409912044,
+              "native_pair_macro_f1": -0.012997710819033115
+            }
+          }
+        }
+      },
+      "full_vs_agreement_joint_nll_ordering_changes": [
+        "srilanka_floods"
+      ],
+      "full_vs_conditioned_agreement_nll_ordering_changes": [
+        "california_wildfires",
+        "mexico_earthquake",
+        "srilanka_floods"
+      ]
+    },
+    "2": {
+      "equal_event_means": {
+        "full": {
+          "total_n": 17912,
+          "independent": {
+            "joint_nll": 13.572036418498602,
+            "relation_mass_nll": 3.05921850007211,
+            "conditional_nll": 10.51281791842649,
+            "predicted_agreement_mass": 0.49503486182100725,
+            "native_pair_macro_f1": 0.21782831757356064
+          },
+          "joint": {
+            "joint_nll": 8.344124653603455,
+            "relation_mass_nll": 1.9354561126891394,
+            "conditional_nll": 6.408668540914317,
+            "predicted_agreement_mass": 0.3990142608446301,
+            "native_pair_macro_f1": 0.2127848298533263
+          },
+          "joint_minus_independent": {
+            "joint_nll": -5.227911764895146,
+            "relation_mass_nll": -1.1237623873829705,
+            "conditional_nll": -4.104149377512174,
+            "predicted_agreement_mass": -0.09602060097637709,
+            "native_pair_macro_f1": -0.005043487720234322
+          },
+          "joint_nll_difference_event_bootstrap_95ci": [
+            -6.360788502362927,
+            -3.8040640286694187
+          ],
+          "events_joint_lower_nll": 7,
+          "events_joint_higher_nll": 0,
+          "events_numerically_tied": 0
+        },
+        "agreement": {
+          "total_n": 8132,
+          "independent": {
+            "joint_nll": 10.118866653398245,
+            "relation_mass_nll": 3.0519598288839247,
+            "conditional_nll": 7.066906824514319,
+            "predicted_agreement_mass": 0.6825574158746945,
+            "native_pair_macro_f1": 0.09598538611063975
+          },
+          "joint": {
+            "joint_nll": 6.2699502434181555,
+            "relation_mass_nll": 2.848510306971226,
+            "conditional_nll": 3.4214399364469297,
+            "predicted_agreement_mass": 0.5289090823337904,
+            "native_pair_macro_f1": 0.09256816860508298
+          },
+          "joint_minus_independent": {
+            "joint_nll": -3.848916409980089,
+            "relation_mass_nll": -0.20344952191269858,
+            "conditional_nll": -3.6454668880673906,
+            "predicted_agreement_mass": -0.15364833354090404,
+            "native_pair_macro_f1": -0.003417217505556775
+          },
+          "joint_nll_difference_event_bootstrap_95ci": [
+            -5.256211471539343,
+            -2.4180846639178952
+          ],
+          "events_joint_lower_nll": 7,
+          "events_joint_higher_nll": 0,
+          "events_numerically_tied": 0
+        },
+        "disagreement": {
+          "total_n": 9780,
+          "independent": {
+            "joint_nll": 16.734402695768093,
+            "relation_mass_nll": 3.2078563869200307,
+            "conditional_nll": 13.526546308848058,
+            "predicted_agreement_mass": 0.3134340297673849,
+            "native_pair_macro_f1": 0.17018393746769075
+          },
+          "joint": {
+            "joint_nll": 10.306775220719382,
+            "relation_mass_nll": 1.3176728550116596,
+            "conditional_nll": 8.989102365707721,
+            "predicted_agreement_mass": 0.26194835299589464,
+            "native_pair_macro_f1": 0.16649928324518887
+          },
+          "joint_minus_independent": {
+            "joint_nll": -6.427627475048711,
+            "relation_mass_nll": -1.8901835319083709,
+            "conditional_nll": -4.53744394314034,
+            "predicted_agreement_mass": -0.051485676771490275,
+            "native_pair_macro_f1": -0.0036846542225019174
+          },
+          "joint_nll_difference_event_bootstrap_95ci": [
+            -7.330372987075045,
+            -5.442111434557761
+          ],
+          "events_joint_lower_nll": 7,
+          "events_joint_higher_nll": 0,
+          "events_numerically_tied": 0
+        }
+      },
+      "by_event": {
+        "california_wildfires": {
+          "full": {
+            "n": 1576,
+            "independent": {
+              "joint_nll": 17.770748365725808,
+              "relation_mass_nll": 2.9380558712585376,
+              "conditional_nll": 14.83269249446727,
+              "predicted_agreement_mass": 0.34779716911552205,
+              "native_pair_macro_f1": 0.16883361744314862
+            },
+            "joint": {
+              "joint_nll": 11.21474007524223,
+              "relation_mass_nll": 2.0332676901245588,
+              "conditional_nll": 9.181472385117672,
+              "predicted_agreement_mass": 0.262044790354989,
+              "native_pair_macro_f1": 0.15657587396526526
+            },
+            "joint_minus_independent": {
+              "joint_nll": -6.556008290483579,
+              "relation_mass_nll": -0.9047881811339789,
+              "conditional_nll": -5.651220109349598,
+              "predicted_agreement_mass": -0.08575237876053304,
+              "native_pair_macro_f1": -0.01225774347788336
+            }
+          },
+          "agreement": {
+            "n": 519,
+            "independent": {
+              "joint_nll": 11.685267279548864,
+              "relation_mass_nll": 4.485422061803007,
+              "conditional_nll": 7.199845217745857,
+              "predicted_agreement_mass": 0.5057525341873408,
+              "native_pair_macro_f1": 0.08795304358302461
+            },
+            "joint": {
+              "joint_nll": 8.59467126736662,
+              "relation_mass_nll": 4.281222291385644,
+              "conditional_nll": 4.313448975980974,
+              "predicted_agreement_mass": 0.3803510928899284,
+              "native_pair_macro_f1": 0.07027285699871715
+            },
+            "joint_minus_independent": {
+              "joint_nll": -3.0905960121822442,
+              "relation_mass_nll": -0.2041997704173628,
+              "conditional_nll": -2.8863962417648823,
+              "predicted_agreement_mass": -0.12540144129741237,
+              "native_pair_macro_f1": -0.017680186584307464
+            }
+          },
+          "disagreement": {
+            "n": 1057,
+            "independent": {
+              "joint_nll": 20.758794424123007,
+              "relation_mass_nll": 2.1782800407073744,
+              "conditional_nll": 18.58051438341563,
+              "predicted_agreement_mass": 0.27023914217864986,
+              "native_pair_macro_f1": 0.12611564098383712
+            },
+            "joint": {
+              "joint_nll": 12.501226084028836,
+              "relation_mass_nll": 0.9294943334031744,
+              "conditional_nll": 11.571731750625661,
+              "predicted_agreement_mass": 0.20395494076593174,
+              "native_pair_macro_f1": 0.11946029074396038
+            },
+            "joint_minus_independent": {
+              "joint_nll": -8.25756834009417,
+              "relation_mass_nll": -1.2487857073042,
+              "conditional_nll": -7.008782632789968,
+              "predicted_agreement_mass": -0.06628420141271812,
+              "native_pair_macro_f1": -0.006655350239876748
+            }
+          }
+        },
+        "hurricane_harvey": {
+          "full": {
+            "n": 4380,
+            "independent": {
+              "joint_nll": 14.200131002548941,
+              "relation_mass_nll": 3.4253275496884044,
+              "conditional_nll": 10.774803452860539,
+              "predicted_agreement_mass": 0.5022223114699153,
+              "native_pair_macro_f1": 0.22252907932985483
+            },
+            "joint": {
+              "joint_nll": 8.478087457847804,
+              "relation_mass_nll": 2.0795933133577233,
+              "conditional_nll": 6.398494144490081,
+              "predicted_agreement_mass": 0.3990724318799359,
+              "native_pair_macro_f1": 0.21708477937038237
+            },
+            "joint_minus_independent": {
+              "joint_nll": -5.722043544701137,
+              "relation_mass_nll": -1.345734236330681,
+              "conditional_nll": -4.376309308370458,
+              "predicted_agreement_mass": -0.10314987958997934,
+              "native_pair_macro_f1": -0.0054442999594724595
+            }
+          },
+          "agreement": {
+            "n": 1962,
+            "independent": {
+              "joint_nll": 10.126130728336724,
+              "relation_mass_nll": 2.9063211365418016,
+              "conditional_nll": 7.219809591794922,
+              "predicted_agreement_mass": 0.7132102689159702,
+              "native_pair_macro_f1": 0.09625920393729222
+            },
+            "joint": {
+              "joint_nll": 5.849764954597738,
+              "relation_mass_nll": 2.744280309829187,
+              "conditional_nll": 3.1054846447685502,
+              "predicted_agreement_mass": 0.5578945486319704,
+              "native_pair_macro_f1": 0.09973981902794288
+            },
+            "joint_minus_independent": {
+              "joint_nll": -4.276365773738986,
+              "relation_mass_nll": -0.16204082671261455,
+              "conditional_nll": -4.114324947026372,
+              "predicted_agreement_mass": -0.15531572028399976,
+              "native_pair_macro_f1": 0.00348061509065066
+            }
+          },
+          "disagreement": {
+            "n": 2418,
+            "independent": {
+              "joint_nll": 17.505833458299303,
+              "relation_mass_nll": 3.8464568228867644,
+              "conditional_nll": 13.65937663541254,
+              "predicted_agreement_mass": 0.33102364624693764,
+              "native_pair_macro_f1": 0.16591062634238118
+            },
+            "joint": {
+              "joint_nll": 10.6107461639589,
+              "relation_mass_nll": 1.5402567182059406,
+              "conditional_nll": 9.07048944575296,
+              "predicted_agreement_mass": 0.27020188056997246,
+              "native_pair_macro_f1": 0.16272161744946537
+            },
+            "joint_minus_independent": {
+              "joint_nll": -6.895087294340403,
+              "relation_mass_nll": -2.3062001046808236,
+              "conditional_nll": -4.58888718965958,
+              "predicted_agreement_mass": -0.06082176567696518,
+              "native_pair_macro_f1": -0.003189008892915818
+            }
+          }
+        },
+        "hurricane_irma": {
+          "full": {
+            "n": 4462,
+            "independent": {
+              "joint_nll": 16.92601781958821,
+              "relation_mass_nll": 4.118314238276599,
+              "conditional_nll": 12.807703581311612,
+              "predicted_agreement_mass": 0.5733548421011925,
+              "native_pair_macro_f1": 0.1830894553542066
+            },
+            "joint": {
+              "joint_nll": 9.713420291664159,
+              "relation_mass_nll": 2.473909234882103,
+              "conditional_nll": 7.239511056782057,
+              "predicted_agreement_mass": 0.42086908901399883,
+              "native_pair_macro_f1": 0.187524123876781
+            },
+            "joint_minus_independent": {
+              "joint_nll": -7.212597527924052,
+              "relation_mass_nll": -1.6444050033944961,
+              "conditional_nll": -5.568192524529556,
+              "predicted_agreement_mass": -0.15248575308719364,
+              "native_pair_macro_f1": 0.004434668522574403
+            }
+          },
+          "agreement": {
+            "n": 1863,
+            "independent": {
+              "joint_nll": 14.184572452770453,
+              "relation_mass_nll": 2.238383033329586,
+              "conditional_nll": 11.946189419440866,
+              "predicted_agreement_mass": 0.7408150379152543,
+              "native_pair_macro_f1": 0.08529397806997738
+            },
+            "joint": {
+              "joint_nll": 7.098159083946642,
+              "relation_mass_nll": 2.996781884349066,
+              "conditional_nll": 4.101377199597577,
+              "predicted_agreement_mass": 0.4902845034698315,
+              "native_pair_macro_f1": 0.08651458337872908
+            },
+            "joint_minus_independent": {
+              "joint_nll": -7.086413368823811,
+              "relation_mass_nll": 0.7583988510194799,
+              "conditional_nll": -7.8448122198432895,
+              "predicted_agreement_mass": -0.2505305344454228,
+              "native_pair_macro_f1": 0.0012206053087517044
+            }
+          },
+          "disagreement": {
+            "n": 2599,
+            "independent": {
+              "joint_nll": 18.891124675448726,
+              "relation_mass_nll": 5.465875544477555,
+              "conditional_nll": 13.425249130971174,
+              "predicted_agreement_mass": 0.45331700262385627,
+              "native_pair_macro_f1": 0.1390057000557743
+            },
+            "joint": {
+              "joint_nll": 11.588076555603264,
+              "relation_mass_nll": 2.0991067162376433,
+              "conditional_nll": 9.488969839365621,
+              "predicted_agreement_mass": 0.37111113705893295,
+              "native_pair_macro_f1": 0.14619526259161356
+            },
+            "joint_minus_independent": {
+              "joint_nll": -7.303048119845462,
+              "relation_mass_nll": -3.3667688282399117,
+              "conditional_nll": -3.936279291605553,
+              "predicted_agreement_mass": -0.08220586556492332,
+              "native_pair_macro_f1": 0.0071895625358392445
+            }
+          }
+        },
+        "hurricane_maria": {
+          "full": {
+            "n": 4525,
+            "independent": {
+              "joint_nll": 13.64595708133059,
+              "relation_mass_nll": 3.223062646539941,
+              "conditional_nll": 10.42289443479065,
+              "predicted_agreement_mass": 0.5151101712864239,
+              "native_pair_macro_f1": 0.20569817576815427
+            },
+            "joint": {
+              "joint_nll": 8.101736291007638,
+              "relation_mass_nll": 2.0649843826660845,
+              "conditional_nll": 6.0367519083415555,
+              "predicted_agreement_mass": 0.38082848052722496,
+              "native_pair_macro_f1": 0.2104283996435783
+            },
+            "joint_minus_independent": {
+              "joint_nll": -5.544220790322951,
+              "relation_mass_nll": -1.1580782638738563,
+              "conditional_nll": -4.386142526449094,
+              "predicted_agreement_mass": -0.13428169075919894,
+              "native_pair_macro_f1": 0.004730223875424017
+            }
+          },
+          "agreement": {
+            "n": 2229,
+            "independent": {
+              "joint_nll": 11.754082482974198,
+              "relation_mass_nll": 2.95796795438221,
+              "conditional_nll": 8.796114528591989,
+              "predicted_agreement_mass": 0.7162473597966,
+              "native_pair_macro_f1": 0.092058746796918
+            },
+            "joint": {
+              "joint_nll": 6.864406715506164,
+              "relation_mass_nll": 2.838974281140446,
+              "conditional_nll": 4.025432434365719,
+              "predicted_agreement_mass": 0.5038019784206466,
+              "native_pair_macro_f1": 0.08105055306970435
+            },
+            "joint_minus_independent": {
+              "joint_nll": -4.889675767468034,
+              "relation_mass_nll": -0.11899367324176424,
+              "conditional_nll": -4.77068209422627,
+              "predicted_agreement_mass": -0.21244538137595348,
+              "native_pair_macro_f1": -0.01100819372721365
+            }
+          },
+          "disagreement": {
+            "n": 2296,
+            "independent": {
+              "joint_nll": 15.482624537661774,
+              "relation_mass_nll": 3.4804215615310476,
+              "conditional_nll": 12.002202976130723,
+              "predicted_agreement_mass": 0.3198424042179646,
+              "native_pair_macro_f1": 0.1599097749435833
+            },
+            "joint": {
+              "joint_nll": 9.302959123670004,
+              "relation_mass_nll": 1.3135804263510347,
+              "conditional_nll": 7.989378697318967,
+              "predicted_agreement_mass": 0.26144349498522285,
+              "native_pair_macro_f1": 0.1784889609962358
+            },
+            "joint_minus_independent": {
+              "joint_nll": -6.179665413991771,
+              "relation_mass_nll": -2.1668411351800128,
+              "conditional_nll": -4.012824278811756,
+              "predicted_agreement_mass": -0.05839890923274177,
+              "native_pair_macro_f1": 0.01857918605265249
+            }
+          }
+        },
+        "iraq_iran_earthquake": {
+          "full": {
+            "n": 585,
+            "independent": {
+              "joint_nll": 13.832018913552526,
+              "relation_mass_nll": 2.555346748125027,
+              "conditional_nll": 11.276672165427497,
+              "predicted_agreement_mass": 0.4200112346192882,
+              "native_pair_macro_f1": 0.22774236155274066
+            },
+            "joint": {
+              "joint_nll": 7.828595725130959,
+              "relation_mass_nll": 1.7117301853797338,
+              "conditional_nll": 6.116865539751226,
+              "predicted_agreement_mass": 0.3662694875170553,
+              "native_pair_macro_f1": 0.24468963630874402
+            },
+            "joint_minus_independent": {
+              "joint_nll": -6.003423188421567,
+              "relation_mass_nll": -0.8436165627452932,
+              "conditional_nll": -5.159806625676271,
+              "predicted_agreement_mass": -0.053741747102232895,
+              "native_pair_macro_f1": 0.016947274756003355
+            }
+          },
+          "agreement": {
+            "n": 233,
+            "independent": {
+              "joint_nll": 10.252697103973054,
+              "relation_mass_nll": 2.958508247848144,
+              "conditional_nll": 7.294188856124909,
+              "predicted_agreement_mass": 0.6594711957937351,
+              "native_pair_macro_f1": 0.11411543829001132
+            },
+            "joint": {
+              "joint_nll": 5.964126623259313,
+              "relation_mass_nll": 2.5454522134842765,
+              "conditional_nll": 3.4186744097750372,
+              "predicted_agreement_mass": 0.5276449670784907,
+              "native_pair_macro_f1": 0.11993579164084159
+            },
+            "joint_minus_independent": {
+              "joint_nll": -4.288570480713741,
+              "relation_mass_nll": -0.4130560343638674,
+              "conditional_nll": -3.8755144463498716,
+              "predicted_agreement_mass": -0.1318262287152444,
+              "native_pair_macro_f1": 0.005820353350830268
+            }
+          },
+          "disagreement": {
+            "n": 352,
+            "independent": {
+              "joint_nll": 16.2012859068253,
+              "relation_mass_nll": 2.2884813235923955,
+              "conditional_nll": 13.912804583232907,
+              "predicted_agreement_mass": 0.2615050671373389,
+              "native_pair_macro_f1": 0.1686523070127426
+            },
+            "joint": {
+              "joint_nll": 9.06274714767668,
+              "relation_mass_nll": 1.1598630474582607,
+              "conditional_nll": 7.902884100218418,
+              "predicted_agreement_mass": 0.2594499229209915,
+              "native_pair_macro_f1": 0.1820518964802086
+            },
+            "joint_minus_independent": {
+              "joint_nll": -7.138538759148622,
+              "relation_mass_nll": -1.1286182761341348,
+              "conditional_nll": -6.009920483014489,
+              "predicted_agreement_mass": -0.002055144216347393,
+              "native_pair_macro_f1": 0.013399589467466
+            }
+          }
+        },
+        "mexico_earthquake": {
+          "full": {
+            "n": 1366,
+            "independent": {
+              "joint_nll": 13.307822657073821,
+              "relation_mass_nll": 3.690511931904868,
+              "conditional_nll": 9.61731072516895,
+              "predicted_agreement_mass": 0.401459029825838,
+              "native_pair_macro_f1": 0.25453148326066916
+            },
+            "joint": {
+              "joint_nll": 9.234587104183639,
+              "relation_mass_nll": 2.202981708173272,
+              "conditional_nll": 7.0316053960103675,
+              "predicted_agreement_mass": 0.30329937670456375,
+              "native_pair_macro_f1": 0.2155039963150921
+            },
+            "joint_minus_independent": {
+              "joint_nll": -4.073235552890182,
+              "relation_mass_nll": -1.487530223731596,
+              "conditional_nll": -2.585705329158583,
+              "predicted_agreement_mass": -0.09815965312127423,
+              "native_pair_macro_f1": -0.03902748694557706
+            }
+          },
+          "agreement": {
+            "n": 599,
+            "independent": {
+              "joint_nll": 10.502037113048257,
+              "relation_mass_nll": 4.6784792869624265,
+              "conditional_nll": 5.823557826085831,
+              "predicted_agreement_mass": 0.570285716431052,
+              "native_pair_macro_f1": 0.09479729224131474
+            },
+            "joint": {
+              "joint_nll": 7.563993185411842,
+              "relation_mass_nll": 3.5799944129925314,
+              "conditional_nll": 3.983998772419311,
+              "predicted_agreement_mass": 0.4191257481928659,
+              "native_pair_macro_f1": 0.08707526788232975
+            },
+            "joint_minus_independent": {
+              "joint_nll": -2.9380439276364143,
+              "relation_mass_nll": -1.0984848739698951,
+              "conditional_nll": -1.83955905366652,
+              "predicted_agreement_mass": -0.15115996823818606,
+              "native_pair_macro_f1": -0.0077220243589849885
+            }
+          },
+          "disagreement": {
+            "n": 767,
+            "independent": {
+              "joint_nll": 15.499042397453628,
+              "relation_mass_nll": 2.918944206116761,
+              "conditional_nll": 12.580098191336862,
+              "predicted_agreement_mass": 0.2696113306387151,
+              "native_pair_macro_f1": 0.21848486845884174
+            },
+            "joint": {
+              "joint_nll": 10.539262146353527,
+              "relation_mass_nll": 1.127583259429156,
+              "conditional_nll": 9.411678886924372,
+              "predicted_agreement_mass": 0.21284305790209584,
+              "native_pair_macro_f1": 0.17980361761996086
+            },
+            "joint_minus_independent": {
+              "joint_nll": -4.959780251100101,
+              "relation_mass_nll": -1.7913609466876053,
+              "conditional_nll": -3.16841930441249,
+              "predicted_agreement_mass": -0.056768272736619274,
+              "native_pair_macro_f1": -0.03868125083888088
+            }
+          }
+        },
+        "srilanka_floods": {
+          "full": {
+            "n": 1018,
+            "independent": {
+              "joint_nll": 5.321559089670312,
+              "relation_mass_nll": 1.4639105147113918,
+              "conditional_nll": 3.8576485749589207,
+              "predicted_agreement_mass": 0.7052892743288708,
+              "native_pair_macro_f1": 0.26237405030615035
+            },
+            "joint": {
+              "joint_nll": 3.837705630147761,
+              "relation_mass_nll": 0.9817262742404992,
+              "conditional_nll": 2.855979355907262,
+              "predicted_agreement_mass": 0.6607161699146432,
+              "native_pair_macro_f1": 0.2576869994934412
+            },
+            "joint_minus_independent": {
+              "joint_nll": -1.483853459522551,
+              "relation_mass_nll": -0.4821842404708926,
+              "conditional_nll": -1.0016692190516587,
+              "predicted_agreement_mass": -0.04457310441422757,
+              "native_pair_macro_f1": -0.004687050812709148
+            }
+          },
+          "agreement": {
+            "n": 727,
+            "independent": {
+              "joint_nll": 2.327279413136165,
+              "relation_mass_nll": 1.1386370813202988,
+              "conditional_nll": 1.1886423318158663,
+              "predicted_agreement_mass": 0.8721197980829091,
+              "native_pair_macro_f1": 0.10141999985593995
+            },
+            "joint": {
+              "joint_nll": 1.9545298738387689,
+              "relation_mass_nll": 0.9528667556174331,
+              "conditional_nll": 1.0016631182213358,
+              "predicted_agreement_mass": 0.8232607376527996,
+              "native_pair_macro_f1": 0.103388308237316
+            },
+            "joint_minus_independent": {
+              "joint_nll": -0.3727495392973963,
+              "relation_mass_nll": -0.18577032570286578,
+              "conditional_nll": -0.1869792135945305,
+              "predicted_agreement_mass": -0.04885906043010946,
+              "native_pair_macro_f1": 0.001968308381376044
+            }
+          },
+          "disagreement": {
+            "n": 291,
+            "independent": {
+              "joint_nll": 12.802113470564898,
+              "relation_mass_nll": 2.276535209128315,
+              "conditional_nll": 10.525578261436584,
+              "predicted_agreement_mass": 0.2884996153282318,
+              "native_pair_macro_f1": 0.21320864447667517
+            },
+            "joint": {
+              "joint_nll": 8.542409323744453,
+              "relation_mass_nll": 1.0538254839964065,
+              "conditional_nll": 7.488583839748046,
+              "predicted_agreement_mass": 0.25463403676811497,
+              "native_pair_macro_f1": 0.19677333683487747
+            },
+            "joint_minus_independent": {
+              "joint_nll": -4.259704146820445,
+              "relation_mass_nll": -1.2227097251319086,
+              "conditional_nll": -3.0369944216885374,
+              "predicted_agreement_mass": -0.03386557856011685,
+              "native_pair_macro_f1": -0.01643530764179771
+            }
+          }
+        }
+      },
+      "full_vs_agreement_joint_nll_ordering_changes": [],
+      "full_vs_conditioned_agreement_nll_ordering_changes": []
+    },
+    "3": {
+      "equal_event_means": {
+        "full": {
+          "total_n": 17912,
+          "independent": {
+            "joint_nll": 10.70664339755423,
+            "relation_mass_nll": 2.673503756705633,
+            "conditional_nll": 8.033139640848594,
+            "predicted_agreement_mass": 0.4453033084725409,
+            "native_pair_macro_f1": 0.23387868054480404
+          },
+          "joint": {
+            "joint_nll": 7.5415578112399055,
+            "relation_mass_nll": 1.9215572442641686,
+            "conditional_nll": 5.6200005669757385,
+            "predicted_agreement_mass": 0.40776293710617156,
+            "native_pair_macro_f1": 0.20375277563279665
+          },
+          "joint_minus_independent": {
+            "joint_nll": -3.1650855863143206,
+            "relation_mass_nll": -0.7519465124414649,
+            "conditional_nll": -2.413139073872857,
+            "predicted_agreement_mass": -0.037540371366369396,
+            "native_pair_macro_f1": -0.030125904912007347
+          },
+          "joint_nll_difference_event_bootstrap_95ci": [
+            -3.818172441048486,
+            -2.4296483495797148
+          ],
+          "events_joint_lower_nll": 7,
+          "events_joint_higher_nll": 0,
+          "events_numerically_tied": 0
+        },
+        "agreement": {
+          "total_n": 8132,
+          "independent": {
+            "joint_nll": 8.119913743949,
+            "relation_mass_nll": 3.2671974322544837,
+            "conditional_nll": 4.8527163116945164,
+            "predicted_agreement_mass": 0.5911156816182622,
+            "native_pair_macro_f1": 0.0868330458669497
+          },
+          "joint": {
+            "joint_nll": 6.202166984138171,
+            "relation_mass_nll": 2.747354563975218,
+            "conditional_nll": 3.454812420162952,
+            "predicted_agreement_mass": 0.539294953747644,
+            "native_pair_macro_f1": 0.08099519303804947
+          },
+          "joint_minus_independent": {
+            "joint_nll": -1.9177467598108289,
+            "relation_mass_nll": -0.5198428682792648,
+            "conditional_nll": -1.3979038915315638,
+            "predicted_agreement_mass": -0.05182072787061827,
+            "native_pair_macro_f1": -0.005837852828900231
+          },
+          "joint_nll_difference_event_bootstrap_95ci": [
+            -2.484098843844503,
+            -1.3441154404612778
+          ],
+          "events_joint_lower_nll": 7,
+          "events_joint_higher_nll": 0,
+          "events_numerically_tied": 0
+        },
+        "disagreement": {
+          "total_n": 9780,
+          "independent": {
+            "joint_nll": 13.200576911283234,
+            "relation_mass_nll": 2.3115330947376838,
+            "conditional_nll": 10.88904381654555,
+            "predicted_agreement_mass": 0.29976664626886035,
+            "native_pair_macro_f1": 0.18852189725130888
+          },
+          "joint": {
+            "joint_nll": 9.04337185726977,
+            "relation_mass_nll": 1.3929772133600502,
+            "conditional_nll": 7.650394643909721,
+            "predicted_agreement_mass": 0.2705579847266892,
+            "native_pair_macro_f1": 0.1638327045096331
+          },
+          "joint_minus_independent": {
+            "joint_nll": -4.157205054013464,
+            "relation_mass_nll": -0.9185558813776332,
+            "conditional_nll": -3.2386491726358293,
+            "predicted_agreement_mass": -0.02920866154217121,
+            "native_pair_macro_f1": -0.02468919274167574
+          },
+          "joint_nll_difference_event_bootstrap_95ci": [
+            -4.8994414084352185,
+            -3.4204457681060227
+          ],
+          "events_joint_lower_nll": 7,
+          "events_joint_higher_nll": 0,
+          "events_numerically_tied": 0
+        }
+      },
+      "by_event": {
+        "california_wildfires": {
+          "full": {
+            "n": 1576,
+            "independent": {
+              "joint_nll": 15.248202848556689,
+              "relation_mass_nll": 2.770108651539298,
+              "conditional_nll": 12.478094197017393,
+              "predicted_agreement_mass": 0.34209898427049745,
+              "native_pair_macro_f1": 0.15348543069070353
+            },
+            "joint": {
+              "joint_nll": 10.866071794670155,
+              "relation_mass_nll": 2.031940034848698,
+              "conditional_nll": 8.834131759821458,
+              "predicted_agreement_mass": 0.29712576919867756,
+              "native_pair_macro_f1": 0.13151829060487777
+            },
+            "joint_minus_independent": {
+              "joint_nll": -4.382131053886534,
+              "relation_mass_nll": -0.7381686166906003,
+              "conditional_nll": -3.6439624371959347,
+              "predicted_agreement_mass": -0.044973215071819894,
+              "native_pair_macro_f1": -0.02196714008582576
+            }
+          },
+          "agreement": {
+            "n": 519,
+            "independent": {
+              "joint_nll": 10.574049876557236,
+              "relation_mass_nll": 4.201924046659181,
+              "conditional_nll": 6.372125829898053,
+              "predicted_agreement_mass": 0.48680780590227385,
+              "native_pair_macro_f1": 0.06816992193253793
+            },
+            "joint": {
+              "joint_nll": 9.372087208955827,
+              "relation_mass_nll": 3.950612785862634,
+              "conditional_nll": 5.421474423093194,
+              "predicted_agreement_mass": 0.4111798373278657,
+              "native_pair_macro_f1": 0.06526308585297026
+            },
+            "joint_minus_independent": {
+              "joint_nll": -1.2019626676014088,
+              "relation_mass_nll": -0.2513112607965473,
+              "conditional_nll": -0.9506514068048588,
+              "predicted_agreement_mass": -0.07562796857440812,
+              "native_pair_macro_f1": -0.002906836079567668
+            }
+          },
+          "disagreement": {
+            "n": 1057,
+            "independent": {
+              "joint_nll": 17.54326944502568,
+              "relation_mass_nll": 2.067069682696139,
+              "conditional_nll": 15.476199762329538,
+              "predicted_agreement_mass": 0.27104517308138476,
+              "native_pair_macro_f1": 0.11896984605011283
+            },
+            "joint": {
+              "joint_nll": 11.59963660071153,
+              "relation_mass_nll": 1.089848116422744,
+              "conditional_nll": 10.509788484288789,
+              "predicted_agreement_mass": 0.24112381900090213,
+              "native_pair_macro_f1": 0.09973130277050571
+            },
+            "joint_minus_independent": {
+              "joint_nll": -5.943632844314148,
+              "relation_mass_nll": -0.9772215662733952,
+              "conditional_nll": -4.9664112780407486,
+              "predicted_agreement_mass": -0.02992135408048263,
+              "native_pair_macro_f1": -0.019238543279607126
+            }
+          }
+        },
+        "hurricane_harvey": {
+          "full": {
+            "n": 4380,
+            "independent": {
+              "joint_nll": 10.760349980083191,
+              "relation_mass_nll": 2.8933773041292774,
+              "conditional_nll": 7.866972675953916,
+              "predicted_agreement_mass": 0.4506094032026238,
+              "native_pair_macro_f1": 0.24727572577986512
+            },
+            "joint": {
+              "joint_nll": 7.458674624124929,
+              "relation_mass_nll": 2.1165178171104277,
+              "conditional_nll": 5.342156807014501,
+              "predicted_agreement_mass": 0.4295490273884231,
+              "native_pair_macro_f1": 0.22827205250275004
+            },
+            "joint_minus_independent": {
+              "joint_nll": -3.3016753559582623,
+              "relation_mass_nll": -0.7768594870188497,
+              "conditional_nll": -2.524815868939415,
+              "predicted_agreement_mass": -0.021060375814200727,
+              "native_pair_macro_f1": -0.01900367327711508
+            }
+          },
+          "agreement": {
+            "n": 1962,
+            "independent": {
+              "joint_nll": 7.4169344697397745,
+              "relation_mass_nll": 3.1734936686911928,
+              "conditional_nll": 4.243440801048582,
+              "predicted_agreement_mass": 0.621716930036024,
+              "native_pair_macro_f1": 0.09925382479768445
+            },
+            "joint": {
+              "joint_nll": 5.436412667951231,
+              "relation_mass_nll": 2.555545793160851,
+              "conditional_nll": 2.8808668747903794,
+              "predicted_agreement_mass": 0.5939998902415876,
+              "native_pair_macro_f1": 0.09340340636539546
+            },
+            "joint_minus_independent": {
+              "joint_nll": -1.9805218017885435,
+              "relation_mass_nll": -0.6179478755303416,
+              "conditional_nll": -1.3625739262582024,
+              "predicted_agreement_mass": -0.027717039794436404,
+              "native_pair_macro_f1": -0.005850418432288992
+            }
+          },
+          "disagreement": {
+            "n": 2418,
+            "independent": {
+              "joint_nll": 13.473245443810981,
+              "relation_mass_nll": 2.6660868544723386,
+              "conditional_nll": 10.807158589338641,
+              "predicted_agreement_mass": 0.3117702933402867,
+              "native_pair_macro_f1": 0.1855093123070019
+            },
+            "joint": {
+              "joint_nll": 9.099567079878772,
+              "relation_mass_nll": 1.7602841988263374,
+              "conditional_nll": 7.339282881052435,
+              "predicted_agreement_mass": 0.29611123048275356,
+              "native_pair_macro_f1": 0.177498898997047
+            },
+            "joint_minus_independent": {
+              "joint_nll": -4.373678363932209,
+              "relation_mass_nll": -0.9058026556460013,
+              "conditional_nll": -3.467875708286206,
+              "predicted_agreement_mass": -0.015659062857533157,
+              "native_pair_macro_f1": -0.008010413309954917
+            }
+          }
+        },
+        "hurricane_irma": {
+          "full": {
+            "n": 4462,
+            "independent": {
+              "joint_nll": 12.427358926365434,
+              "relation_mass_nll": 3.8307284888178867,
+              "conditional_nll": 8.596630437547546,
+              "predicted_agreement_mass": 0.46347314282665364,
+              "native_pair_macro_f1": 0.20436171615362256
+            },
+            "joint": {
+              "joint_nll": 8.297824964284192,
+              "relation_mass_nll": 2.56213067887763,
+              "conditional_nll": 5.735694285406562,
+              "predicted_agreement_mass": 0.4259780809609879,
+              "native_pair_macro_f1": 0.17652132238531615
+            },
+            "joint_minus_independent": {
+              "joint_nll": -4.129533962081242,
+              "relation_mass_nll": -1.2685978099402568,
+              "conditional_nll": -2.860936152140984,
+              "predicted_agreement_mass": -0.03749506186566576,
+              "native_pair_macro_f1": -0.02784039376830641
+            }
+          },
+          "agreement": {
+            "n": 1863,
+            "independent": {
+              "joint_nll": 9.265329533117587,
+              "relation_mass_nll": 3.184810005722297,
+              "conditional_nll": 6.080519527395292,
+              "predicted_agreement_mass": 0.5397820059185268,
+              "native_pair_macro_f1": 0.0753141567979059
+            },
+            "joint": {
+              "joint_nll": 6.09957381671498,
+              "relation_mass_nll": 2.9509655671821347,
+              "conditional_nll": 3.1486082495328445,
+              "predicted_agreement_mass": 0.4983561964036512,
+              "native_pair_macro_f1": 0.07919819744993685
+            },
+            "joint_minus_independent": {
+              "joint_nll": -3.1657557164026073,
+              "relation_mass_nll": -0.23384443854016235,
+              "conditional_nll": -2.931911277862447,
+              "predicted_agreement_mass": -0.04142580951487557,
+              "native_pair_macro_f1": 0.0038840406520309484
+            }
+          },
+          "disagreement": {
+            "n": 2599,
+            "independent": {
+              "joint_nll": 14.69394636754309,
+              "relation_mass_nll": 4.29373200324924,
+              "conditional_nll": 10.40021436429385,
+              "predicted_agreement_mass": 0.4087738692829216,
+              "native_pair_macro_f1": 0.1660809129842137
+            },
+            "joint": {
+              "joint_nll": 9.87356251254177,
+              "relation_mass_nll": 2.2834083253142246,
+              "conditional_nll": 7.5901541872275455,
+              "predicted_agreement_mass": 0.3740964229888134,
+              "native_pair_macro_f1": 0.14040150617467168
+            },
+            "joint_minus_independent": {
+              "joint_nll": -4.820383855001319,
+              "relation_mass_nll": -2.0103236779350158,
+              "conditional_nll": -2.8100601770663047,
+              "predicted_agreement_mass": -0.03467744629410818,
+              "native_pair_macro_f1": -0.025679406809542032
+            }
+          }
+        },
+        "hurricane_maria": {
+          "full": {
+            "n": 4525,
+            "independent": {
+              "joint_nll": 10.484004253738892,
+              "relation_mass_nll": 3.0571749676567803,
+              "conditional_nll": 7.426829286082112,
+              "predicted_agreement_mass": 0.4270222905392775,
+              "native_pair_macro_f1": 0.23312950443389546
+            },
+            "joint": {
+              "joint_nll": 7.281664063677556,
+              "relation_mass_nll": 2.144275295957303,
+              "conditional_nll": 5.137388767720253,
+              "predicted_agreement_mass": 0.3985614406024077,
+              "native_pair_macro_f1": 0.20219586380314014
+            },
+            "joint_minus_independent": {
+              "joint_nll": -3.202340190061336,
+              "relation_mass_nll": -0.9128996716994773,
+              "conditional_nll": -2.289440518361859,
+              "predicted_agreement_mass": -0.02846084993686976,
+              "native_pair_macro_f1": -0.03093364063075532
+            }
+          },
+          "agreement": {
+            "n": 2229,
+            "independent": {
+              "joint_nll": 8.679607070824742,
+              "relation_mass_nll": 3.6918401266666967,
+              "conditional_nll": 4.987766944158044,
+              "predicted_agreement_mass": 0.5554128779028027,
+              "native_pair_macro_f1": 0.08934829208557452
+            },
+            "joint": {
+              "joint_nll": 6.257037474638643,
+              "relation_mass_nll": 2.8056191799413925,
+              "conditional_nll": 3.4514182946972496,
+              "predicted_agreement_mass": 0.5181608161470314,
+              "native_pair_macro_f1": 0.07197508086955887
+            },
+            "joint_minus_independent": {
+              "joint_nll": -2.4225695961861,
+              "relation_mass_nll": -0.8862209467253042,
+              "conditional_nll": -1.5363486494607943,
+              "predicted_agreement_mass": -0.03725206175577134,
+              "native_pair_macro_f1": -0.01737321121601565
+            }
+          },
+          "disagreement": {
+            "n": 2296,
+            "independent": {
+              "joint_nll": 12.235746989242223,
+              "relation_mass_nll": 2.441030089854905,
+              "conditional_nll": 9.794716899387316,
+              "predicted_agreement_mass": 0.3023782926153673,
+              "native_pair_macro_f1": 0.18419540112301785
+            },
+            "joint": {
+              "joint_nll": 8.27639083500497,
+              "relation_mass_nll": 1.5022302099814597,
+              "conditional_nll": 6.77416062502351,
+              "predicted_agreement_mass": 0.2824521165218477,
+              "native_pair_macro_f1": 0.1703548272853865
+            },
+            "joint_minus_independent": {
+              "joint_nll": -3.9593561542372537,
+              "relation_mass_nll": -0.9387998798734452,
+              "conditional_nll": -3.0205562743638064,
+              "predicted_agreement_mass": -0.0199261760935196,
+              "native_pair_macro_f1": -0.013840573837631348
+            }
+          }
+        },
+        "iraq_iran_earthquake": {
+          "full": {
+            "n": 585,
+            "independent": {
+              "joint_nll": 10.040521278551921,
+              "relation_mass_nll": 1.9325433272788048,
+              "conditional_nll": 8.107977951273117,
+              "predicted_agreement_mass": 0.3673472174473032,
+              "native_pair_macro_f1": 0.2595935113869575
+            },
+            "joint": {
+              "joint_nll": 6.713121882926482,
+              "relation_mass_nll": 1.6805475736665156,
+              "conditional_nll": 5.032574309259966,
+              "predicted_agreement_mass": 0.298876862892619,
+              "native_pair_macro_f1": 0.24165041165558276
+            },
+            "joint_minus_independent": {
+              "joint_nll": -3.327399395625439,
+              "relation_mass_nll": -0.2519957536122892,
+              "conditional_nll": -3.0754036420131508,
+              "predicted_agreement_mass": -0.0684703545546842,
+              "native_pair_macro_f1": -0.017943099731374756
+            }
+          },
+          "agreement": {
+            "n": 233,
+            "independent": {
+              "joint_nll": 8.11404733036047,
+              "relation_mass_nll": 3.014160961880328,
+              "conditional_nll": 5.099886368480142,
+              "predicted_agreement_mass": 0.5779901187670681,
+              "native_pair_macro_f1": 0.10573941559226081
+            },
+            "joint": {
+              "joint_nll": 6.380604279510134,
+              "relation_mass_nll": 3.040025311082797,
+              "conditional_nll": 3.340578968427337,
+              "predicted_agreement_mass": 0.44948060552836144,
+              "native_pair_macro_f1": 0.09369290169906691
+            },
+            "joint_minus_independent": {
+              "joint_nll": -1.7334430508503367,
+              "relation_mass_nll": 0.02586434920246905,
+              "conditional_nll": -1.7593074000528053,
+              "predicted_agreement_mass": -0.12850951323870663,
+              "native_pair_macro_f1": -0.012046513893193903
+            }
+          },
+          "disagreement": {
+            "n": 352,
+            "independent": {
+              "joint_nll": 11.315715681758194,
+              "relation_mass_nll": 1.2165861998295016,
+              "conditional_nll": 10.099129481928692,
+              "predicted_agreement_mass": 0.22791597878961803,
+              "native_pair_macro_f1": 0.19033543854024668
+            },
+            "joint": {
+              "joint_nll": 6.933225864733327,
+              "relation_mass_nll": 0.7806660031608523,
+              "conditional_nll": 6.152559861572474,
+              "predicted_agreement_mass": 0.19918745370475532,
+              "native_pair_macro_f1": 0.18712849512001528
+            },
+            "joint_minus_independent": {
+              "joint_nll": -4.382489817024867,
+              "relation_mass_nll": -0.43592019666864923,
+              "conditional_nll": -3.946569620356218,
+              "predicted_agreement_mass": -0.028728525084862705,
+              "native_pair_macro_f1": -0.003206943420231395
+            }
+          }
+        },
+        "mexico_earthquake": {
+          "full": {
+            "n": 1366,
+            "independent": {
+              "joint_nll": 10.427379350558365,
+              "relation_mass_nll": 2.9129444538599207,
+              "conditional_nll": 7.514434896698443,
+              "predicted_agreement_mass": 0.35505890034507964,
+              "native_pair_macro_f1": 0.301481505482263
+            },
+            "joint": {
+              "joint_nll": 7.895595100155794,
+              "relation_mass_nll": 1.9359317558135078,
+              "conditional_nll": 5.959663344342286,
+              "predicted_agreement_mass": 0.3216075439626228,
+              "native_pair_macro_f1": 0.22868938371422742
+            },
+            "joint_minus_independent": {
+              "joint_nll": -2.5317842504025707,
+              "relation_mass_nll": -0.9770126980464129,
+              "conditional_nll": -1.554771552356157,
+              "predicted_agreement_mass": -0.03345135638245683,
+              "native_pair_macro_f1": -0.07279212176803557
+            }
+          },
+          "agreement": {
+            "n": 599,
+            "independent": {
+              "joint_nll": 9.944034712088227,
+              "relation_mass_nll": 4.48351783736799,
+              "conditional_nll": 5.460516874720237,
+              "predicted_agreement_mass": 0.4908713950980437,
+              "native_pair_macro_f1": 0.08913651155044809
+            },
+            "joint": {
+              "joint_nll": 7.657664019960579,
+              "relation_mass_nll": 3.07155983798876,
+              "conditional_nll": 4.58610418197182,
+              "predicted_agreement_mass": 0.46442655240737485,
+              "native_pair_macro_f1": 0.0752190932191656
+            },
+            "joint_minus_independent": {
+              "joint_nll": -2.2863706921276474,
+              "relation_mass_nll": -1.4119579993792302,
+              "conditional_nll": -0.8744126927484173,
+              "predicted_agreement_mass": -0.026444842690668824,
+              "native_pair_macro_f1": -0.013917418331282488
+            }
+          },
+          "disagreement": {
+            "n": 767,
+            "independent": {
+              "joint_nll": 10.804854498463987,
+              "relation_mass_nll": 1.6863819287995125,
+              "conditional_nll": 9.118472569664474,
+              "predicted_agreement_mass": 0.24899412282614175,
+              "native_pair_macro_f1": 0.266837666077269
+            },
+            "joint": {
+              "joint_nll": 8.081410898117898,
+              "relation_mass_nll": 1.049046200112105,
+              "conditional_nll": 7.032364698005791,
+              "predicted_agreement_mass": 0.21007092589429627,
+              "native_pair_macro_f1": 0.19993016728955543
+            },
+            "joint_minus_independent": {
+              "joint_nll": -2.723443600346089,
+              "relation_mass_nll": -0.6373357286874075,
+              "conditional_nll": -2.086107871658683,
+              "predicted_agreement_mass": -0.03892319693184548,
+              "native_pair_macro_f1": -0.06690749878771357
+            }
+          }
+        },
+        "srilanka_floods": {
+          "full": {
+            "n": 1018,
+            "independent": {
+              "joint_nll": 5.558687145025102,
+              "relation_mass_nll": 1.3176491036574673,
+              "conditional_nll": 4.241038041367634,
+              "predicted_agreement_mass": 0.711513220676351,
+              "native_pair_macro_f1": 0.23782336988632097
+            },
+            "joint": {
+              "joint_nll": 4.277952248840238,
+              "relation_mass_nll": 0.9795575535750989,
+              "conditional_nll": 3.298394695265139,
+              "predicted_agreement_mass": 0.6826418347374624,
+              "native_pair_macro_f1": 0.21742210476368243
+            },
+            "joint_minus_independent": {
+              "joint_nll": -1.280734896184864,
+              "relation_mass_nll": -0.33809155008236846,
+              "conditional_nll": -0.9426433461024954,
+              "predicted_agreement_mass": -0.028871385938888605,
+              "native_pair_macro_f1": -0.02040126512263854
+            }
+          },
+          "agreement": {
+            "n": 727,
+            "independent": {
+              "joint_nll": 2.84539321495496,
+              "relation_mass_nll": 1.120635378793696,
+              "conditional_nll": 1.7247578361612643,
+              "predicted_agreement_mass": 0.8652286377030968,
+              "native_pair_macro_f1": 0.08086919831223628
+            },
+            "joint": {
+              "joint_nll": 2.211789421235801,
+              "relation_mass_nll": 0.8571534726079584,
+              "conditional_nll": 1.3546359486278425,
+              "predicted_agreement_mass": 0.8394607781776358,
+              "native_pair_macro_f1": 0.08821458581025242
+            },
+            "joint_minus_independent": {
+              "joint_nll": -0.6336037937191592,
+              "relation_mass_nll": -0.26348190618573764,
+              "conditional_nll": -0.3701218875334218,
+              "predicted_agreement_mass": -0.025767859525461012,
+              "native_pair_macro_f1": 0.007345387498016137
+            }
+          },
+          "disagreement": {
+            "n": 291,
+            "independent": {
+              "joint_nll": 12.337259953138481,
+              "relation_mass_nll": 1.809844904262147,
+              "conditional_nll": 10.527415048876334,
+              "predicted_agreement_mass": 0.3274887939463023,
+              "native_pair_macro_f1": 0.20772470367730006
+            },
+            "joint": {
+              "joint_nll": 9.43980920990012,
+              "relation_mass_nll": 1.285357439702629,
+              "conditional_nll": 8.154451770197493,
+              "predicted_agreement_mass": 0.2908639244934556,
+              "native_pair_macro_f1": 0.17178373393025026
+            },
+            "joint_minus_independent": {
+              "joint_nll": -2.8974507432383607,
+              "relation_mass_nll": -0.5244874645595179,
+              "conditional_nll": -2.3729632786788404,
+              "predicted_agreement_mass": -0.03662486945284671,
+              "native_pair_macro_f1": -0.0359409697470498
+            }
+          }
+        }
+      },
+      "full_vs_agreement_joint_nll_ordering_changes": [],
+      "full_vs_conditioned_agreement_nll_ordering_changes": []
+    },
+    "4": {
+      "equal_event_means": {
+        "full": {
+          "total_n": 17912,
+          "independent": {
+            "joint_nll": 9.563042984457184,
+            "relation_mass_nll": 2.5262991992248423,
+            "conditional_nll": 7.036743785232341,
+            "predicted_agreement_mass": 0.470097959991069,
+            "native_pair_macro_f1": 0.2419911878036143
+          },
+          "joint": {
+            "joint_nll": 6.990423628913109,
+            "relation_mass_nll": 1.8054760860371173,
+            "conditional_nll": 5.184947542875993,
+            "predicted_agreement_mass": 0.389010548031491,
+            "native_pair_macro_f1": 0.22397208568573768
+          },
+          "joint_minus_independent": {
+            "joint_nll": -2.572619355544073,
+            "relation_mass_nll": -0.7208231131877251,
+            "conditional_nll": -1.8517962423563472,
+            "predicted_agreement_mass": -0.08108741195957804,
+            "native_pair_macro_f1": -0.018019102117876603
+          },
+          "joint_nll_difference_event_bootstrap_95ci": [
+            -3.222121573308248,
+            -1.829025544865008
+          ],
+          "events_joint_lower_nll": 7,
+          "events_joint_higher_nll": 0,
+          "events_numerically_tied": 0
+        },
+        "agreement": {
+          "total_n": 8132,
+          "independent": {
+            "joint_nll": 7.340049225695551,
+            "relation_mass_nll": 2.890756943800862,
+            "conditional_nll": 4.44929228189469,
+            "predicted_agreement_mass": 0.6381110164663498,
+            "native_pair_macro_f1": 0.09517757558957726
+          },
+          "joint": {
+            "joint_nll": 5.9640026245748405,
+            "relation_mass_nll": 2.796613986638248,
+            "conditional_nll": 3.167388637936594,
+            "predicted_agreement_mass": 0.5266317851461931,
+            "native_pair_macro_f1": 0.08346553964043014
+          },
+          "joint_minus_independent": {
+            "joint_nll": -1.3760466011207093,
+            "relation_mass_nll": -0.09414295716261457,
+            "conditional_nll": -1.2819036439580949,
+            "predicted_agreement_mass": -0.1114792313201568,
+            "native_pair_macro_f1": -0.011712035949147109
+          },
+          "joint_nll_difference_event_bootstrap_95ci": [
+            -2.1472486854113124,
+            -0.6823276045717821
+          ],
+          "events_joint_lower_nll": 6,
+          "events_joint_higher_nll": 1,
+          "events_numerically_tied": 0
+        },
+        "disagreement": {
+          "total_n": 9780,
+          "independent": {
+            "joint_nll": 11.887268622118999,
+            "relation_mass_nll": 2.3826362000345873,
+            "conditional_nll": 9.504632422084415,
+            "predicted_agreement_mass": 0.3060950181507932,
+            "native_pair_macro_f1": 0.1856518040030686
+          },
+          "joint": {
+            "joint_nll": 8.284855110736556,
+            "relation_mass_nll": 1.112854104318993,
+            "conditional_nll": 7.172001006417561,
+            "predicted_agreement_mass": 0.25147543248330556,
+            "native_pair_macro_f1": 0.18192961162944352
+          },
+          "joint_minus_independent": {
+            "joint_nll": -3.602413511382445,
+            "relation_mass_nll": -1.2697820957155943,
+            "conditional_nll": -2.332631415666851,
+            "predicted_agreement_mass": -0.054619585667487605,
+            "native_pair_macro_f1": -0.0037221923736251122
+          },
+          "joint_nll_difference_event_bootstrap_95ci": [
+            -4.081378894192307,
+            -3.1138764381157125
+          ],
+          "events_joint_lower_nll": 7,
+          "events_joint_higher_nll": 0,
+          "events_numerically_tied": 0
+        }
+      },
+      "by_event": {
+        "california_wildfires": {
+          "full": {
+            "n": 1576,
+            "independent": {
+              "joint_nll": 12.942594953724035,
+              "relation_mass_nll": 2.3518291435496628,
+              "conditional_nll": 10.59076581017437,
+              "predicted_agreement_mass": 0.3701118472033286,
+              "native_pair_macro_f1": 0.18419091223180886
+            },
+            "joint": {
+              "joint_nll": 9.563517628969048,
+              "relation_mass_nll": 1.8417742538497714,
+              "conditional_nll": 7.721743375119278,
+              "predicted_agreement_mass": 0.3142120003817282,
+              "native_pair_macro_f1": 0.16638831073526966
+            },
+            "joint_minus_independent": {
+              "joint_nll": -3.379077324754986,
+              "relation_mass_nll": -0.5100548896998913,
+              "conditional_nll": -2.8690224350550917,
+              "predicted_agreement_mass": -0.05589984682160043,
+              "native_pair_macro_f1": -0.0178026014965392
+            }
+          },
+          "agreement": {
+            "n": 519,
+            "independent": {
+              "joint_nll": 9.74371993288966,
+              "relation_mass_nll": 3.584642408855784,
+              "conditional_nll": 6.159077524033876,
+              "predicted_agreement_mass": 0.5275250323714394,
+              "native_pair_macro_f1": 0.0746378204684117
+            },
+            "joint": {
+              "joint_nll": 8.972168676822271,
+              "relation_mass_nll": 3.5521764977397137,
+              "conditional_nll": 5.419992179082559,
+              "predicted_agreement_mass": 0.44082840775233684,
+              "native_pair_macro_f1": 0.06903399361769846
+            },
+            "joint_minus_independent": {
+              "joint_nll": -0.7715512560673883,
+              "relation_mass_nll": -0.032465911116070334,
+              "conditional_nll": -0.7390853449513166,
+              "predicted_agreement_mass": -0.0866966246191026,
+              "native_pair_macro_f1": -0.005603826850713242
+            }
+          },
+          "disagreement": {
+            "n": 1057,
+            "independent": {
+              "joint_nll": 14.513281931787459,
+              "relation_mass_nll": 1.7465026679641595,
+              "conditional_nll": 12.7667792638233,
+              "predicted_agreement_mass": 0.29282003726742567,
+              "native_pair_macro_f1": 0.1401050258083488
+            },
+            "joint": {
+              "joint_nll": 9.853877237449822,
+              "relation_mass_nll": 1.0019457159321938,
+              "conditional_nll": 8.851931521517628,
+              "predicted_agreement_mass": 0.25204178711271596,
+              "native_pair_macro_f1": 0.1316588493549902
+            },
+            "joint_minus_independent": {
+              "joint_nll": -4.659404694337637,
+              "relation_mass_nll": -0.7445569520319657,
+              "conditional_nll": -3.914847742305673,
+              "predicted_agreement_mass": -0.040778250154709705,
+              "native_pair_macro_f1": -0.0084461764533586
+            }
+          }
+        },
+        "hurricane_harvey": {
+          "full": {
+            "n": 4380,
+            "independent": {
+              "joint_nll": 10.036553099271764,
+              "relation_mass_nll": 2.8533150670619083,
+              "conditional_nll": 7.1832380322098555,
+              "predicted_agreement_mass": 0.4767400406390964,
+              "native_pair_macro_f1": 0.24452818586731165
+            },
+            "joint": {
+              "joint_nll": 6.943155444356078,
+              "relation_mass_nll": 1.995012622039238,
+              "conditional_nll": 4.948142822316841,
+              "predicted_agreement_mass": 0.40267730427299525,
+              "native_pair_macro_f1": 0.24462958613201607
+            },
+            "joint_minus_independent": {
+              "joint_nll": -3.0933976549156856,
+              "relation_mass_nll": -0.8583024450226704,
+              "conditional_nll": -2.2350952098930144,
+              "predicted_agreement_mass": -0.07406273636610117,
+              "native_pair_macro_f1": 0.00010140026470442653
+            }
+          },
+          "agreement": {
+            "n": 1962,
+            "independent": {
+              "joint_nll": 7.323513222185356,
+              "relation_mass_nll": 2.8175850510779017,
+              "conditional_nll": 4.505928171107454,
+              "predicted_agreement_mass": 0.6702034734253544,
+              "native_pair_macro_f1": 0.09574217758189654
+            },
+            "joint": {
+              "joint_nll": 5.341695929365463,
+              "relation_mass_nll": 2.8673603526688782,
+              "conditional_nll": 2.474335576696585,
+              "predicted_agreement_mass": 0.567189590919249,
+              "native_pair_macro_f1": 0.08996831545793778
+            },
+            "joint_minus_independent": {
+              "joint_nll": -1.9818172928198923,
+              "relation_mass_nll": 0.04977530159097654,
+              "conditional_nll": -2.0315925944108693,
+              "predicted_agreement_mass": -0.10301388250610533,
+              "native_pair_macro_f1": -0.0057738621239587645
+            }
+          },
+          "disagreement": {
+            "n": 2418,
+            "independent": {
+              "joint_nll": 12.237952701771158,
+              "relation_mass_nll": 2.882306916259849,
+              "conditional_nll": 9.355645785511308,
+              "predicted_agreement_mass": 0.3197610269390807,
+              "native_pair_macro_f1": 0.18248365002355357
+            },
+            "joint": {
+              "joint_nll": 8.242602743120177,
+              "relation_mass_nll": 1.287177118525857,
+              "conditional_nll": 6.95542562459432,
+              "predicted_agreement_mass": 0.26918966721759824,
+              "native_pair_macro_f1": 0.19650012879737325
+            },
+            "joint_minus_independent": {
+              "joint_nll": -3.9953499586509817,
+              "relation_mass_nll": -1.5951297977339922,
+              "conditional_nll": -2.400220160916988,
+              "predicted_agreement_mass": -0.05057135972148247,
+              "native_pair_macro_f1": 0.014016478773819674
+            }
+          }
+        },
+        "hurricane_irma": {
+          "full": {
+            "n": 4462,
+            "independent": {
+              "joint_nll": 11.322923756297596,
+              "relation_mass_nll": 3.3418661513227987,
+              "conditional_nll": 7.981057604974799,
+              "predicted_agreement_mass": 0.5218031859153079,
+              "native_pair_macro_f1": 0.22338516816844536
+            },
+            "joint": {
+              "joint_nll": 7.534894468228171,
+              "relation_mass_nll": 2.1407629131082793,
+              "conditional_nll": 5.394131555119893,
+              "predicted_agreement_mass": 0.40916179522048435,
+              "native_pair_macro_f1": 0.19194813605276678
+            },
+            "joint_minus_independent": {
+              "joint_nll": -3.788029288069425,
+              "relation_mass_nll": -1.2011032382145195,
+              "conditional_nll": -2.586926049854906,
+              "predicted_agreement_mass": -0.1126413906948236,
+              "native_pair_macro_f1": -0.03143703211567858
+            }
+          },
+          "agreement": {
+            "n": 1863,
+            "independent": {
+              "joint_nll": 8.713990449889325,
+              "relation_mass_nll": 2.268711326974756,
+              "conditional_nll": 6.445279122914568,
+              "predicted_agreement_mass": 0.6607002291856625,
+              "native_pair_macro_f1": 0.08859965718789248
+            },
+            "joint": {
+              "joint_nll": 5.427694104043062,
+              "relation_mass_nll": 2.9413252478540173,
+              "conditional_nll": 2.4863688561890447,
+              "predicted_agreement_mass": 0.48503976806297644,
+              "native_pair_macro_f1": 0.08013299723079316
+            },
+            "joint_minus_independent": {
+              "joint_nll": -3.286296345846263,
+              "relation_mass_nll": 0.6726139208792614,
+              "conditional_nll": -3.958910266725523,
+              "predicted_agreement_mass": -0.17566046112268607,
+              "native_pair_macro_f1": -0.008466659957099318
+            }
+          },
+          "disagreement": {
+            "n": 2599,
+            "independent": {
+              "joint_nll": 13.193044090979633,
+              "relation_mass_nll": 4.111118724528033,
+              "conditional_nll": 9.0819253664516,
+              "predicted_agreement_mass": 0.4222398186153191,
+              "native_pair_macro_f1": 0.17200225081079296
+            },
+            "joint": {
+              "joint_nll": 9.045365525741392,
+              "relation_mass_nll": 1.566908496166644,
+              "conditional_nll": 7.478457029574748,
+              "predicted_agreement_mass": 0.35477138990860946,
+              "native_pair_macro_f1": 0.15269174484783343
+            },
+            "joint_minus_independent": {
+              "joint_nll": -4.147678565238241,
+              "relation_mass_nll": -2.5442102283613894,
+              "conditional_nll": -1.603468336876852,
+              "predicted_agreement_mass": -0.06746842870670966,
+              "native_pair_macro_f1": -0.019310505962959523
+            }
+          }
+        },
+        "hurricane_maria": {
+          "full": {
+            "n": 4525,
+            "independent": {
+              "joint_nll": 9.644435354223477,
+              "relation_mass_nll": 2.688696362091248,
+              "conditional_nll": 6.95573899213223,
+              "predicted_agreement_mass": 0.49391627226328444,
+              "native_pair_macro_f1": 0.241441008380149
+            },
+            "joint": {
+              "joint_nll": 7.267388076365392,
+              "relation_mass_nll": 1.919283029954534,
+              "conditional_nll": 5.348105046410858,
+              "predicted_agreement_mass": 0.3826859014395712,
+              "native_pair_macro_f1": 0.2107353419864438
+            },
+            "joint_minus_independent": {
+              "joint_nll": -2.377047277858085,
+              "relation_mass_nll": -0.7694133321367138,
+              "conditional_nll": -1.6076339457213722,
+              "predicted_agreement_mass": -0.11123037082371323,
+              "native_pair_macro_f1": -0.0307056663937052
+            }
+          },
+          "agreement": {
+            "n": 2229,
+            "independent": {
+              "joint_nll": 7.60444945027628,
+              "relation_mass_nll": 2.808796110114474,
+              "conditional_nll": 4.795653340161808,
+              "predicted_agreement_mass": 0.6757855011701575,
+              "native_pair_macro_f1": 0.09377441753070302
+            },
+            "joint": {
+              "joint_nll": 6.250899104220538,
+              "relation_mass_nll": 2.7515534516041398,
+              "conditional_nll": 3.499345652616398,
+              "predicted_agreement_mass": 0.5107523795028756,
+              "native_pair_macro_f1": 0.07662837696352381
+            },
+            "joint_minus_independent": {
+              "joint_nll": -1.3535503460557416,
+              "relation_mass_nll": -0.05724265851033428,
+              "conditional_nll": -1.2963076875454096,
+              "predicted_agreement_mass": -0.1650331216672819,
+              "native_pair_macro_f1": -0.017146040567179208
+            }
+          },
+          "disagreement": {
+            "n": 2296,
+            "independent": {
+              "joint_nll": 11.624892052785455,
+              "relation_mass_nll": 2.572101266993786,
+              "conditional_nll": 9.05279078579167,
+              "predicted_agreement_mass": 0.31735420291074967,
+              "native_pair_macro_f1": 0.18504365988175253
+            },
+            "joint": {
+              "joint_nll": 8.254214696100096,
+              "relation_mass_nll": 1.1112992451736232,
+              "conditional_nll": 7.142915450926471,
+              "predicted_agreement_mass": 0.25835655492253917,
+              "native_pair_macro_f1": 0.17428447061318506
+            },
+            "joint_minus_independent": {
+              "joint_nll": -3.370677356685359,
+              "relation_mass_nll": -1.460802021820163,
+              "conditional_nll": -1.9098753348651991,
+              "predicted_agreement_mass": -0.0589976479882105,
+              "native_pair_macro_f1": -0.010759189268567476
+            }
+          }
+        },
+        "iraq_iran_earthquake": {
+          "full": {
+            "n": 585,
+            "independent": {
+              "joint_nll": 8.385854547428456,
+              "relation_mass_nll": 1.9887884222511605,
+              "conditional_nll": 6.397066125177297,
+              "predicted_agreement_mass": 0.3468016720483384,
+              "native_pair_macro_f1": 0.2765689780842375
+            },
+            "joint": {
+              "joint_nll": 5.758933986168449,
+              "relation_mass_nll": 1.618179237808088,
+              "conditional_nll": 4.1407547483603615,
+              "predicted_agreement_mass": 0.283056178928853,
+              "native_pair_macro_f1": 0.2633845986461331
+            },
+            "joint_minus_independent": {
+              "joint_nll": -2.6269205612600075,
+              "relation_mass_nll": -0.37060918444307256,
+              "conditional_nll": -2.256311376816935,
+              "predicted_agreement_mass": -0.06374549311948541,
+              "native_pair_macro_f1": -0.01318437943810441
+            }
+          },
+          "agreement": {
+            "n": 233,
+            "independent": {
+              "joint_nll": 6.9432877998520635,
+              "relation_mass_nll": 3.204358811307756,
+              "conditional_nll": 3.7389289885443073,
+              "predicted_agreement_mass": 0.540112052527335,
+              "native_pair_macro_f1": 0.11484128872079122
+            },
+            "joint": {
+              "joint_nll": 5.735796729600299,
+              "relation_mass_nll": 3.0198948615148273,
+              "conditional_nll": 2.715901868085471,
+              "predicted_agreement_mass": 0.4616457511109714,
+              "native_pair_macro_f1": 0.09665074414599628
+            },
+            "joint_minus_independent": {
+              "joint_nll": -1.2074910702517645,
+              "relation_mass_nll": -0.1844639497929288,
+              "conditional_nll": -1.0230271204588361,
+              "predicted_agreement_mass": -0.07846630141636357,
+              "native_pair_macro_f1": -0.018190544574794937
+            }
+          },
+          "disagreement": {
+            "n": 352,
+            "independent": {
+              "joint_nll": 9.34073537750033,
+              "relation_mass_nll": 1.184163704494948,
+              "conditional_nll": 8.15657167300538,
+              "predicted_agreement_mass": 0.2188433804244571,
+              "native_pair_macro_f1": 0.20262486862029863
+            },
+            "joint": {
+              "joint_nll": 5.774249272476346,
+              "relation_mass_nll": 0.6903390664340248,
+              "conditional_nll": 5.0839102060423205,
+              "predicted_agreement_mass": 0.16484205870603025,
+              "native_pair_macro_f1": 0.2016247380198201
+            },
+            "joint_minus_independent": {
+              "joint_nll": -3.5664861050239844,
+              "relation_mass_nll": -0.49382463806092325,
+              "conditional_nll": -3.0726614669630603,
+              "predicted_agreement_mass": -0.054001321718426865,
+              "native_pair_macro_f1": -0.0010001306004785437
+            }
+          }
+        },
+        "mexico_earthquake": {
+          "full": {
+            "n": 1366,
+            "independent": {
+              "joint_nll": 9.489886901871207,
+              "relation_mass_nll": 3.1550720873102533,
+              "conditional_nll": 6.334814814560954,
+              "predicted_agreement_mass": 0.3501239146059401,
+              "native_pair_macro_f1": 0.3006903253499897
+            },
+            "joint": {
+              "joint_nll": 7.379682672379497,
+              "relation_mass_nll": 2.023893025793872,
+              "conditional_nll": 5.355789646585625,
+              "predicted_agreement_mass": 0.30221474224001216,
+              "native_pair_macro_f1": 0.26006788798607144
+            },
+            "joint_minus_independent": {
+              "joint_nll": -2.1102042294917105,
+              "relation_mass_nll": -1.1311790615163813,
+              "conditional_nll": -0.9790251679753297,
+              "predicted_agreement_mass": -0.047909172365927954,
+              "native_pair_macro_f1": -0.04062243736391824
+            }
+          },
+          "agreement": {
+            "n": 599,
+            "independent": {
+              "joint_nll": 8.793602530177942,
+              "relation_mass_nll": 4.581599281310997,
+              "conditional_nll": 4.212003248866945,
+              "predicted_agreement_mass": 0.5059743900525319,
+              "native_pair_macro_f1": 0.09931452434094813
+            },
+            "joint": {
+              "joint_nll": 7.5826103889765895,
+              "relation_mass_nll": 3.368075109833439,
+              "conditional_nll": 4.21453527914315,
+              "predicted_agreement_mass": 0.44986542626321674,
+              "native_pair_macro_f1": 0.0774505853863014
+            },
+            "joint_minus_independent": {
+              "joint_nll": -1.210992141201353,
+              "relation_mass_nll": -1.2135241714775584,
+              "conditional_nll": 0.0025320302762050773,
+              "predicted_agreement_mass": -0.056108963789315125,
+              "native_pair_macro_f1": -0.021863938954646736
+            }
+          },
+          "disagreement": {
+            "n": 767,
+            "independent": {
+              "joint_nll": 10.033660485501281,
+              "relation_mass_nll": 2.041004565528707,
+              "conditional_nll": 7.992655919972575,
+              "predicted_agreement_mass": 0.22841017954399956,
+              "native_pair_macro_f1": 0.2519031469503922
+            },
+            "joint": {
+              "joint_nll": 7.22120326919611,
+              "relation_mass_nll": 0.9741341361723581,
+              "conditional_nll": 6.247069133023752,
+              "predicted_agreement_mass": 0.18690475562997366,
+              "native_pair_macro_f1": 0.23447739078274504
+            },
+            "joint_minus_independent": {
+              "joint_nll": -2.8124572163051713,
+              "relation_mass_nll": -1.066870429356349,
+              "conditional_nll": -1.7455867869488229,
+              "predicted_agreement_mass": -0.041505423914025896,
+              "native_pair_macro_f1": -0.017425756167647133
+            }
+          }
+        },
+        "srilanka_floods": {
+          "full": {
+            "n": 1018,
+            "independent": {
+              "joint_nll": 5.119052278383743,
+              "relation_mass_nll": 1.304527160986865,
+              "conditional_nll": 3.8145251173968777,
+              "predicted_agreement_mass": 0.7311887872621873,
+              "native_pair_macro_f1": 0.22313373654335783
+            },
+            "joint": {
+              "joint_nll": 4.4853931259251345,
+              "relation_mass_nll": 1.099427519706038,
+              "conditional_nll": 3.385965606219096,
+              "predicted_agreement_mass": 0.6290659137367928,
+              "native_pair_macro_f1": 0.23065073826146282
+            },
+            "joint_minus_independent": {
+              "joint_nll": -0.6336591524586082,
+              "relation_mass_nll": -0.20509964128082703,
+              "conditional_nll": -0.4285595111777818,
+              "predicted_agreement_mass": -0.10212287352539451,
+              "native_pair_macro_f1": 0.0075170017181049875
+            }
+          },
+          "agreement": {
+            "n": 727,
+            "independent": {
+              "joint_nll": 2.257781194598231,
+              "relation_mass_nll": 0.9696056169643656,
+              "conditional_nll": 1.2881755776338653,
+              "predicted_agreement_mass": 0.8864764365319687,
+              "native_pair_macro_f1": 0.09933314329639778
+            },
+            "joint": {
+              "joint_nll": 2.437153438995668,
+              "relation_mass_nll": 1.0759123852527175,
+              "conditional_nll": 1.361241053742951,
+              "predicted_agreement_mass": 0.7711011724117256,
+              "native_pair_macro_f1": 0.09439376468076022
+            },
+            "joint_minus_independent": {
+              "joint_nll": 0.17937224439743726,
+              "relation_mass_nll": 0.10630676828835184,
+              "conditional_nll": 0.07306547610908565,
+              "predicted_agreement_mass": -0.11537526412024313,
+              "native_pair_macro_f1": -0.004939378615637563
+            }
+          },
+          "disagreement": {
+            "n": 291,
+            "independent": {
+              "joint_nll": 12.267313714507685,
+              "relation_mass_nll": 2.141255554472627,
+              "conditional_nll": 10.126058160035058,
+              "predicted_agreement_mass": 0.34323648135452034,
+              "native_pair_macro_f1": 0.16540002592634173
+            },
+            "joint": {
+              "joint_nll": 9.602473031071945,
+              "relation_mass_nll": 1.1581749518282511,
+              "conditional_nll": 8.444298079243692,
+              "predicted_agreement_mass": 0.2742218138856722,
+              "native_pair_macro_f1": 0.18226995899015755
+            },
+            "joint_minus_independent": {
+              "joint_nll": -2.66484068343574,
+              "relation_mass_nll": -0.9830806026443759,
+              "conditional_nll": -1.6817600807913653,
+              "predicted_agreement_mass": -0.06901466746884816,
+              "native_pair_macro_f1": 0.016869933063815817
+            }
+          }
+        }
+      },
+      "full_vs_agreement_joint_nll_ordering_changes": [
+        "srilanka_floods"
+      ],
+      "full_vs_conditioned_agreement_nll_ordering_changes": [
+        "srilanka_floods"
+      ]
+    }
+  },
+  "mapping_sensitivity": {
+    "full": {
+      "joint_nll_difference_min": -5.86849225558562,
+      "joint_nll_difference_max": -2.572619355544073
+    },
+    "agreement": {
+      "joint_nll_difference_min": -4.2553759115440934,
+      "joint_nll_difference_max": -1.3760466011207093
+    },
+    "disagreement": {
+      "joint_nll_difference_min": -7.286669684264514,
+      "joint_nll_difference_max": -3.602413511382445
+    }
+  },
+  "excluding_128_development_rows": {
+    "equal_event_means": {
+      "full": {
+        "total_n": 17784,
+        "independent": {
+          "joint_nll": 6.977744013593221,
+          "relation_mass_nll": 1.6089074950612972,
+          "conditional_nll": 5.368836518531923,
+          "predicted_agreement_mass": 0.4638852592526854,
+          "native_pair_macro_f1": 0.23487738054846008
+        },
+        "joint": {
+          "joint_nll": 5.452697844666399,
+          "relation_mass_nll": 1.1844253786840806,
+          "conditional_nll": 4.268272465982319,
+          "predicted_agreement_mass": 0.4073587590824322,
+          "native_pair_macro_f1": 0.21689508357629864
+        },
+        "joint_minus_independent": {
+          "joint_nll": -1.5250461689268222,
+          "relation_mass_nll": -0.42448211637721645,
+          "conditional_nll": -1.1005640525496052,
+          "predicted_agreement_mass": -0.056526500170253235,
+          "native_pair_macro_f1": -0.01798229697216145
+        },
+        "joint_nll_difference_event_bootstrap_95ci": [
+          -2.0461678001491443,
+          -0.9874039174568784
+        ],
+        "events_joint_lower_nll": 7,
+        "events_joint_higher_nll": 0,
+        "events_numerically_tied": 0
+      },
+      "agreement": {
+        "total_n": 8077,
+        "independent": {
+          "joint_nll": 5.156992480202702,
+          "relation_mass_nll": 1.6966823003663236,
+          "conditional_nll": 3.460310179836379,
+          "predicted_agreement_mass": 0.6317116588426146,
+          "native_pair_macro_f1": 0.09276102595720705
+        },
+        "joint": {
+          "joint_nll": 4.421378180694502,
+          "relation_mass_nll": 1.68819406124671,
+          "conditional_nll": 2.7331841194477917,
+          "predicted_agreement_mass": 0.5417918128873922,
+          "native_pair_macro_f1": 0.08499147896312394
+        },
+        "joint_minus_independent": {
+          "joint_nll": -0.7356142995082001,
+          "relation_mass_nll": -0.008488239119613812,
+          "conditional_nll": -0.7271260603885864,
+          "predicted_agreement_mass": -0.08991984595522236,
+          "native_pair_macro_f1": -0.00776954699408311
+        },
+        "joint_nll_difference_event_bootstrap_95ci": [
+          -1.3291948474643074,
+          -0.21448299712511606
+        ],
+        "events_joint_lower_nll": 5,
+        "events_joint_higher_nll": 2,
+        "events_numerically_tied": 0
+      },
+      "disagreement": {
+        "total_n": 9707,
+        "independent": {
+          "joint_nll": 8.692184040568288,
+          "relation_mass_nll": 1.5829409935773617,
+          "conditional_nll": 7.109243046990926,
+          "predicted_agreement_mass": 0.297516100476294,
+          "native_pair_macro_f1": 0.18419961606888124
+        },
+        "joint": {
+          "joint_nll": 6.5316578286824285,
+          "relation_mass_nll": 0.85173765657623,
+          "conditional_nll": 5.679920172106198,
+          "predicted_agreement_mass": 0.2677249551648331,
+          "native_pair_macro_f1": 0.17426477503220567
+        },
+        "joint_minus_independent": {
+          "joint_nll": -2.160526211885859,
+          "relation_mass_nll": -0.7312033370011323,
+          "conditional_nll": -1.4293228748847275,
+          "predicted_agreement_mass": -0.02979114531146101,
+          "native_pair_macro_f1": -0.009934841036675583
+        },
+        "joint_nll_difference_event_bootstrap_95ci": [
+          -2.664613990489997,
+          -1.567197081951195
+        ],
+        "events_joint_lower_nll": 7,
+        "events_joint_higher_nll": 0,
+        "events_numerically_tied": 0
+      }
+    },
+    "by_event": {
+      "california_wildfires": {
+        "full": {
+          "n": 1550,
+          "independent": {
+            "joint_nll": 9.576749516569917,
+            "relation_mass_nll": 1.421858506253008,
+            "conditional_nll": 8.154891010316907,
+            "predicted_agreement_mass": 0.34081893439641064,
+            "native_pair_macro_f1": 0.1658349178247125
+          },
+          "joint": {
+            "joint_nll": 7.916960826268461,
+            "relation_mass_nll": 1.2065122970687774,
+            "conditional_nll": 6.710448529199684,
+            "predicted_agreement_mass": 0.3026935366328459,
+            "native_pair_macro_f1": 0.13184220088829174
+          },
+          "joint_minus_independent": {
+            "joint_nll": -1.6597886903014558,
+            "relation_mass_nll": -0.21534620918423064,
+            "conditional_nll": -1.4444424811172238,
+            "predicted_agreement_mass": -0.03812539776356472,
+            "native_pair_macro_f1": -0.03399271693642075
+          }
+        },
+        "agreement": {
+          "n": 508,
+          "independent": {
+            "joint_nll": 6.534133044263886,
+            "relation_mass_nll": 2.0776361479393857,
+            "conditional_nll": 4.4564968963245,
+            "predicted_agreement_mass": 0.492604662696402,
+            "native_pair_macro_f1": 0.07226277848922466
+          },
+          "joint": {
+            "joint_nll": 6.674675881162054,
+            "relation_mass_nll": 2.3483206838254205,
+            "conditional_nll": 4.326355197336634,
+            "predicted_agreement_mass": 0.4134092788803923,
+            "native_pair_macro_f1": 0.06784330610756681
+          },
+          "joint_minus_independent": {
+            "joint_nll": 0.1405428368981685,
+            "relation_mass_nll": 0.2706845358860348,
+            "conditional_nll": -0.13014169898786676,
+            "predicted_agreement_mass": -0.07919538381600971,
+            "native_pair_macro_f1": -0.004419472381657852
+          }
+        },
+        "disagreement": {
+          "n": 1042,
+          "independent": {
+            "joint_nll": 11.060098046254623,
+            "relation_mass_nll": 1.1021511723022597,
+            "conditional_nll": 9.957946873952363,
+            "predicted_agreement_mass": 0.266819750158027,
+            "native_pair_macro_f1": 0.12403334497458002
+          },
+          "joint": {
+            "joint_nll": 8.522604542308821,
+            "relation_mass_nll": 0.6498533138899151,
+            "conditional_nll": 7.872751228418905,
+            "predicted_agreement_mass": 0.24871695595937807,
+            "native_pair_macro_f1": 0.09572803895362442
+          },
+          "joint_minus_independent": {
+            "joint_nll": -2.537493503945802,
+            "relation_mass_nll": -0.4522978584123446,
+            "conditional_nll": -2.0851956455334575,
+            "predicted_agreement_mass": -0.018102794198648936,
+            "native_pair_macro_f1": -0.0283053060209556
+          }
+        }
+      },
+      "hurricane_harvey": {
+        "full": {
+          "n": 4354,
+          "independent": {
+            "joint_nll": 7.396631062960768,
+            "relation_mass_nll": 1.8846058657575149,
+            "conditional_nll": 5.512025197203253,
+            "predicted_agreement_mass": 0.46877372054628136,
+            "native_pair_macro_f1": 0.2413148119140633
+          },
+          "joint": {
+            "joint_nll": 5.478688349389981,
+            "relation_mass_nll": 1.353400384911161,
+            "conditional_nll": 4.12528796447882,
+            "predicted_agreement_mass": 0.41130894127422774,
+            "native_pair_macro_f1": 0.23211791783634955
+          },
+          "joint_minus_independent": {
+            "joint_nll": -1.9179427135707874,
+            "relation_mass_nll": -0.5312054808463538,
+            "conditional_nll": -1.3867372327244336,
+            "predicted_agreement_mass": -0.05746477927205362,
+            "native_pair_macro_f1": -0.009196894077713735
+          }
+        },
+        "agreement": {
+          "n": 1951,
+          "independent": {
+            "joint_nll": 5.0876171660179805,
+            "relation_mass_nll": 1.7014353730038343,
+            "conditional_nll": 3.386181793014147,
+            "predicted_agreement_mass": 0.6580262520281812,
+            "native_pair_macro_f1": 0.09773273655311636
+          },
+          "joint": {
+            "joint_nll": 4.0911777535183,
+            "relation_mass_nll": 1.7326391662726697,
+            "conditional_nll": 2.358538587245631,
+            "predicted_agreement_mass": 0.5798101377256433,
+            "native_pair_macro_f1": 0.09102730760516606
+          },
+          "joint_minus_independent": {
+            "joint_nll": -0.9964394124996803,
+            "relation_mass_nll": 0.031203793268835378,
+            "conditional_nll": -1.0276432057685159,
+            "predicted_agreement_mass": -0.07821611430253794,
+            "native_pair_macro_f1": -0.006705428947950301
+          }
+        },
+        "disagreement": {
+          "n": 2403,
+          "independent": {
+            "joint_nll": 9.271323577707074,
+            "relation_mass_nll": 2.033322316594982,
+            "conditional_nll": 7.238001261112093,
+            "predicted_agreement_mass": 0.31511925158199233,
+            "native_pair_macro_f1": 0.18075495036895226
+          },
+          "joint": {
+            "joint_nll": 6.605210685031117,
+            "relation_mass_nll": 1.0454957397025457,
+            "conditional_nll": 5.55971494532857,
+            "predicted_agreement_mass": 0.2745025183542478,
+            "native_pair_macro_f1": 0.1841417600146571
+          },
+          "joint_minus_independent": {
+            "joint_nll": -2.666112892675957,
+            "relation_mass_nll": -0.9878265768924361,
+            "conditional_nll": -1.6782863157835237,
+            "predicted_agreement_mass": -0.040616733227744506,
+            "native_pair_macro_f1": 0.0033868096457048413
+          }
+        }
+      },
+      "hurricane_irma": {
+        "full": {
+          "n": 4436,
+          "independent": {
+            "joint_nll": 8.870669533201552,
+            "relation_mass_nll": 2.4292425727524,
+            "conditional_nll": 6.441426960449152,
+            "predicted_agreement_mass": 0.5264319543681137,
+            "native_pair_macro_f1": 0.210915940835806
+          },
+          "joint": {
+            "joint_nll": 6.167779675559794,
+            "relation_mass_nll": 1.5016407878352345,
+            "conditional_nll": 4.66613888772456,
+            "predicted_agreement_mass": 0.4313180627438438,
+            "native_pair_macro_f1": 0.1844839656946651
+          },
+          "joint_minus_independent": {
+            "joint_nll": -2.7028898576417575,
+            "relation_mass_nll": -0.9276017849171656,
+            "conditional_nll": -1.7752880727245923,
+            "predicted_agreement_mass": -0.09511389162426992,
+            "native_pair_macro_f1": -0.0264319751411409
+          }
+        },
+        "agreement": {
+          "n": 1854,
+          "independent": {
+            "joint_nll": 6.601089519269022,
+            "relation_mass_nll": 1.2132027793396973,
+            "conditional_nll": 5.387886739929326,
+            "predicted_agreement_mass": 0.6520928032989078,
+            "native_pair_macro_f1": 0.0834194645349575
+          },
+          "joint": {
+            "joint_nll": 4.409183035242147,
+            "relation_mass_nll": 1.695542984743756,
+            "conditional_nll": 2.713640050498391,
+            "predicted_agreement_mass": 0.511792658299737,
+            "native_pair_macro_f1": 0.08201891671301331
+          },
+          "joint_minus_independent": {
+            "joint_nll": -2.191906484026876,
+            "relation_mass_nll": 0.48234020540405864,
+            "conditional_nll": -2.6742466894309347,
+            "predicted_agreement_mass": -0.14030014499917087,
+            "native_pair_macro_f1": -0.0014005478219441814
+          }
+        },
+        "disagreement": {
+          "n": 2582,
+          "independent": {
+            "joint_nll": 10.500336979301826,
+            "relation_mass_nll": 3.3024175444747668,
+            "conditional_nll": 7.19791943482706,
+            "predicted_agreement_mass": 0.43620143000030104,
+            "native_pair_macro_f1": 0.16884033327922354
+          },
+          "joint": {
+            "joint_nll": 7.430536519536912,
+            "relation_mass_nll": 1.3624096983432132,
+            "conditional_nll": 6.068126821193699,
+            "predicted_agreement_mass": 0.3735334383594031,
+            "native_pair_macro_f1": 0.1464742327093742
+          },
+          "joint_minus_independent": {
+            "joint_nll": -3.069800459764914,
+            "relation_mass_nll": -1.9400078461315535,
+            "conditional_nll": -1.1297926136333611,
+            "predicted_agreement_mass": -0.06266799164089792,
+            "native_pair_macro_f1": -0.022366100569849334
+          }
+        }
+      },
+      "hurricane_maria": {
+        "full": {
+          "n": 4500,
+          "independent": {
+            "joint_nll": 7.071205459873965,
+            "relation_mass_nll": 1.756323724462412,
+            "conditional_nll": 5.314881735411554,
+            "predicted_agreement_mass": 0.47932360480940367,
+            "native_pair_macro_f1": 0.23925270656216596
+          },
+          "joint": {
+            "joint_nll": 5.309273381857957,
+            "relation_mass_nll": 1.2509419592651252,
+            "conditional_nll": 4.058331422592831,
+            "predicted_agreement_mass": 0.392945678198773,
+            "native_pair_macro_f1": 0.2141798973226586
+          },
+          "joint_minus_independent": {
+            "joint_nll": -1.7619320780160077,
+            "relation_mass_nll": -0.5053817651972867,
+            "conditional_nll": -1.2565503128187228,
+            "predicted_agreement_mass": -0.08637792661063065,
+            "native_pair_macro_f1": -0.02507280923950736
+          }
+        },
+        "agreement": {
+          "n": 2214,
+          "independent": {
+            "joint_nll": 5.7129367341074735,
+            "relation_mass_nll": 1.774604898072529,
+            "conditional_nll": 3.9383318360349437,
+            "predicted_agreement_mass": 0.6580770689953884,
+            "native_pair_macro_f1": 0.0897852549611137
+          },
+          "joint": {
+            "joint_nll": 4.546967367393287,
+            "relation_mass_nll": 1.687834243782693,
+            "conditional_nll": 2.8591331236105946,
+            "predicted_agreement_mass": 0.5267868653877766,
+            "native_pair_macro_f1": 0.07721728697229413
+          },
+          "joint_minus_independent": {
+            "joint_nll": -1.1659693667141866,
+            "relation_mass_nll": -0.0867706542898361,
+            "conditional_nll": -1.0791987124243492,
+            "predicted_agreement_mass": -0.1312902036076118,
+            "native_pair_macro_f1": -0.012567967988819567
+          }
+        },
+        "disagreement": {
+          "n": 2286,
+          "independent": {
+            "joint_nll": 8.386694068293481,
+            "relation_mass_nll": 1.7386183358478886,
+            "conditional_nll": 6.648075732445593,
+            "predicted_agreement_mass": 0.3062001709914815,
+            "native_pair_macro_f1": 0.19165781166034712
+          },
+          "joint": {
+            "joint_nll": 6.047569758071769,
+            "relation_mass_nll": 0.8278100616614966,
+            "conditional_nll": 5.219759696410272,
+            "predicted_agreement_mass": 0.26331996147241515,
+            "native_pair_macro_f1": 0.179614088871303
+          },
+          "joint_minus_independent": {
+            "joint_nll": -2.3391243102217123,
+            "relation_mass_nll": -0.910808274186392,
+            "conditional_nll": -1.4283160360353202,
+            "predicted_agreement_mass": -0.04288020951906635,
+            "native_pair_macro_f1": -0.012043722789044115
+          }
+        }
+      },
+      "iraq_iran_earthquake": {
+        "full": {
+          "n": 560,
+          "independent": {
+            "joint_nll": 6.01686222321458,
+            "relation_mass_nll": 1.0720460290898057,
+            "conditional_nll": 4.9448161941247735,
+            "predicted_agreement_mass": 0.36674891330455595,
+            "native_pair_macro_f1": 0.26375443047720876
+          },
+          "joint": {
+            "joint_nll": 4.45596908459754,
+            "relation_mass_nll": 1.0025731381329284,
+            "conditional_nll": 3.453395946464612,
+            "predicted_agreement_mass": 0.3320486124376464,
+            "native_pair_macro_f1": 0.285090792116183
+          },
+          "joint_minus_independent": {
+            "joint_nll": -1.5608931386170397,
+            "relation_mass_nll": -0.06947289095687736,
+            "conditional_nll": -1.4914202476601615,
+            "predicted_agreement_mass": -0.03470030086690956,
+            "native_pair_macro_f1": 0.021336361638974233
+          }
+        },
+        "agreement": {
+          "n": 224,
+          "independent": {
+            "joint_nll": 4.380945469516363,
+            "relation_mass_nll": 1.6456286789130872,
+            "conditional_nll": 2.735316790603276,
+            "predicted_agreement_mass": 0.5766870376975296,
+            "native_pair_macro_f1": 0.11485642853738592
+          },
+          "joint": {
+            "joint_nll": 4.100244163713397,
+            "relation_mass_nll": 1.6614875000674334,
+            "conditional_nll": 2.438756663645963,
+            "predicted_agreement_mass": 0.49222273055008076,
+            "native_pair_macro_f1": 0.09841456456257214
+          },
+          "joint_minus_independent": {
+            "joint_nll": -0.2807013058029666,
+            "relation_mass_nll": 0.015858821154346225,
+            "conditional_nll": -0.2965601269573126,
+            "predicted_agreement_mass": -0.08446430714744885,
+            "native_pair_macro_f1": -0.016441863974813786
+          }
+        },
+        "disagreement": {
+          "n": 336,
+          "independent": {
+            "joint_nll": 7.107473392346724,
+            "relation_mass_nll": 0.6896575958742845,
+            "conditional_nll": 6.417815796472439,
+            "predicted_agreement_mass": 0.22679016370924027,
+            "native_pair_macro_f1": 0.1917081422564242
+          },
+          "joint": {
+            "joint_nll": 4.693119031853636,
+            "relation_mass_nll": 0.5632968968432582,
+            "conditional_nll": 4.129822135010378,
+            "predicted_agreement_mass": 0.22526586702935672,
+            "native_pair_macro_f1": 0.22421952962900213
+          },
+          "joint_minus_independent": {
+            "joint_nll": -2.4143543604930873,
+            "relation_mass_nll": -0.1263606990310263,
+            "conditional_nll": -2.2879936614620613,
+            "predicted_agreement_mass": -0.0015242966798835467,
+            "native_pair_macro_f1": 0.032511387372577916
+          }
+        }
+      },
+      "mexico_earthquake": {
+        "full": {
+          "n": 1366,
+          "independent": {
+            "joint_nll": 6.724723340139819,
+            "relation_mass_nll": 1.967476234190776,
+            "conditional_nll": 4.757247105949044,
+            "predicted_agreement_mass": 0.36441999427893024,
+            "native_pair_macro_f1": 0.2687867080971268
+          },
+          "joint": {
+            "joint_nll": 6.0035097234831944,
+            "relation_mass_nll": 1.387031325283168,
+            "conditional_nll": 4.6164783982000275,
+            "predicted_agreement_mass": 0.317297823617865,
+            "native_pair_macro_f1": 0.21793279726934148
+          },
+          "joint_minus_independent": {
+            "joint_nll": -0.721213616656625,
+            "relation_mass_nll": -0.580444908907608,
+            "conditional_nll": -0.1407687077490163,
+            "predicted_agreement_mass": -0.04712217066106522,
+            "native_pair_macro_f1": -0.050853910827785315
+          }
+        },
+        "agreement": {
+          "n": 599,
+          "independent": {
+            "joint_nll": 6.309115330726032,
+            "relation_mass_nll": 2.8000594085138673,
+            "conditional_nll": 3.5090559222121653,
+            "predicted_agreement_mass": 0.5183337526120216,
+            "native_pair_macro_f1": 0.09544174286643153
+          },
+          "joint": {
+            "joint_nll": 5.597793898699112,
+            "relation_mass_nll": 2.1587124597595055,
+            "conditional_nll": 3.439081438939606,
+            "predicted_agreement_mass": 0.4485241039456443,
+            "native_pair_macro_f1": 0.07650049410551381
+          },
+          "joint_minus_independent": {
+            "joint_nll": -0.7113214320269199,
+            "relation_mass_nll": -0.6413469487543617,
+            "conditional_nll": -0.0699744832725595,
+            "predicted_agreement_mass": -0.06980964866637734,
+            "native_pair_macro_f1": -0.018941248760917725
+          }
+        },
+        "disagreement": {
+          "n": 767,
+          "independent": {
+            "joint_nll": 7.0492985652230775,
+            "relation_mass_nll": 1.3172580837089876,
+            "conditional_nll": 5.7320404815140895,
+            "predicted_agreement_mass": 0.2442187671061508,
+            "native_pair_macro_f1": 0.22742407844220247
+          },
+          "joint": {
+            "joint_nll": 6.320359500596189,
+            "relation_mass_nll": 0.784375524042847,
+            "conditional_nll": 5.535983976553342,
+            "predicted_agreement_mass": 0.21481471812068137,
+            "native_pair_macro_f1": 0.19043186674099993
+          },
+          "joint_minus_independent": {
+            "joint_nll": -0.7289390646268883,
+            "relation_mass_nll": -0.5328825596661405,
+            "conditional_nll": -0.19605650496074745,
+            "predicted_agreement_mass": -0.029404048985469444,
+            "native_pair_macro_f1": -0.03699221170120254
+          }
+        }
+      },
+      "srilanka_floods": {
+        "full": {
+          "n": 1018,
+          "independent": {
+            "joint_nll": 3.1873669591919467,
+            "relation_mass_nll": 0.7307995329231622,
+            "conditional_nll": 2.4565674262687835,
+            "predicted_agreement_mass": 0.7006796930651025,
+            "native_pair_macro_f1": 0.25428214812813743
+          },
+          "joint": {
+            "joint_nll": 2.8367038715078663,
+            "relation_mass_nll": 0.5888777582921689,
+            "conditional_nll": 2.247826113215697,
+            "predicted_agreement_mass": 0.6638986586718235,
+            "native_pair_macro_f1": 0.2526180139066011
+          },
+          "joint_minus_independent": {
+            "joint_nll": -0.3506630876840804,
+            "relation_mass_nll": -0.1419217746309933,
+            "conditional_nll": -0.2087413130530864,
+            "predicted_agreement_mass": -0.036781034393278955,
+            "native_pair_macro_f1": -0.0016641342215363286
+          }
+        },
+        "agreement": {
+          "n": 727,
+          "independent": {
+            "joint_nll": 1.4731100975181557,
+            "relation_mass_nll": 0.6642088167818636,
+            "conditional_nll": 0.8089012807362921,
+            "predicted_agreement_mass": 0.8661600345698713,
+            "native_pair_macro_f1": 0.09582877575821967
+          },
+          "joint": {
+            "joint_nll": 1.5296051651332159,
+            "relation_mass_nll": 0.5328213902754897,
+            "conditional_nll": 0.9967837748577263,
+            "predicted_agreement_mass": 0.8199969154224713,
+            "native_pair_macro_f1": 0.10191847667574132
+          },
+          "joint_minus_independent": {
+            "joint_nll": 0.05649506761506018,
+            "relation_mass_nll": -0.13138742650637392,
+            "conditional_nll": 0.1878824941214342,
+            "predicted_agreement_mass": -0.04616311914740001,
+            "native_pair_macro_f1": 0.0060897009175216454
+          }
+        },
+        "disagreement": {
+          "n": 291,
+          "independent": {
+            "joint_nll": 7.47006365485121,
+            "relation_mass_nll": 0.8971619062383656,
+            "conditional_nll": 6.5729017486128445,
+            "predicted_agreement_mass": 0.2872631697868654,
+            "native_pair_macro_f1": 0.20497865150043906
+          },
+          "joint": {
+            "joint_nll": 6.102204763378556,
+            "relation_mass_nll": 0.7289223615503333,
+            "conditional_nll": 5.373282401828223,
+            "predicted_agreement_mass": 0.273921226858349,
+            "native_pair_macro_f1": 0.1992439083064788
+          },
+          "joint_minus_independent": {
+            "joint_nll": -1.367858891472654,
+            "relation_mass_nll": -0.16823954468803226,
+            "conditional_nll": -1.1996193467846217,
+            "predicted_agreement_mass": -0.01334194292851637,
+            "native_pair_macro_f1": -0.005734743193960251
+          }
+        }
+      }
+    },
+    "full_vs_agreement_joint_nll_ordering_changes": [
+      "california_wildfires",
+      "srilanka_floods"
+    ],
+    "full_vs_conditioned_agreement_nll_ordering_changes": [
+      "srilanka_floods"
+    ]
+  }
+}

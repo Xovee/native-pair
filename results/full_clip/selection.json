@@ -1,0 +1,678 @@
+{
+  "nll_tie": 0.005,
+  "selected": {
+    "california_wildfires": {
+      "direct": {
+        "candidates": [
+          {
+            "epoch": 1,
+            "lr": 1e-05,
+            "source_validation_joint_nll": 2.6290802462273968
+          },
+          {
+            "epoch": 2,
+            "lr": 1e-05,
+            "source_validation_joint_nll": 2.324481963514037
+          },
+          {
+            "epoch": 3,
+            "lr": 1e-05,
+            "source_validation_joint_nll": 2.0378528051472133
+          },
+          {
+            "epoch": 1,
+            "lr": 3e-05,
+            "source_validation_joint_nll": 2.1736480725560274
+          },
+          {
+            "epoch": 2,
+            "lr": 3e-05,
+            "source_validation_joint_nll": 1.7354582869994566
+          },
+          {
+            "epoch": 3,
+            "lr": 3e-05,
+            "source_validation_joint_nll": 1.5581808385632336
+          }
+        ],
+        "chosen": {
+          "epoch": 3,
+          "lr": 3e-05,
+          "source_validation_joint_nll": 1.5581808385632336
+        },
+        "training_events": [
+          "hurricane_irma",
+          "hurricane_maria",
+          "iraq_iran_earthquake",
+          "mexico_earthquake",
+          "srilanka_floods"
+        ],
+        "validation_event": "hurricane_harvey"
+      },
+      "q0": {
+        "candidates": [
+          {
+            "epoch": 1,
+            "lr": 1e-05,
+            "source_validation_joint_nll": 2.490776795481559
+          },
+          {
+            "epoch": 2,
+            "lr": 1e-05,
+            "source_validation_joint_nll": 2.0351332573275736
+          },
+          {
+            "epoch": 3,
+            "lr": 1e-05,
+            "source_validation_joint_nll": 1.7984861826677794
+          },
+          {
+            "epoch": 1,
+            "lr": 3e-05,
+            "source_validation_joint_nll": 1.9023748017184612
+          },
+          {
+            "epoch": 2,
+            "lr": 3e-05,
+            "source_validation_joint_nll": 1.5059937245662223
+          },
+          {
+            "epoch": 3,
+            "lr": 3e-05,
+            "source_validation_joint_nll": 1.5409893917834667
+          }
+        ],
+        "chosen": {
+          "epoch": 2,
+          "lr": 3e-05,
+          "source_validation_joint_nll": 1.5059937245662223
+        },
+        "training_events": [
+          "hurricane_irma",
+          "hurricane_maria",
+          "iraq_iran_earthquake",
+          "mexico_earthquake",
+          "srilanka_floods"
+        ],
+        "validation_event": "hurricane_harvey"
+      }
+    },
+    "hurricane_harvey": {
+      "direct": {
+        "candidates": [
+          {
+            "epoch": 1,
+            "lr": 1e-05,
+            "source_validation_joint_nll": 2.762463318785921
+          },
+          {
+            "epoch": 2,
+            "lr": 1e-05,
+            "source_validation_joint_nll": 2.472234045203902
+          },
+          {
+            "epoch": 3,
+            "lr": 1e-05,
+            "source_validation_joint_nll": 2.28405193525375
+          },
+          {
+            "epoch": 1,
+            "lr": 3e-05,
+            "source_validation_joint_nll": 2.3494403088151676
+          },
+          {
+            "epoch": 2,
+            "lr": 3e-05,
+            "source_validation_joint_nll": 1.9906420619998706
+          },
+          {
+            "epoch": 3,
+            "lr": 3e-05,
+            "source_validation_joint_nll": 1.7210433474474607
+          }
+        ],
+        "chosen": {
+          "epoch": 3,
+          "lr": 3e-05,
+          "source_validation_joint_nll": 1.7210433474474607
+        },
+        "training_events": [
+          "california_wildfires",
+          "hurricane_maria",
+          "iraq_iran_earthquake",
+          "mexico_earthquake",
+          "srilanka_floods"
+        ],
+        "validation_event": "hurricane_irma"
+      },
+      "q0": {
+        "candidates": [
+          {
+            "epoch": 1,
+            "lr": 1e-05,
+            "source_validation_joint_nll": 2.60991877563874
+          },
+          {
+            "epoch": 2,
+            "lr": 1e-05,
+            "source_validation_joint_nll": 2.222652147660436
+          },
+          {
+            "epoch": 3,
+            "lr": 1e-05,
+            "source_validation_joint_nll": 1.9662097425233036
+          },
+          {
+            "epoch": 1,
+            "lr": 3e-05,
+            "source_validation_joint_nll": 1.9386068956597002
+          },
+          {
+            "epoch": 2,
+            "lr": 3e-05,
+            "source_validation_joint_nll": 1.6587557752070403
+          },
+          {
+            "epoch": 3,
+            "lr": 3e-05,
+            "source_validation_joint_nll": 1.6943144011039208
+          }
+        ],
+        "chosen": {
+          "epoch": 2,
+          "lr": 3e-05,
+          "source_validation_joint_nll": 1.6587557752070403
+        },
+        "training_events": [
+          "california_wildfires",
+          "hurricane_maria",
+          "iraq_iran_earthquake",
+          "mexico_earthquake",
+          "srilanka_floods"
+        ],
+        "validation_event": "hurricane_irma"
+      }
+    },
+    "hurricane_irma": {
+      "direct": {
+        "candidates": [
+          {
+            "epoch": 1,
+            "lr": 1e-05,
+            "source_validation_joint_nll": 2.6930033344271402
+          },
+          {
+            "epoch": 2,
+            "lr": 1e-05,
+            "source_validation_joint_nll": 2.340932486123754
+          },
+          {
+            "epoch": 3,
+            "lr": 1e-05,
+            "source_validation_joint_nll": 2.139588925331526
+          },
+          {
+            "epoch": 1,
+            "lr": 3e-05,
+            "source_validation_joint_nll": 2.2714943241191654
+          },
+          {
+            "epoch": 2,
+            "lr": 3e-05,
+            "source_validation_joint_nll": 1.9328076705132988
+          },
+          {
+            "epoch": 3,
+            "lr": 3e-05,
+            "source_validation_joint_nll": 1.7581468539622116
+          }
+        ],
+        "chosen": {
+          "epoch": 3,
+          "lr": 3e-05,
+          "source_validation_joint_nll": 1.7581468539622116
+        },
+        "training_events": [
+          "california_wildfires",
+          "hurricane_harvey",
+          "iraq_iran_earthquake",
+          "mexico_earthquake",
+          "srilanka_floods"
+        ],
+        "validation_event": "hurricane_maria"
+      },
+      "q0": {
+        "candidates": [
+          {
+            "epoch": 1,
+            "lr": 1e-05,
+            "source_validation_joint_nll": 2.6508555495930035
+          },
+          {
+            "epoch": 2,
+            "lr": 1e-05,
+            "source_validation_joint_nll": 2.1591908884965796
+          },
+          {
+            "epoch": 3,
+            "lr": 1e-05,
+            "source_validation_joint_nll": 1.8721033035674846
+          },
+          {
+            "epoch": 1,
+            "lr": 3e-05,
+            "source_validation_joint_nll": 1.99053663905326
+          },
+          {
+            "epoch": 2,
+            "lr": 3e-05,
+            "source_validation_joint_nll": 1.6023008529648686
+          },
+          {
+            "epoch": 3,
+            "lr": 3e-05,
+            "source_validation_joint_nll": 1.6278954014734488
+          }
+        ],
+        "chosen": {
+          "epoch": 2,
+          "lr": 3e-05,
+          "source_validation_joint_nll": 1.6023008529648686
+        },
+        "training_events": [
+          "california_wildfires",
+          "hurricane_harvey",
+          "iraq_iran_earthquake",
+          "mexico_earthquake",
+          "srilanka_floods"
+        ],
+        "validation_event": "hurricane_maria"
+      }
+    },
+    "hurricane_maria": {
+      "direct": {
+        "candidates": [
+          {
+            "epoch": 1,
+            "lr": 1e-05,
+            "source_validation_joint_nll": 2.666213164759509
+          },
+          {
+            "epoch": 2,
+            "lr": 1e-05,
+            "source_validation_joint_nll": 2.3454656084273617
+          },
+          {
+            "epoch": 3,
+            "lr": 1e-05,
+            "source_validation_joint_nll": 2.1370930520450386
+          },
+          {
+            "epoch": 1,
+            "lr": 3e-05,
+            "source_validation_joint_nll": 2.296179096823662
+          },
+          {
+            "epoch": 2,
+            "lr": 3e-05,
+            "source_validation_joint_nll": 1.9917735833054238
+          },
+          {
+            "epoch": 3,
+            "lr": 3e-05,
+            "source_validation_joint_nll": 1.6661373625744746
+          }
+        ],
+        "chosen": {
+          "epoch": 3,
+          "lr": 3e-05,
+          "source_validation_joint_nll": 1.6661373625744746
+        },
+        "training_events": [
+          "california_wildfires",
+          "hurricane_harvey",
+          "hurricane_irma",
+          "mexico_earthquake",
+          "srilanka_floods"
+        ],
+        "validation_event": "iraq_iran_earthquake"
+      },
+      "q0": {
+        "candidates": [
+          {
+            "epoch": 1,
+            "lr": 1e-05,
+            "source_validation_joint_nll": 2.5231921898239307
+          },
+          {
+            "epoch": 2,
+            "lr": 1e-05,
+            "source_validation_joint_nll": 2.1829565986286616
+          },
+          {
+            "epoch": 3,
+            "lr": 1e-05,
+            "source_validation_joint_nll": 2.0663917089679797
+          },
+          {
+            "epoch": 1,
+            "lr": 3e-05,
+            "source_validation_joint_nll": 2.0976511512132308
+          },
+          {
+            "epoch": 2,
+            "lr": 3e-05,
+            "source_validation_joint_nll": 1.9413063205259662
+          },
+          {
+            "epoch": 3,
+            "lr": 3e-05,
+            "source_validation_joint_nll": 1.8509901341500254
+          }
+        ],
+        "chosen": {
+          "epoch": 3,
+          "lr": 3e-05,
+          "source_validation_joint_nll": 1.8509901341500254
+        },
+        "training_events": [
+          "california_wildfires",
+          "hurricane_harvey",
+          "hurricane_irma",
+          "mexico_earthquake",
+          "srilanka_floods"
+        ],
+        "validation_event": "iraq_iran_earthquake"
+      }
+    },
+    "iraq_iran_earthquake": {
+      "direct": {
+        "candidates": [
+          {
+            "epoch": 1,
+            "lr": 1e-05,
+            "source_validation_joint_nll": 2.5921263222643867
+          },
+          {
+            "epoch": 2,
+            "lr": 1e-05,
+            "source_validation_joint_nll": 2.294132898561799
+          },
+          {
+            "epoch": 3,
+            "lr": 1e-05,
+            "source_validation_joint_nll": 2.1463824112766217
+          },
+          {
+            "epoch": 1,
+            "lr": 3e-05,
+            "source_validation_joint_nll": 2.2389127340325374
+          },
+          {
+            "epoch": 2,
+            "lr": 3e-05,
+            "source_validation_joint_nll": 1.956654379942724
+          },
+          {
+            "epoch": 3,
+            "lr": 3e-05,
+            "source_validation_joint_nll": 1.8410736113691344
+          }
+        ],
+        "chosen": {
+          "epoch": 3,
+          "lr": 3e-05,
+          "source_validation_joint_nll": 1.8410736113691344
+        },
+        "training_events": [
+          "california_wildfires",
+          "hurricane_harvey",
+          "hurricane_irma",
+          "hurricane_maria",
+          "srilanka_floods"
+        ],
+        "validation_event": "mexico_earthquake"
+      },
+      "q0": {
+        "candidates": [
+          {
+            "epoch": 1,
+            "lr": 1e-05,
+            "source_validation_joint_nll": 2.5460051018653482
+          },
+          {
+            "epoch": 2,
+            "lr": 1e-05,
+            "source_validation_joint_nll": 2.120519926471853
+          },
+          {
+            "epoch": 3,
+            "lr": 1e-05,
+            "source_validation_joint_nll": 2.0380274151836155
+          },
+          {
+            "epoch": 1,
+            "lr": 3e-05,
+            "source_validation_joint_nll": 2.109587504111033
+          },
+          {
+            "epoch": 2,
+            "lr": 3e-05,
+            "source_validation_joint_nll": 1.7268514577694032
+          },
+          {
+            "epoch": 3,
+            "lr": 3e-05,
+            "source_validation_joint_nll": 2.086695475748766
+          }
+        ],
+        "chosen": {
+          "epoch": 2,
+          "lr": 3e-05,
+          "source_validation_joint_nll": 1.7268514577694032
+        },
+        "training_events": [
+          "california_wildfires",
+          "hurricane_harvey",
+          "hurricane_irma",
+          "hurricane_maria",
+          "srilanka_floods"
+        ],
+        "validation_event": "mexico_earthquake"
+      }
+    },
+    "mexico_earthquake": {
+      "direct": {
+        "candidates": [
+          {
+            "epoch": 1,
+            "lr": 1e-05,
+            "source_validation_joint_nll": 1.9180641661296856
+          },
+          {
+            "epoch": 2,
+            "lr": 1e-05,
+            "source_validation_joint_nll": 1.504172031690029
+          },
+          {
+            "epoch": 3,
+            "lr": 1e-05,
+            "source_validation_joint_nll": 1.276262340982691
+          },
+          {
+            "epoch": 1,
+            "lr": 3e-05,
+            "source_validation_joint_nll": 1.4189655269997195
+          },
+          {
+            "epoch": 2,
+            "lr": 3e-05,
+            "source_validation_joint_nll": 1.0555354840763167
+          },
+          {
+            "epoch": 3,
+            "lr": 3e-05,
+            "source_validation_joint_nll": 1.053752130831487
+          }
+        ],
+        "chosen": {
+          "epoch": 2,
+          "lr": 3e-05,
+          "source_validation_joint_nll": 1.0555354840763167
+        },
+        "training_events": [
+          "california_wildfires",
+          "hurricane_harvey",
+          "hurricane_irma",
+          "hurricane_maria",
+          "iraq_iran_earthquake"
+        ],
+        "validation_event": "srilanka_floods"
+      },
+      "q0": {
+        "candidates": [
+          {
+            "epoch": 1,
+            "lr": 1e-05,
+            "source_validation_joint_nll": 2.1594356574515197
+          },
+          {
+            "epoch": 2,
+            "lr": 1e-05,
+            "source_validation_joint_nll": 1.4901915162089412
+          },
+          {
+            "epoch": 3,
+            "lr": 1e-05,
+            "source_validation_joint_nll": 1.1806805537654848
+          },
+          {
+            "epoch": 1,
+            "lr": 3e-05,
+            "source_validation_joint_nll": 1.3298621531134236
+          },
+          {
+            "epoch": 2,
+            "lr": 3e-05,
+            "source_validation_joint_nll": 0.990798582909744
+          },
+          {
+            "epoch": 3,
+            "lr": 3e-05,
+            "source_validation_joint_nll": 0.9622944215159639
+          }
+        ],
+        "chosen": {
+          "epoch": 3,
+          "lr": 3e-05,
+          "source_validation_joint_nll": 0.9622944215159639
+        },
+        "training_events": [
+          "california_wildfires",
+          "hurricane_harvey",
+          "hurricane_irma",
+          "hurricane_maria",
+          "iraq_iran_earthquake"
+        ],
+        "validation_event": "srilanka_floods"
+      }
+    },
+    "srilanka_floods": {
+      "direct": {
+        "candidates": [
+          {
+            "epoch": 1,
+            "lr": 1e-05,
+            "source_validation_joint_nll": 2.699772340850214
+          },
+          {
+            "epoch": 2,
+            "lr": 1e-05,
+            "source_validation_joint_nll": 2.303464934947124
+          },
+          {
+            "epoch": 3,
+            "lr": 1e-05,
+            "source_validation_joint_nll": 2.068195588983278
+          },
+          {
+            "epoch": 1,
+            "lr": 3e-05,
+            "source_validation_joint_nll": 2.2691208323127072
+          },
+          {
+            "epoch": 2,
+            "lr": 3e-05,
+            "source_validation_joint_nll": 1.8771791958215303
+          },
+          {
+            "epoch": 3,
+            "lr": 3e-05,
+            "source_validation_joint_nll": 1.910320525611997
+          }
+        ],
+        "chosen": {
+          "epoch": 2,
+          "lr": 3e-05,
+          "source_validation_joint_nll": 1.8771791958215303
+        },
+        "training_events": [
+          "hurricane_harvey",
+          "hurricane_irma",
+          "hurricane_maria",
+          "iraq_iran_earthquake",
+          "mexico_earthquake"
+        ],
+        "validation_event": "california_wildfires"
+      },
+      "q0": {
+        "candidates": [
+          {
+            "epoch": 1,
+            "lr": 1e-05,
+            "source_validation_joint_nll": 2.5317076259129303
+          },
+          {
+            "epoch": 2,
+            "lr": 1e-05,
+            "source_validation_joint_nll": 2.0153812213872957
+          },
+          {
+            "epoch": 3,
+            "lr": 1e-05,
+            "source_validation_joint_nll": 2.1054161772179922
+          },
+          {
+            "epoch": 1,
+            "lr": 3e-05,
+            "source_validation_joint_nll": 1.995321735400158
+          },
+          {
+            "epoch": 2,
+            "lr": 3e-05,
+            "source_validation_joint_nll": 1.75625274472374
+          },
+          {
+            "epoch": 3,
+            "lr": 3e-05,
+            "source_validation_joint_nll": 2.0622962509960154
+          }
+        ],
+        "chosen": {
+          "epoch": 2,
+          "lr": 3e-05,
+          "source_validation_joint_nll": 1.75625274472374
+        },
+        "training_events": [
+          "hurricane_harvey",
+          "hurricane_irma",
+          "hurricane_maria",
+          "iraq_iran_earthquake",
+          "mexico_earthquake"
+        ],
+        "validation_event": "california_wildfires"
+      }
+    }
+  },
+  "selection_seed": 13
+}

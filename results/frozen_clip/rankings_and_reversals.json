@@ -1,0 +1,1995 @@
+{
+  "data": {
+    "event_seed_averaged": [
+      {
+        "outer_event": "california_wildfires",
+        "pairwise_orders": [
+          {
+            "agreement_left_minus_right_nll": 0.05360760357333605,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": true,
+            "full_left_minus_right_nll": -0.037806798622095794,
+            "full_order": "left_better",
+            "left": "q0",
+            "right": "cross_conditioned_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.24948513985303683,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": 0.04387021836262506,
+            "full_order": "right_better",
+            "left": "q0",
+            "right": "direct_joint_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.06515484567185537,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": 0.029166654867359143,
+            "full_order": "right_better",
+            "left": "q0",
+            "right": "anchored_rank8_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.022297513888055787,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.035553823586376154,
+            "full_order": "left_better",
+            "left": "q0",
+            "right": "direct_joint_event_relation_groupdro"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.19587753627970078,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": 0.08167701698472085,
+            "full_order": "right_better",
+            "left": "cross_conditioned_natural_erm",
+            "right": "direct_joint_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.011547242098519317,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": 0.06697345348945494,
+            "full_order": "right_better",
+            "left": "cross_conditioned_natural_erm",
+            "right": "anchored_rank8_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.07590511746139184,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": 0.00225297503571964,
+            "full_order": "tie",
+            "left": "cross_conditioned_natural_erm",
+            "right": "direct_joint_event_relation_groupdro"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.18433029418118146,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.014703563495265914,
+            "full_order": "left_better",
+            "left": "direct_joint_natural_erm",
+            "right": "anchored_rank8_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.2717826537410926,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.07942404194900121,
+            "full_order": "left_better",
+            "left": "direct_joint_natural_erm",
+            "right": "direct_joint_event_relation_groupdro"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.08745235955991115,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.0647204784537353,
+            "full_order": "left_better",
+            "left": "anchored_rank8_natural_erm",
+            "right": "direct_joint_event_relation_groupdro"
+          }
+        ],
+        "rank_reversals": [
+          {
+            "left": "q0",
+            "right": "cross_conditioned_natural_erm"
+          }
+        ],
+        "rank_tie_tolerance_nats_strictly_less_than": 0.005,
+        "seed_averaged_joint_nll": {
+          "full": {
+            "anchored_rank8_natural_erm": 0.7365439149139879,
+            "cross_conditioned_natural_erm": 0.8035173684034428,
+            "direct_joint_event_relation_groupdro": 0.8012643933677231,
+            "direct_joint_natural_erm": 0.7218403514187219,
+            "q0": 0.765710569781347
+          },
+          "natural_agreement": {
+            "anchored_rank8_natural_erm": 0.6827198818478041,
+            "cross_conditioned_natural_erm": 0.6942671239463234,
+            "direct_joint_event_relation_groupdro": 0.7701722414077152,
+            "direct_joint_natural_erm": 0.4983895876666226,
+            "q0": 0.7478747275196594
+          }
+        },
+        "task": "informative"
+      },
+      {
+        "outer_event": "hurricane_harvey",
+        "pairwise_orders": [
+          {
+            "agreement_left_minus_right_nll": 0.0734932937876056,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": 0.004220098851644094,
+            "full_order": "tie",
+            "left": "q0",
+            "right": "cross_conditioned_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.13646041277378895,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": 0.022390738483626826,
+            "full_order": "right_better",
+            "left": "q0",
+            "right": "direct_joint_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.0737841289959072,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": 0.018439414373350393,
+            "full_order": "right_better",
+            "left": "q0",
+            "right": "anchored_rank8_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.034981399664905766,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.016768853867003997,
+            "full_order": "left_better",
+            "left": "q0",
+            "right": "direct_joint_event_relation_groupdro"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.06296711898618335,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": 0.018170639631982732,
+            "full_order": "right_better",
+            "left": "cross_conditioned_natural_erm",
+            "right": "direct_joint_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.0002908352083015875,
+            "agreement_order": "tie",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": 0.0142193155217063,
+            "full_order": "right_better",
+            "left": "cross_conditioned_natural_erm",
+            "right": "anchored_rank8_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.10847469345251137,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.02098895271864809,
+            "full_order": "left_better",
+            "left": "cross_conditioned_natural_erm",
+            "right": "direct_joint_event_relation_groupdro"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.06267628377788176,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.003951324110276433,
+            "full_order": "tie",
+            "left": "direct_joint_natural_erm",
+            "right": "anchored_rank8_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.17144181243869472,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.03915959235063082,
+            "full_order": "left_better",
+            "left": "direct_joint_natural_erm",
+            "right": "direct_joint_event_relation_groupdro"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.10876552866081296,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.03520826824035439,
+            "full_order": "left_better",
+            "left": "anchored_rank8_natural_erm",
+            "right": "direct_joint_event_relation_groupdro"
+          }
+        ],
+        "rank_reversals": [],
+        "rank_tie_tolerance_nats_strictly_less_than": 0.005,
+        "seed_averaged_joint_nll": {
+          "full": {
+            "anchored_rank8_natural_erm": 0.6263844902473904,
+            "cross_conditioned_natural_erm": 0.6406038057690967,
+            "direct_joint_event_relation_groupdro": 0.6615927584877448,
+            "direct_joint_natural_erm": 0.622433166137114,
+            "q0": 0.6448239046207408
+          },
+          "natural_agreement": {
+            "anchored_rank8_natural_erm": 0.49039698346062005,
+            "cross_conditioned_natural_erm": 0.49068781866892164,
+            "direct_joint_event_relation_groupdro": 0.599162512121433,
+            "direct_joint_natural_erm": 0.4277206996827383,
+            "q0": 0.5641811124565272
+          }
+        },
+        "task": "informative"
+      },
+      {
+        "outer_event": "hurricane_irma",
+        "pairwise_orders": [
+          {
+            "agreement_left_minus_right_nll": 0.06373313005623937,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": true,
+            "full_left_minus_right_nll": -0.011392378025073202,
+            "full_order": "left_better",
+            "left": "q0",
+            "right": "cross_conditioned_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.11568069667416325,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.0026635874871774323,
+            "full_order": "tie",
+            "left": "q0",
+            "right": "direct_joint_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.13778134363083727,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": 0.002634771014211834,
+            "full_order": "tie",
+            "left": "q0",
+            "right": "anchored_rank8_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.18910441969347414,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.03827102864468557,
+            "full_order": "left_better",
+            "left": "q0",
+            "right": "direct_joint_event_relation_groupdro"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.05194756661792388,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": 0.00872879053789577,
+            "full_order": "right_better",
+            "left": "cross_conditioned_natural_erm",
+            "right": "direct_joint_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.0740482135745979,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": 0.014027149039285036,
+            "full_order": "right_better",
+            "left": "cross_conditioned_natural_erm",
+            "right": "anchored_rank8_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.2528375497497135,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.026878650619612365,
+            "full_order": "left_better",
+            "left": "cross_conditioned_natural_erm",
+            "right": "direct_joint_event_relation_groupdro"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.02210064695667402,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": 0.0052983585013892665,
+            "full_order": "right_better",
+            "left": "direct_joint_natural_erm",
+            "right": "anchored_rank8_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.3047851163676374,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.035607441157508135,
+            "full_order": "left_better",
+            "left": "direct_joint_natural_erm",
+            "right": "direct_joint_event_relation_groupdro"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.3268857633243114,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.0409057996588974,
+            "full_order": "left_better",
+            "left": "anchored_rank8_natural_erm",
+            "right": "direct_joint_event_relation_groupdro"
+          }
+        ],
+        "rank_reversals": [
+          {
+            "left": "q0",
+            "right": "cross_conditioned_natural_erm"
+          }
+        ],
+        "rank_tie_tolerance_nats_strictly_less_than": 0.005,
+        "seed_averaged_joint_nll": {
+          "full": {
+            "anchored_rank8_natural_erm": 0.7390973837525555,
+            "cross_conditioned_natural_erm": 0.7531245327918406,
+            "direct_joint_event_relation_groupdro": 0.7800031834114529,
+            "direct_joint_natural_erm": 0.7443957422539448,
+            "q0": 0.7417321547667673
+          },
+          "natural_agreement": {
+            "anchored_rank8_natural_erm": 0.5226704981806246,
+            "cross_conditioned_natural_erm": 0.5967187117552225,
+            "direct_joint_event_relation_groupdro": 0.849556261504936,
+            "direct_joint_natural_erm": 0.5447711451372986,
+            "q0": 0.6604518418114619
+          }
+        },
+        "task": "informative"
+      },
+      {
+        "outer_event": "hurricane_maria",
+        "pairwise_orders": [
+          {
+            "agreement_left_minus_right_nll": 0.09001767428385854,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": true,
+            "full_left_minus_right_nll": -0.01860132787095925,
+            "full_order": "left_better",
+            "left": "q0",
+            "right": "cross_conditioned_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.16451450360998,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": true,
+            "full_left_minus_right_nll": -0.009318685655255843,
+            "full_order": "left_better",
+            "left": "q0",
+            "right": "direct_joint_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.07287770741278887,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": 0.012796519141110352,
+            "full_order": "right_better",
+            "left": "q0",
+            "right": "anchored_rank8_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.023249207495144142,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.008491272573909248,
+            "full_order": "left_better",
+            "left": "q0",
+            "right": "direct_joint_event_relation_groupdro"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.07449682932612145,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": 0.009282642215703407,
+            "full_order": "right_better",
+            "left": "cross_conditioned_natural_erm",
+            "right": "direct_joint_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.017139966871069667,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": true,
+            "full_left_minus_right_nll": 0.0313978470120696,
+            "full_order": "right_better",
+            "left": "cross_conditioned_natural_erm",
+            "right": "anchored_rank8_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.11326688177900268,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": true,
+            "full_left_minus_right_nll": 0.010110055297050002,
+            "full_order": "right_better",
+            "left": "cross_conditioned_natural_erm",
+            "right": "direct_joint_event_relation_groupdro"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.09163679619719112,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": true,
+            "full_left_minus_right_nll": 0.022115204796366195,
+            "full_order": "right_better",
+            "left": "direct_joint_natural_erm",
+            "right": "anchored_rank8_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.18776371110512413,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": 0.0008274130813465952,
+            "full_order": "tie",
+            "left": "direct_joint_natural_erm",
+            "right": "direct_joint_event_relation_groupdro"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.09612691490793301,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.0212877917150196,
+            "full_order": "left_better",
+            "left": "anchored_rank8_natural_erm",
+            "right": "direct_joint_event_relation_groupdro"
+          }
+        ],
+        "rank_reversals": [
+          {
+            "left": "q0",
+            "right": "cross_conditioned_natural_erm"
+          },
+          {
+            "left": "q0",
+            "right": "direct_joint_natural_erm"
+          },
+          {
+            "left": "cross_conditioned_natural_erm",
+            "right": "anchored_rank8_natural_erm"
+          },
+          {
+            "left": "cross_conditioned_natural_erm",
+            "right": "direct_joint_event_relation_groupdro"
+          },
+          {
+            "left": "direct_joint_natural_erm",
+            "right": "anchored_rank8_natural_erm"
+          }
+        ],
+        "rank_tie_tolerance_nats_strictly_less_than": 0.005,
+        "seed_averaged_joint_nll": {
+          "full": {
+            "anchored_rank8_natural_erm": 0.8224144736163422,
+            "cross_conditioned_natural_erm": 0.8538123206284118,
+            "direct_joint_event_relation_groupdro": 0.8437022653313618,
+            "direct_joint_natural_erm": 0.8445296784127084,
+            "q0": 0.8352109927574526
+          },
+          "natural_agreement": {
+            "anchored_rank8_natural_erm": 0.6502795191522978,
+            "cross_conditioned_natural_erm": 0.6331395522812281,
+            "direct_joint_event_relation_groupdro": 0.7464064340602308,
+            "direct_joint_natural_erm": 0.5586427229551066,
+            "q0": 0.7231572265650866
+          }
+        },
+        "task": "informative"
+      },
+      {
+        "outer_event": "iraq_iran_earthquake",
+        "pairwise_orders": [
+          {
+            "agreement_left_minus_right_nll": 0.08027902063065462,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": 0.022302692807154578,
+            "full_order": "right_better",
+            "left": "q0",
+            "right": "cross_conditioned_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.2709164772259926,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": 0.14623092422273587,
+            "full_order": "right_better",
+            "left": "q0",
+            "right": "direct_joint_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.15510886019769488,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": 0.10048360811504253,
+            "full_order": "right_better",
+            "left": "q0",
+            "right": "anchored_rank8_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.040967404353989045,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.029418818021767712,
+            "full_order": "left_better",
+            "left": "q0",
+            "right": "direct_joint_event_relation_groupdro"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.19063745659533798,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": 0.12392823141558129,
+            "full_order": "right_better",
+            "left": "cross_conditioned_natural_erm",
+            "right": "direct_joint_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.07482983956704026,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": 0.07818091530788795,
+            "full_order": "right_better",
+            "left": "cross_conditioned_natural_erm",
+            "right": "anchored_rank8_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.12124642498464366,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.05172151082892229,
+            "full_order": "left_better",
+            "left": "cross_conditioned_natural_erm",
+            "right": "direct_joint_event_relation_groupdro"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.11580761702829773,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.04574731610769334,
+            "full_order": "left_better",
+            "left": "direct_joint_natural_erm",
+            "right": "anchored_rank8_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.31188388157998165,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.17564974224450358,
+            "full_order": "left_better",
+            "left": "direct_joint_natural_erm",
+            "right": "direct_joint_event_relation_groupdro"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.19607626455168392,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.12990242613681025,
+            "full_order": "left_better",
+            "left": "anchored_rank8_natural_erm",
+            "right": "direct_joint_event_relation_groupdro"
+          }
+        ],
+        "rank_reversals": [],
+        "rank_tie_tolerance_nats_strictly_less_than": 0.005,
+        "seed_averaged_joint_nll": {
+          "full": {
+            "anchored_rank8_natural_erm": 0.5902377947886704,
+            "cross_conditioned_natural_erm": 0.6684187100965584,
+            "direct_joint_event_relation_groupdro": 0.7201402209254807,
+            "direct_joint_natural_erm": 0.5444904786809771,
+            "q0": 0.690721402903713
+          },
+          "natural_agreement": {
+            "anchored_rank8_natural_erm": 0.5325492402642741,
+            "cross_conditioned_natural_erm": 0.6073790798313143,
+            "direct_joint_event_relation_groupdro": 0.728625504815958,
+            "direct_joint_natural_erm": 0.41674162323597636,
+            "q0": 0.687658100461969
+          }
+        },
+        "task": "informative"
+      },
+      {
+        "outer_event": "mexico_earthquake",
+        "pairwise_orders": [
+          {
+            "agreement_left_minus_right_nll": 0.04000659822624297,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": true,
+            "full_left_minus_right_nll": -0.006657205571391267,
+            "full_order": "left_better",
+            "left": "q0",
+            "right": "cross_conditioned_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.21647660247134637,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": 0.08482063170733867,
+            "full_order": "right_better",
+            "left": "q0",
+            "right": "direct_joint_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.10721339384328765,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": 0.06132934592938455,
+            "full_order": "right_better",
+            "left": "q0",
+            "right": "anchored_rank8_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.0304144262544791,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.0380518668566493,
+            "full_order": "left_better",
+            "left": "q0",
+            "right": "direct_joint_event_relation_groupdro"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.1764700042451034,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": 0.09147783727872993,
+            "full_order": "right_better",
+            "left": "cross_conditioned_natural_erm",
+            "right": "direct_joint_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.06720679561704468,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": 0.06798655150077582,
+            "full_order": "right_better",
+            "left": "cross_conditioned_natural_erm",
+            "right": "anchored_rank8_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.07042102448072207,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.03139466128525803,
+            "full_order": "left_better",
+            "left": "cross_conditioned_natural_erm",
+            "right": "direct_joint_event_relation_groupdro"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.10926320862805872,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.02349128577795412,
+            "full_order": "left_better",
+            "left": "direct_joint_natural_erm",
+            "right": "anchored_rank8_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.24689102872582547,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.12287249856398796,
+            "full_order": "left_better",
+            "left": "direct_joint_natural_erm",
+            "right": "direct_joint_event_relation_groupdro"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.13762782009776675,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.09938121278603385,
+            "full_order": "left_better",
+            "left": "anchored_rank8_natural_erm",
+            "right": "direct_joint_event_relation_groupdro"
+          }
+        ],
+        "rank_reversals": [
+          {
+            "left": "q0",
+            "right": "cross_conditioned_natural_erm"
+          }
+        ],
+        "rank_tie_tolerance_nats_strictly_less_than": 0.005,
+        "seed_averaged_joint_nll": {
+          "full": {
+            "anchored_rank8_natural_erm": 0.6585324571362187,
+            "cross_conditioned_natural_erm": 0.7265190086369945,
+            "direct_joint_event_relation_groupdro": 0.7579136699222525,
+            "direct_joint_natural_erm": 0.6350411713582645,
+            "q0": 0.7198618030656032
+          },
+          "natural_agreement": {
+            "anchored_rank8_natural_erm": 0.6156107980245769,
+            "cross_conditioned_natural_erm": 0.6828175936416215,
+            "direct_joint_event_relation_groupdro": 0.7532386181223436,
+            "direct_joint_natural_erm": 0.5063475893965181,
+            "q0": 0.7228241918678645
+          }
+        },
+        "task": "informative"
+      },
+      {
+        "outer_event": "srilanka_floods",
+        "pairwise_orders": [
+          {
+            "agreement_left_minus_right_nll": -0.005057760938219136,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.05510988250633675,
+            "full_order": "left_better",
+            "left": "q0",
+            "right": "cross_conditioned_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.059800406926706684,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": true,
+            "full_left_minus_right_nll": -0.020305064011700957,
+            "full_order": "left_better",
+            "left": "q0",
+            "right": "direct_joint_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.05097847299737146,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": 0.02838709961170044,
+            "full_order": "right_better",
+            "left": "q0",
+            "right": "anchored_rank8_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.07370298308945994,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.0668958523633485,
+            "full_order": "left_better",
+            "left": "q0",
+            "right": "direct_joint_event_relation_groupdro"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.06485816786492582,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": 0.03480481849463579,
+            "full_order": "right_better",
+            "left": "cross_conditioned_natural_erm",
+            "right": "direct_joint_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.056036233935590596,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": 0.08349698211803719,
+            "full_order": "right_better",
+            "left": "cross_conditioned_natural_erm",
+            "right": "anchored_rank8_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.0686452221512408,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.011785969857011747,
+            "full_order": "left_better",
+            "left": "cross_conditioned_natural_erm",
+            "right": "direct_joint_event_relation_groupdro"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.008821933929335224,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": true,
+            "full_left_minus_right_nll": 0.0486921636234014,
+            "full_order": "right_better",
+            "left": "direct_joint_natural_erm",
+            "right": "anchored_rank8_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.13350339001616662,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.04659078835164754,
+            "full_order": "left_better",
+            "left": "direct_joint_natural_erm",
+            "right": "direct_joint_event_relation_groupdro"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.1246814560868314,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.09528295197504894,
+            "full_order": "left_better",
+            "left": "anchored_rank8_natural_erm",
+            "right": "direct_joint_event_relation_groupdro"
+          }
+        ],
+        "rank_reversals": [
+          {
+            "left": "q0",
+            "right": "direct_joint_natural_erm"
+          },
+          {
+            "left": "direct_joint_natural_erm",
+            "right": "anchored_rank8_natural_erm"
+          }
+        ],
+        "rank_tie_tolerance_nats_strictly_less_than": 0.005,
+        "seed_averaged_joint_nll": {
+          "full": {
+            "anchored_rank8_natural_erm": 0.4669251093875301,
+            "cross_conditioned_natural_erm": 0.5504220915055673,
+            "direct_joint_event_relation_groupdro": 0.5622080613625791,
+            "direct_joint_natural_erm": 0.5156172730109315,
+            "q0": 0.49531220899923056
+          },
+          "natural_agreement": {
+            "anchored_rank8_natural_erm": 0.3604898964733101,
+            "cross_conditioned_natural_erm": 0.4165261304089007,
+            "direct_joint_event_relation_groupdro": 0.4851713525601415,
+            "direct_joint_natural_erm": 0.35166796254397487,
+            "q0": 0.41146836947068155
+          }
+        },
+        "task": "informative"
+      },
+      {
+        "outer_event": "california_wildfires",
+        "pairwise_orders": [
+          {
+            "agreement_left_minus_right_nll": 0.04223136770558167,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": true,
+            "full_left_minus_right_nll": -0.06096293016619292,
+            "full_order": "left_better",
+            "left": "q0",
+            "right": "cross_conditioned_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.30312076851871206,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": 0.04318194874481662,
+            "full_order": "right_better",
+            "left": "q0",
+            "right": "direct_joint_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.09041908428799816,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": 0.02908646578921381,
+            "full_order": "right_better",
+            "left": "q0",
+            "right": "anchored_rank8_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.07591735747303785,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": true,
+            "full_left_minus_right_nll": 0.1023281013595172,
+            "full_order": "right_better",
+            "left": "q0",
+            "right": "direct_joint_event_relation_groupdro"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.2608894008131304,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": 0.10414487891100954,
+            "full_order": "right_better",
+            "left": "cross_conditioned_natural_erm",
+            "right": "direct_joint_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.048187716582416495,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": 0.09004939595540673,
+            "full_order": "right_better",
+            "left": "cross_conditioned_natural_erm",
+            "right": "anchored_rank8_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.11814872517861952,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": true,
+            "full_left_minus_right_nll": 0.16329103152571012,
+            "full_order": "right_better",
+            "left": "cross_conditioned_natural_erm",
+            "right": "direct_joint_event_relation_groupdro"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.2127016842307139,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.014095482955602812,
+            "full_order": "left_better",
+            "left": "direct_joint_natural_erm",
+            "right": "anchored_rank8_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.3790381259917499,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": true,
+            "full_left_minus_right_nll": 0.059146152614700576,
+            "full_order": "right_better",
+            "left": "direct_joint_natural_erm",
+            "right": "direct_joint_event_relation_groupdro"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.166336441761036,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": true,
+            "full_left_minus_right_nll": 0.07324163557030339,
+            "full_order": "right_better",
+            "left": "anchored_rank8_natural_erm",
+            "right": "direct_joint_event_relation_groupdro"
+          }
+        ],
+        "rank_reversals": [
+          {
+            "left": "q0",
+            "right": "cross_conditioned_natural_erm"
+          },
+          {
+            "left": "q0",
+            "right": "direct_joint_event_relation_groupdro"
+          },
+          {
+            "left": "cross_conditioned_natural_erm",
+            "right": "direct_joint_event_relation_groupdro"
+          },
+          {
+            "left": "direct_joint_natural_erm",
+            "right": "direct_joint_event_relation_groupdro"
+          },
+          {
+            "left": "anchored_rank8_natural_erm",
+            "right": "direct_joint_event_relation_groupdro"
+          }
+        ],
+        "rank_tie_tolerance_nats_strictly_less_than": 0.005,
+        "seed_averaged_joint_nll": {
+          "full": {
+            "anchored_rank8_natural_erm": 1.7951266921538576,
+            "cross_conditioned_natural_erm": 1.8851760881092643,
+            "direct_joint_event_relation_groupdro": 1.7218850565835542,
+            "direct_joint_natural_erm": 1.7810312091982547,
+            "q0": 1.8242131579430714
+          },
+          "natural_agreement": {
+            "anchored_rank8_natural_erm": 1.3612556317298388,
+            "cross_conditioned_natural_erm": 1.4094433483122553,
+            "direct_joint_event_relation_groupdro": 1.5275920734908748,
+            "direct_joint_natural_erm": 1.1485539474991249,
+            "q0": 1.451674716017837
+          }
+        },
+        "task": "humanitarian5"
+      },
+      {
+        "outer_event": "hurricane_harvey",
+        "pairwise_orders": [
+          {
+            "agreement_left_minus_right_nll": 0.10135986467862035,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": true,
+            "full_left_minus_right_nll": -0.006294781352236711,
+            "full_order": "left_better",
+            "left": "q0",
+            "right": "cross_conditioned_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.19849574299361172,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": 0.01329003982409871,
+            "full_order": "right_better",
+            "left": "q0",
+            "right": "direct_joint_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.08236187342983292,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": 0.015433410981588791,
+            "full_order": "right_better",
+            "left": "q0",
+            "right": "anchored_rank8_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.13118356004556642,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.05468063735106665,
+            "full_order": "left_better",
+            "left": "q0",
+            "right": "direct_joint_event_relation_groupdro"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.09713587831499138,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": 0.01958482117633542,
+            "full_order": "right_better",
+            "left": "cross_conditioned_natural_erm",
+            "right": "direct_joint_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.018997991248787427,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": true,
+            "full_left_minus_right_nll": 0.021728192333825502,
+            "full_order": "right_better",
+            "left": "cross_conditioned_natural_erm",
+            "right": "anchored_rank8_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.23254342472418676,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.04838585599882994,
+            "full_order": "left_better",
+            "left": "cross_conditioned_natural_erm",
+            "right": "direct_joint_event_relation_groupdro"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.1161338695637788,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": 0.0021433711574900816,
+            "full_order": "tie",
+            "left": "direct_joint_natural_erm",
+            "right": "anchored_rank8_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.32967930303917814,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.06797067717516536,
+            "full_order": "left_better",
+            "left": "direct_joint_natural_erm",
+            "right": "direct_joint_event_relation_groupdro"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.21354543347539934,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.07011404833265544,
+            "full_order": "left_better",
+            "left": "anchored_rank8_natural_erm",
+            "right": "direct_joint_event_relation_groupdro"
+          }
+        ],
+        "rank_reversals": [
+          {
+            "left": "q0",
+            "right": "cross_conditioned_natural_erm"
+          },
+          {
+            "left": "cross_conditioned_natural_erm",
+            "right": "anchored_rank8_natural_erm"
+          }
+        ],
+        "rank_tie_tolerance_nats_strictly_less_than": 0.005,
+        "seed_averaged_joint_nll": {
+          "full": {
+            "anchored_rank8_natural_erm": 1.364259799921955,
+            "cross_conditioned_natural_erm": 1.3859879922557805,
+            "direct_joint_event_relation_groupdro": 1.4343738482546105,
+            "direct_joint_natural_erm": 1.366403171079445,
+            "q0": 1.3796932109035438
+          },
+          "natural_agreement": {
+            "anchored_rank8_natural_erm": 0.9932108756423769,
+            "cross_conditioned_natural_erm": 0.9742128843935894,
+            "direct_joint_event_relation_groupdro": 1.2067563091177762,
+            "direct_joint_natural_erm": 0.8770770060785981,
+            "q0": 1.0755727490722098
+          }
+        },
+        "task": "humanitarian5"
+      },
+      {
+        "outer_event": "hurricane_irma",
+        "pairwise_orders": [
+          {
+            "agreement_left_minus_right_nll": 0.08367870282455392,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": true,
+            "full_left_minus_right_nll": -0.03623808485849778,
+            "full_order": "left_better",
+            "left": "q0",
+            "right": "cross_conditioned_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.1466057124859793,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": true,
+            "full_left_minus_right_nll": -0.04655658891718506,
+            "full_order": "left_better",
+            "left": "q0",
+            "right": "direct_joint_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.17162026537022979,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": true,
+            "full_left_minus_right_nll": -0.009160329801649159,
+            "full_order": "left_better",
+            "left": "q0",
+            "right": "anchored_rank8_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.35211337979494095,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.11111106710370366,
+            "full_order": "left_better",
+            "left": "q0",
+            "right": "direct_joint_event_relation_groupdro"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.06292700966142539,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": true,
+            "full_left_minus_right_nll": -0.010318504058687283,
+            "full_order": "left_better",
+            "left": "cross_conditioned_natural_erm",
+            "right": "direct_joint_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.08794156254567587,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": 0.027077755056848618,
+            "full_order": "right_better",
+            "left": "cross_conditioned_natural_erm",
+            "right": "anchored_rank8_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.43579208261949487,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.07487298224520589,
+            "full_order": "left_better",
+            "left": "cross_conditioned_natural_erm",
+            "right": "direct_joint_event_relation_groupdro"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.025014552884250474,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": 0.0373962591155359,
+            "full_order": "right_better",
+            "left": "direct_joint_natural_erm",
+            "right": "anchored_rank8_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.49871909228092026,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.0645544781865186,
+            "full_order": "left_better",
+            "left": "direct_joint_natural_erm",
+            "right": "direct_joint_event_relation_groupdro"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.5237336451651707,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.1019507373020545,
+            "full_order": "left_better",
+            "left": "anchored_rank8_natural_erm",
+            "right": "direct_joint_event_relation_groupdro"
+          }
+        ],
+        "rank_reversals": [
+          {
+            "left": "q0",
+            "right": "cross_conditioned_natural_erm"
+          },
+          {
+            "left": "q0",
+            "right": "direct_joint_natural_erm"
+          },
+          {
+            "left": "q0",
+            "right": "anchored_rank8_natural_erm"
+          },
+          {
+            "left": "cross_conditioned_natural_erm",
+            "right": "direct_joint_natural_erm"
+          }
+        ],
+        "rank_tie_tolerance_nats_strictly_less_than": 0.005,
+        "seed_averaged_joint_nll": {
+          "full": {
+            "anchored_rank8_natural_erm": 1.4056824038535207,
+            "cross_conditioned_natural_erm": 1.4327601589103693,
+            "direct_joint_event_relation_groupdro": 1.5076331411555752,
+            "direct_joint_natural_erm": 1.4430786629690566,
+            "q0": 1.3965220740518716
+          },
+          "natural_agreement": {
+            "anchored_rank8_natural_erm": 0.8782582861898885,
+            "cross_conditioned_natural_erm": 0.9661998487355644,
+            "direct_joint_event_relation_groupdro": 1.4019919313550593,
+            "direct_joint_natural_erm": 0.903272839074139,
+            "q0": 1.0498785515601183
+          }
+        },
+        "task": "humanitarian5"
+      },
+      {
+        "outer_event": "hurricane_maria",
+        "pairwise_orders": [
+          {
+            "agreement_left_minus_right_nll": 0.10582043316836853,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": true,
+            "full_left_minus_right_nll": -0.034917191921927326,
+            "full_order": "left_better",
+            "left": "q0",
+            "right": "cross_conditioned_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.1580493120856875,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": true,
+            "full_left_minus_right_nll": -0.0347767176932261,
+            "full_order": "left_better",
+            "left": "q0",
+            "right": "direct_joint_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.09835374611314962,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": 0.015940770316366315,
+            "full_order": "right_better",
+            "left": "q0",
+            "right": "anchored_rank8_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.1742452385308073,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.1189036436713593,
+            "full_order": "left_better",
+            "left": "q0",
+            "right": "direct_joint_event_relation_groupdro"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.05222887891731898,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": 0.00014047422870122617,
+            "full_order": "tie",
+            "left": "cross_conditioned_natural_erm",
+            "right": "direct_joint_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.007466687055218912,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": true,
+            "full_left_minus_right_nll": 0.05085796223829364,
+            "full_order": "right_better",
+            "left": "cross_conditioned_natural_erm",
+            "right": "anchored_rank8_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.28006567169917584,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.08398645174943198,
+            "full_order": "left_better",
+            "left": "cross_conditioned_natural_erm",
+            "right": "direct_joint_event_relation_groupdro"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.05969556597253789,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": true,
+            "full_left_minus_right_nll": 0.050717488009592415,
+            "full_order": "right_better",
+            "left": "direct_joint_natural_erm",
+            "right": "anchored_rank8_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.3322945506164948,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.0841269259781332,
+            "full_order": "left_better",
+            "left": "direct_joint_natural_erm",
+            "right": "direct_joint_event_relation_groupdro"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.27259898464395693,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.13484441398772562,
+            "full_order": "left_better",
+            "left": "anchored_rank8_natural_erm",
+            "right": "direct_joint_event_relation_groupdro"
+          }
+        ],
+        "rank_reversals": [
+          {
+            "left": "q0",
+            "right": "cross_conditioned_natural_erm"
+          },
+          {
+            "left": "q0",
+            "right": "direct_joint_natural_erm"
+          },
+          {
+            "left": "cross_conditioned_natural_erm",
+            "right": "anchored_rank8_natural_erm"
+          },
+          {
+            "left": "direct_joint_natural_erm",
+            "right": "anchored_rank8_natural_erm"
+          }
+        ],
+        "rank_tie_tolerance_nats_strictly_less_than": 0.005,
+        "seed_averaged_joint_nll": {
+          "full": {
+            "anchored_rank8_natural_erm": 1.3326998804099415,
+            "cross_conditioned_natural_erm": 1.3835578426482351,
+            "direct_joint_event_relation_groupdro": 1.467544294397667,
+            "direct_joint_natural_erm": 1.3834173684195339,
+            "q0": 1.3486406507263078
+          },
+          "natural_agreement": {
+            "anchored_rank8_natural_erm": 0.9326587800651387,
+            "cross_conditioned_natural_erm": 0.9251920930099198,
+            "direct_joint_event_relation_groupdro": 1.2052577647090956,
+            "direct_joint_natural_erm": 0.8729632140926008,
+            "q0": 1.0310125261782883
+          }
+        },
+        "task": "humanitarian5"
+      },
+      {
+        "outer_event": "iraq_iran_earthquake",
+        "pairwise_orders": [
+          {
+            "agreement_left_minus_right_nll": 0.12092882124838567,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": true,
+            "full_left_minus_right_nll": -0.0423737424179349,
+            "full_order": "left_better",
+            "left": "q0",
+            "right": "cross_conditioned_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.31678663638926663,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": 0.028608679874813525,
+            "full_order": "right_better",
+            "left": "q0",
+            "right": "direct_joint_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.15341165502764587,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": 0.0745027487611043,
+            "full_order": "right_better",
+            "left": "q0",
+            "right": "anchored_rank8_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.10338872394544474,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.0152836565861314,
+            "full_order": "left_better",
+            "left": "q0",
+            "right": "direct_joint_event_relation_groupdro"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.19585781514088096,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": 0.07098242229274843,
+            "full_order": "right_better",
+            "left": "cross_conditioned_natural_erm",
+            "right": "direct_joint_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.0324828337792602,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": 0.1168764911790392,
+            "full_order": "right_better",
+            "left": "cross_conditioned_natural_erm",
+            "right": "anchored_rank8_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.2243175451938304,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": true,
+            "full_left_minus_right_nll": 0.0270900858318035,
+            "full_order": "right_better",
+            "left": "cross_conditioned_natural_erm",
+            "right": "direct_joint_event_relation_groupdro"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.16337498136162076,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": true,
+            "full_left_minus_right_nll": 0.04589406888629077,
+            "full_order": "right_better",
+            "left": "direct_joint_natural_erm",
+            "right": "anchored_rank8_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.42017536033471137,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.043892336460944925,
+            "full_order": "left_better",
+            "left": "direct_joint_natural_erm",
+            "right": "direct_joint_event_relation_groupdro"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.2568003789730906,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.0897864053472357,
+            "full_order": "left_better",
+            "left": "anchored_rank8_natural_erm",
+            "right": "direct_joint_event_relation_groupdro"
+          }
+        ],
+        "rank_reversals": [
+          {
+            "left": "q0",
+            "right": "cross_conditioned_natural_erm"
+          },
+          {
+            "left": "cross_conditioned_natural_erm",
+            "right": "direct_joint_event_relation_groupdro"
+          },
+          {
+            "left": "direct_joint_natural_erm",
+            "right": "anchored_rank8_natural_erm"
+          }
+        ],
+        "rank_tie_tolerance_nats_strictly_less_than": 0.005,
+        "seed_averaged_joint_nll": {
+          "full": {
+            "anchored_rank8_natural_erm": 1.3872637873441676,
+            "cross_conditioned_natural_erm": 1.5041402785232068,
+            "direct_joint_event_relation_groupdro": 1.4770501926914033,
+            "direct_joint_natural_erm": 1.4331578562304583,
+            "q0": 1.4617665361052719
+          },
+          "natural_agreement": {
+            "anchored_rank8_natural_erm": 1.1929581089355872,
+            "cross_conditioned_natural_erm": 1.2254409427148474,
+            "direct_joint_event_relation_groupdro": 1.4497584879086778,
+            "direct_joint_natural_erm": 1.0295831275739664,
+            "q0": 1.346369763963233
+          }
+        },
+        "task": "humanitarian5"
+      },
+      {
+        "outer_event": "mexico_earthquake",
+        "pairwise_orders": [
+          {
+            "agreement_left_minus_right_nll": 0.07502413412921372,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": true,
+            "full_left_minus_right_nll": -0.15784364115736005,
+            "full_order": "left_better",
+            "left": "q0",
+            "right": "cross_conditioned_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.2628952172342962,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": true,
+            "full_left_minus_right_nll": -0.018067304585576816,
+            "full_order": "left_better",
+            "left": "q0",
+            "right": "direct_joint_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.1228542903964529,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": 0.043435492542332366,
+            "full_order": "right_better",
+            "left": "q0",
+            "right": "anchored_rank8_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.06126581324385039,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.08575193835122819,
+            "full_order": "left_better",
+            "left": "q0",
+            "right": "direct_joint_event_relation_groupdro"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.1878710831050825,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": 0.13977633657178323,
+            "full_order": "right_better",
+            "left": "cross_conditioned_natural_erm",
+            "right": "direct_joint_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.04783015626723919,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": 0.20127913369969241,
+            "full_order": "right_better",
+            "left": "cross_conditioned_natural_erm",
+            "right": "anchored_rank8_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.1362899473730641,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": true,
+            "full_left_minus_right_nll": 0.07209170280613186,
+            "full_order": "right_better",
+            "left": "cross_conditioned_natural_erm",
+            "right": "direct_joint_event_relation_groupdro"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.1400409268378433,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": true,
+            "full_left_minus_right_nll": 0.06150279712790918,
+            "full_order": "right_better",
+            "left": "direct_joint_natural_erm",
+            "right": "anchored_rank8_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.3241610304781466,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.06768463376565137,
+            "full_order": "left_better",
+            "left": "direct_joint_natural_erm",
+            "right": "direct_joint_event_relation_groupdro"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.1841201036403033,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.12918743089356055,
+            "full_order": "left_better",
+            "left": "anchored_rank8_natural_erm",
+            "right": "direct_joint_event_relation_groupdro"
+          }
+        ],
+        "rank_reversals": [
+          {
+            "left": "q0",
+            "right": "cross_conditioned_natural_erm"
+          },
+          {
+            "left": "q0",
+            "right": "direct_joint_natural_erm"
+          },
+          {
+            "left": "cross_conditioned_natural_erm",
+            "right": "direct_joint_event_relation_groupdro"
+          },
+          {
+            "left": "direct_joint_natural_erm",
+            "right": "anchored_rank8_natural_erm"
+          }
+        ],
+        "rank_tie_tolerance_nats_strictly_less_than": 0.005,
+        "seed_averaged_joint_nll": {
+          "full": {
+            "anchored_rank8_natural_erm": 1.7303641991905574,
+            "cross_conditioned_natural_erm": 1.9316433328902498,
+            "direct_joint_event_relation_groupdro": 1.859551630084118,
+            "direct_joint_natural_erm": 1.7918669963184666,
+            "q0": 1.7737996917328898
+          },
+          "natural_agreement": {
+            "anchored_rank8_natural_erm": 1.3728102132969777,
+            "cross_conditioned_natural_erm": 1.420640369564217,
+            "direct_joint_event_relation_groupdro": 1.556930316937281,
+            "direct_joint_natural_erm": 1.2327692864591344,
+            "q0": 1.4956645036934306
+          }
+        },
+        "task": "humanitarian5"
+      },
+      {
+        "outer_event": "srilanka_floods",
+        "pairwise_orders": [
+          {
+            "agreement_left_minus_right_nll": -0.004033460080487328,
+            "agreement_order": "tie",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.05091620951116971,
+            "full_order": "left_better",
+            "left": "q0",
+            "right": "cross_conditioned_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.04116020738658033,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": true,
+            "full_left_minus_right_nll": -0.05290817211669396,
+            "full_order": "left_better",
+            "left": "q0",
+            "right": "direct_joint_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.05375437275321521,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": 0.026744153526935155,
+            "full_order": "right_better",
+            "left": "q0",
+            "right": "anchored_rank8_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.11916479617386377,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.11609963170337334,
+            "full_order": "left_better",
+            "left": "q0",
+            "right": "direct_joint_event_relation_groupdro"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.045193667467067655,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.0019919626055242556,
+            "full_order": "tie",
+            "left": "cross_conditioned_natural_erm",
+            "right": "direct_joint_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.057787832833702535,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": 0.07766036303810486,
+            "full_order": "right_better",
+            "left": "cross_conditioned_natural_erm",
+            "right": "anchored_rank8_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.11513133609337645,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.06518342219220363,
+            "full_order": "left_better",
+            "left": "cross_conditioned_natural_erm",
+            "right": "direct_joint_event_relation_groupdro"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.01259416536663488,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": 0.07965232564362912,
+            "full_order": "right_better",
+            "left": "direct_joint_natural_erm",
+            "right": "anchored_rank8_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.1603250035604441,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.06319145958667938,
+            "full_order": "left_better",
+            "left": "direct_joint_natural_erm",
+            "right": "direct_joint_event_relation_groupdro"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.17291916892707898,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.1428437852303085,
+            "full_order": "left_better",
+            "left": "anchored_rank8_natural_erm",
+            "right": "direct_joint_event_relation_groupdro"
+          }
+        ],
+        "rank_reversals": [
+          {
+            "left": "q0",
+            "right": "direct_joint_natural_erm"
+          }
+        ],
+        "rank_tie_tolerance_nats_strictly_less_than": 0.005,
+        "seed_averaged_joint_nll": {
+          "full": {
+            "anchored_rank8_natural_erm": 0.8141822404335697,
+            "cross_conditioned_natural_erm": 0.8918426034716745,
+            "direct_joint_event_relation_groupdro": 0.9570260256638782,
+            "direct_joint_natural_erm": 0.8938345660771988,
+            "q0": 0.8409263939605048
+          },
+          "natural_agreement": {
+            "anchored_rank8_natural_erm": 0.45746654076726595,
+            "cross_conditioned_natural_erm": 0.5152543736009685,
+            "direct_joint_event_relation_groupdro": 0.6303857096943449,
+            "direct_joint_natural_erm": 0.47006070613390083,
+            "q0": 0.5112209135204812
+          }
+        },
+        "task": "humanitarian5"
+      }
+    ],
+    "task_equal_event": [
+      {
+        "outer_event": null,
+        "pairwise_orders": [
+          {
+            "agreement_left_minus_right_nll": 0.056582794231388345,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": true,
+            "full_left_minus_right_nll": -0.014720685848151005,
+            "full_order": "left_better",
+            "left": "q0",
+            "right": "cross_conditioned_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.17333346279071643,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": 0.037860739374598884,
+            "full_order": "right_better",
+            "left": "q0",
+            "right": "direct_joint_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.0946998218213918,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": 0.0361767732931656,
+            "full_order": "right_better",
+            "left": "q0",
+            "right": "anchored_rank8_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.05924533634850104,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.03335021655910564,
+            "full_order": "left_better",
+            "left": "q0",
+            "right": "direct_joint_event_relation_groupdro"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.11675066855932809,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": 0.05258142522274989,
+            "full_order": "right_better",
+            "left": "cross_conditioned_natural_erm",
+            "right": "direct_joint_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.03811702759000346,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": 0.0508974591413166,
+            "full_order": "right_better",
+            "left": "cross_conditioned_natural_erm",
+            "right": "anchored_rank8_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.11582813057988939,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.018629530710954634,
+            "full_order": "left_better",
+            "left": "cross_conditioned_natural_erm",
+            "right": "direct_joint_event_relation_groupdro"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.07863364096932463,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.0016839660814332857,
+            "full_order": "tie",
+            "left": "direct_joint_natural_erm",
+            "right": "anchored_rank8_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.23257879913921747,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.07121095593370452,
+            "full_order": "left_better",
+            "left": "direct_joint_natural_erm",
+            "right": "direct_joint_event_relation_groupdro"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.15394515816989285,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.06952698985227124,
+            "full_order": "left_better",
+            "left": "anchored_rank8_natural_erm",
+            "right": "direct_joint_event_relation_groupdro"
+          }
+        ],
+        "rank_reversals": [
+          {
+            "left": "q0",
+            "right": "cross_conditioned_natural_erm"
+          }
+        ],
+        "rank_tie_tolerance_nats_strictly_less_than": 0.005,
+        "seed_averaged_joint_nll": {
+          "full": {
+            "anchored_rank8_natural_erm": 0.6628765176918137,
+            "cross_conditioned_natural_erm": 0.7137739768331303,
+            "direct_joint_event_relation_groupdro": 0.7324035075440849,
+            "direct_joint_natural_erm": 0.6611925516103804,
+            "q0": 0.6990532909849793
+          },
+          "natural_agreement": {
+            "anchored_rank8_natural_erm": 0.550673831057644,
+            "cross_conditioned_natural_erm": 0.5887908586476475,
+            "direct_joint_event_relation_groupdro": 0.7046189892275369,
+            "direct_joint_natural_erm": 0.4720401900883194,
+            "q0": 0.6453736528790358
+          }
+        },
+        "task": "informative"
+      },
+      {
+        "outer_event": null,
+        "pairwise_orders": [
+          {
+            "agreement_left_minus_right_nll": 0.07500140909631958,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": true,
+            "full_left_minus_right_nll": -0.055649511626474135,
+            "full_order": "left_better",
+            "left": "q0",
+            "right": "cross_conditioned_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.2038733710134477,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": true,
+            "full_left_minus_right_nll": -0.009604016409850535,
+            "full_order": "left_better",
+            "left": "q0",
+            "right": "direct_joint_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.11039646962550353,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": 0.027997530302270368,
+            "full_order": "right_better",
+            "left": "q0",
+            "right": "anchored_rank8_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.14532555274393033,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.05707178191533524,
+            "full_order": "left_better",
+            "left": "q0",
+            "right": "direct_joint_event_relation_groupdro"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.12887196191712813,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": 0.0460454952166236,
+            "full_order": "right_better",
+            "left": "cross_conditioned_natural_erm",
+            "right": "direct_joint_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": 0.03539506052918395,
+            "agreement_order": "right_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": 0.0836470419287445,
+            "full_order": "right_better",
+            "left": "cross_conditioned_natural_erm",
+            "right": "anchored_rank8_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.2203269618402499,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.001422270288861105,
+            "full_order": "tie",
+            "left": "cross_conditioned_natural_erm",
+            "right": "direct_joint_event_relation_groupdro"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.09347690138794418,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": true,
+            "full_left_minus_right_nll": 0.037601546712120903,
+            "full_order": "right_better",
+            "left": "direct_joint_natural_erm",
+            "right": "anchored_rank8_natural_erm"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.34919892375737804,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.047467765505484705,
+            "full_order": "left_better",
+            "left": "direct_joint_natural_erm",
+            "right": "direct_joint_event_relation_groupdro"
+          },
+          {
+            "agreement_left_minus_right_nll": -0.25572202236943387,
+            "agreement_order": "left_better",
+            "conditioning_induced_rank_reversal": false,
+            "full_left_minus_right_nll": -0.08506931221760561,
+            "full_order": "left_better",
+            "left": "anchored_rank8_natural_erm",
+            "right": "direct_joint_event_relation_groupdro"
+          }
+        ],
+        "rank_reversals": [
+          {
+            "left": "q0",
+            "right": "cross_conditioned_natural_erm"
+          },
+          {
+            "left": "q0",
+            "right": "direct_joint_natural_erm"
+          },
+          {
+            "left": "direct_joint_natural_erm",
+            "right": "anchored_rank8_natural_erm"
+          }
+        ],
+        "rank_tie_tolerance_nats_strictly_less_than": 0.005,
+        "seed_averaged_joint_nll": {
+          "full": {
+            "anchored_rank8_natural_erm": 1.4042255719010812,
+            "cross_conditioned_natural_erm": 1.4878726138298257,
+            "direct_joint_event_relation_groupdro": 1.4892948841186868,
+            "direct_joint_natural_erm": 1.4418271186132021,
+            "q0": 1.4322231022033516
+          },
+          "natural_agreement": {
+            "anchored_rank8_natural_erm": 1.0269454909467248,
+            "cross_conditioned_natural_erm": 1.0623405514759088,
+            "direct_joint_event_relation_groupdro": 1.2826675133161587,
+            "direct_joint_natural_erm": 0.9334685895587806,
+            "q0": 1.1373419605722284
+          }
+        },
+        "task": "humanitarian5"
+      }
+    ]
+  },
+  "data_schema": "BENCHMARK_OUTER_RANKINGS_AND_REVERSALS_V1"
+}

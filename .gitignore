@@ -1,0 +1,43 @@
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Local dataset downloads, prepared manifests, caches, checkpoints, and outputs
+data/
+raw/
+prepared/
+features/
+predictions/
+runs/
+work/
+generated/
+output/
+*.tsv
+*.npz
+*.npy
+*.pt
+*.pth
+*.safetensors
+*.zip
+*.tar
+*.tar.gz
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
